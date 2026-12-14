@@ -1,0 +1,61 @@
+# 陪玩控制桥（dsh-play-bridge）
+
+给**外部 AI**（不在 DSHT 页面里跑的那个 AI）一个受控入口：把文字塞进当前会话的输入框，**默认只填不发**。
+
+> 插件内自带一份接入知识包：`skill\dsht-play\`
+> 外部 agent 拿到这个目录就能干活——连接脚本（自动找端口 + 签 cookie）、控制桥用法、RPC 读写清单、导演插件队列、工作区初始化脚本，全在里面。
+
+## 它解决什么
+
+DSHT 的输入框草稿存在渲染层 `localStorage`（键 `dsh.conversation.<sessionId>`），宿主 RPC 完全看不到，所以外部进程没法直接读写输入框。本插件在页面里放一个轮询器，用官方插件 API `tavernUi.setInput()` 把文字填进去。
+
+## 宿主侧方法（走 `callPluginHandler`）
+
+| 方法 | 参数 | 说明 |
+| --- | --- | --- |
+| `dsh-play-bridge/ping` | — | 连通性检查，返回版本 |
+| `dsh-play-bridge/set-draft` | `gameId`、`text`、`mode?` | 入队。`mode` 默认 `set`（只填不发），可传 `submit`（填并排队发送）。`mode=set` 且 `text=''` = **清空输入框草稿** |
+| `dsh-play-bridge/poll` | `gameId?` | 前端轮询用；不传 gameId 返回全部待处理 |
+| `dsh-play-bridge/ack` | `id`、`ok`、`error?`、`readBack?` | 前端回执；失败 3 次或超 120 秒自动丢弃。`readBack` 是前端写完回读的草稿指纹 `{length,preview}` |
+| `dsh-play-bridge/status` | `gameId?` | 看待处理与最近 10 条回执（回执里带 `readBack`） |
+| `dsh-play-bridge/clear` | `gameId?` | 清空队列（不动输入框里的字） |
+
+`gameId` 就是会话 ID（如 `session-253546d0-…`），与侧边导演的 `gameId` 同义。
+
+## 前端侧行为
+
+- 每 1.2 秒轮询一次（页面隐藏时 5 秒）。
+- `mode=set` → `tavernUi.setInput({ gameId, text })`：只改输入框，不提交。
+- `mode=submit` → `tavernUi.submitInput({ gameId, text })`：填入并**排队发送**（`submit("queue")`）。
+- 会话没有在当前页面打开时，`setInput` 会抛「这一局没有在当前页面打开」，桥自动重试，最多 3 次。
+- 写完会回读 `localStorage` 里的草稿（键 `dsh.conversation.<sessionId>`，只读），把 `{length,preview}` 放进 `ack`，用来证明「字确实进了输入框」，不用肉眼确认。
+
+### 前端/宿主改动什么时候生效
+
+- 新增整个插件文件夹：DSHT 运行时会被扫描器拾取并加载（无需重启）。
+- **已加载插件改内容不热更新**：`lib/index.js` 与 `client.js` 都要重启 DSHT（前端至少 `Ctrl+R`；宿主必须重启进程）。实测 `Create .tavern-disabled → 删除` 触发重新装载的尝试**无效**，插件仍跑旧模块。
+
+## 安装与生效
+
+- 目录：`E:\MyWorkSpace\.dsh\profile-data\tavern\data\plugins\dsh-play-bridge`
+- DSHT 启动时扫描 `data/plugins` 下每个含 `package.json` 的文件夹，自动生成 `.tavern-entry.mjs` 并写进 `cordis.patch.yml`。**新增/删除插件只需要增删文件夹，重启 DSHT 生效。**
+- 停用：在文件夹里放一个 `.tavern-disabled` 文件。
+
+## 边界
+
+- 不读写存档、不解析 `chat.sqlite`、不改 `tavern-plugin` 任何文件。
+- `submit` 也只是把消息排进发送队列，是否真发仍受玩家与 DSHT 自身规则控制。
+- 队列在宿主内存里，DSHT 重启即清空。
+
+## 自测
+
+```powershell
+node _跑团工具\插件分析\测试-陪玩控制桥.mjs   # 25 项断言，离线跑，不连 DSHT
+```
+
+实测记录（2026-12-14）：页面刷新后前端轮询器生效，向 `session-253546d0-…` 连投三条 `set` 指令全部 `ok:true`，输入框可见文字。
+
+## 已知坑
+
+- `sweep()` 里曾误用未定义变量 `gameId`（应为循环变量），只要队列非空就会抛错；已修，并加了「清空后不抛错」的回归断言。
+- 对**未在当前页面打开**的会话调 `setInput` 不会报错（`sessions.scope()` 仍返回 scope），表现为「ack 成功但界面没反应」。判断成败要看 `readBack` 的 `length`。

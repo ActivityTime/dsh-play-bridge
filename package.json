@@ -1,0 +1,17 @@
+{
+  "name": "dsh-play-bridge",
+  "displayName": "陪玩控制桥",
+  "version": "0.1.0",
+  "description": "把外部 AI 的输入框指令桥接进 DSHT：只填不发，可选排队发送。",
+  "type": "module",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["dsh-tavern-plugin"]
+    }
+  }
+}

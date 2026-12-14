@@ -1,0 +1,8 @@
+# DSHT 运行时自动生成（指向本机绝对路径，不进版本库）
+.tavern-entry.mjs
+.tavern-status.json
+.tavern-disabled
+
+# 临时与依赖
+node_modules/
+*.log
