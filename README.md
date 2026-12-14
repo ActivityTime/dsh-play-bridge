@@ -50,8 +50,11 @@ DSHT 的输入框草稿存在渲染层 `localStorage`（键 `dsh.conversation.<s
 ## 自测
 
 ```powershell
-node _跑团工具\插件分析\测试-陪玩控制桥.mjs   # 25 项断言，离线跑，不连 DSHT
+npm test              # = node test/bridge.test.mjs，25 项断言，离线跑，不连 DSHT
+npm run check         # node --check lib/index.js + client.js
 ```
+
+CI：`.github/workflows/ci.yml` 在 push / PR 时跑同一套检查（Node 18 / 20 / 22 三档）。
 
 实测记录（2026-12-14）：页面刷新后前端轮询器生效，向 `session-253546d0-…` 连投三条 `set` 指令全部 `ok:true`，输入框可见文字。
 
@@ -59,3 +62,7 @@ node _跑团工具\插件分析\测试-陪玩控制桥.mjs   # 25 项断言，�
 
 - `sweep()` 里曾误用未定义变量 `gameId`（应为循环变量），只要队列非空就会抛错；已修，并加了「清空后不抛错」的回归断言。
 - 对**未在当前页面打开**的会话调 `setInput` 不会报错（`sessions.scope()` 仍返回 scope），表现为「ack 成功但界面没反应」。判断成败要看 `readBack` 的 `length`。
+
+## 许可
+
+MIT，见 `LICENSE`。
