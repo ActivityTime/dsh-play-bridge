@@ -27,8 +27,18 @@
     "created_at": "2026-08-19T15:04:31Z",
     "homepage": "",
     "open_issues": 4,
-    "matched_query": "topic:dsh",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:topic:dsh"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "a86582751/dsh-nexttavern",
@@ -61,8 +71,102 @@
     "created_at": "2026-09-11T13:46:21Z",
     "homepage": "https://a86582751.github.io/dsh-nexttavern/",
     "open_issues": 3,
-    "matched_query": "tavern plugin in:description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
+  },
+  {
+    "full_name": "LiarMTTT/TavernWeave",
+    "name": "TavernWeave",
+    "owner": "LiarMTTT",
+    "description": "Noncommercial Agent Skills for SillyTavern rolecard engineering.",
+    "html_url": "https://github.com/LiarMTTT/TavernWeave",
+    "stars": 264,
+    "forks": 24,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "topics": [
+      "dsh-plugin"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-15T10:55:10Z",
+    "updated_at": "2026-12-15T01:14:47Z",
+    "created_at": "2026-07-22T08:56:01Z",
+    "homepage": "",
+    "open_issues": 1,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
+  },
+  {
+    "full_name": "Amakurai/dsh-liketavern",
+    "name": "dsh-liketavern",
+    "owner": "Amakurai",
+    "description": "A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: character cards, prompt presets, lorebooks, personas, BM25 long-term memory, world-state deltas, and rollback-able floor operations, all on the dsh agent runtime.",
+    "html_url": "https://github.com/Amakurai/dsh-liketavern",
+    "stars": 238,
+    "forks": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "deepseek-harness",
+      "deepseek-harness-plugin",
+      "dsh-plugin",
+      "sillytavern"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-14T12:02:37Z",
+    "updated_at": "2026-12-15T06:38:16Z",
+    "created_at": "2026-08-19T19:41:25Z",
+    "homepage": "",
+    "open_issues": 3,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "host:ctx.tavern",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": [
+      "检出 ctx.tavern 接口"
+    ]
   },
   {
     "full_name": "chen731215-dev/dsh-tavern",
@@ -84,8 +188,20 @@
     "created_at": "2026-08-16T03:43:39Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "Player-MINEPIG/dsh-tavern",
@@ -107,8 +223,26 @@
     "created_at": "2026-08-14T11:00:01Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "yejiming/dsh-museai-tavern",
@@ -131,8 +265,23 @@
     "created_at": "2026-08-13T23:19:09Z",
     "homepage": "",
     "open_issues": 2,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "chen731215-dev/dsh-tavern-v2",
@@ -152,8 +301,20 @@
     "created_at": "2026-10-22T05:18:58Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "VO-Bogey/dsh-tavernweave",
@@ -173,8 +334,67 @@
     "created_at": "2026-08-30T07:00:41Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
+  },
+  {
+    "full_name": "WZZNNE/DSH-CyberWorkStation",
+    "name": "DSH-CyberWorkStation",
+    "owner": "WZZNNE",
+    "description": "DSH CyberWorkStation — one-click DeepSeek Harness (dsh) bundle: cyberpunk desktop launcher, SillyTavern-grade Control Deck, 8 production plugins, AI skin studio & markets. Vendored core rc.8, run setup.cmd and go. 一键部署的 dsh 赛博工作站整合包。",
+    "html_url": "https://github.com/WZZNNE/DSH-CyberWorkStation",
+    "stars": 26,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agents",
+      "cyberpunk",
+      "deepseek",
+      "deepseek-ai",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "dsh-plugins",
+      "launcher",
+      "sillytavern",
+      "skins",
+      "web-ui"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-09-16T05:52:13Z",
+    "updated_at": "2026-11-18T00:35:10Z",
+    "created_at": "2026-08-19T22:54:05Z",
+    "homepage": "https://github.com/deepseek-ai/deepseek-harness",
+    "open_issues": 1,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "package.json:dsh.client"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "XCNXNXNX/dsh-portable-tavern",
@@ -200,8 +420,23 @@
     "created_at": "2026-08-13T21:43:27Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "609476965/dsh-LorebookMD",
@@ -229,8 +464,20 @@
     "created_at": "2026-08-14T16:56:18Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "tavern plugin in:description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "weixinlll/dsh-tavern-image",
@@ -256,8 +503,22 @@
     "created_at": "2026-10-07T07:07:17Z",
     "homepage": "",
     "open_issues": 8,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "剧情自动配图插件，支持 ComfyUI、NovelAI、Gemini 等多种生图服务与人物库（*已内嵌到本体，独立仓库停留在 v3.0.0*）",
+    "builtin": true,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "clarag0d/DSHTavernCharaPack",
@@ -277,8 +538,21 @@
     "created_at": "2026-10-23T03:42:51Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "合集·素材与索引导航"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "huajiao1998/dsh-tavern-sqlite-v2",
@@ -298,8 +572,21 @@
     "created_at": "2026-10-05T08:37:31Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "桥接·兼容与数据接驳"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "SQLite 会话存储接管插件：将聊天、会话事件与 MVU 历史改用 SQLite 增量管理，优化长对话读写与尾部回退",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "chen731215-dev/dsh-tavern-v3",
@@ -321,8 +608,27 @@
     "created_at": "2026-12-02T14:07:01Z",
     "homepage": "https://github.com/chen731215-dev/dsh-tavern-v3",
     "open_issues": 2,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "host:ctx.tavern",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": [
+      "检出 ctx.tavern 接口"
+    ]
   },
   {
     "full_name": "RiemannRe3/DSH-RolePlay",
@@ -345,8 +651,18 @@
     "created_at": "2026-08-25T18:45:33Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh tavern 插件",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "jerryzmtz/dsh-tavern-galgame",
@@ -366,8 +682,20 @@
     "created_at": "2026-10-17T00:54:38Z",
     "homepage": "",
     "open_issues": 10,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "koabop/dsh-tavern-STcontext",
@@ -387,8 +715,20 @@
     "created_at": "2026-11-02T09:32:35Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "导入 SillyTavern 预设并以隔离上下文重新生成正文，保留美化前消息源文（*已部分内置*）",
+    "builtin": true,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "makenwjz/dsh-novel-tavern",
@@ -415,8 +755,20 @@
     "created_at": "2026-08-19T07:41:01Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "the-beating-light-of-the-nail/awesome-dsh-tavern",
@@ -446,8 +798,23 @@
     "created_at": "2026-09-11T00:39:00Z",
     "homepage": "https://dshmarket.dev",
     "open_issues": 1,
-    "matched_query": "tavern plugin in:description",
-    "category": "合集·素材与索引导航"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "ufo5106/dsh-tavern-autoproof",
@@ -467,8 +834,30 @@
     "created_at": "2026-11-14T04:28:28Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "host:ctx.tavern",
+      "host:onTurnSettled",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "澄文 AutoProof：自适应叙事精修与去 AI 味引擎，支持生成前多轮文风恒温、本地 0-Token 净化、并行精编与可回溯校审",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "写作·文风与叙事",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "wuhehen176/ST-bridge",
@@ -496,8 +885,20 @@
     "created_at": "2026-10-27T06:36:35Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "桥接·兼容与数据接驳"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "桥接·兼容与数据接驳",
+    "marks": []
   },
   {
     "full_name": "SUNNYYUBER/DSH-Tavern-for-Android",
@@ -528,8 +929,20 @@
     "created_at": "2026-09-19T08:32:00Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "weixinlll/dshcard-pokemon",
@@ -555,8 +968,29 @@
     "created_at": "2026-10-29T11:23:14Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "code:dshcard",
+      "host:mvuSettlementProvider",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "Star-Guest/dsh-plugin-tavern",
@@ -578,8 +1012,21 @@
     "created_at": "2026-08-22T02:10:43Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "XGUIMAX/dsh-tavern-card-updater",
@@ -599,8 +1046,20 @@
     "created_at": "2026-09-17T12:48:32Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "人物卡更新器：监控作者发布页，一键检测人物卡新版、比对差异并合并更新",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "flizzywine/dsh-tavern-white-glove",
@@ -620,8 +1079,21 @@
     "created_at": "2026-11-24T07:12:31Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "白手套纯净写作插件：把世界书查询、变量读取与工具调用交给白手套 Agent，让前台模型专注生成正文（详见[白手套与游玩成就](白手套与游玩成就)）",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "tk553521/dsh-tavern",
@@ -648,8 +1120,27 @@
     "created_at": "2026-08-16T01:51:57Z",
     "homepage": "",
     "open_issues": 3,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "host:ctx.tavern",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": [
+      "检出 ctx.tavern 接口"
+    ]
   },
   {
     "full_name": "weixinlll/dsh-tavern-game",
@@ -669,8 +1160,61 @@
     "created_at": "2026-10-22T14:40:37Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "回合制战斗插件：从当前剧情与 MVU 整理队伍、技能与补给，全屏回合制战斗结算并回填续写",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
+  },
+  {
+    "full_name": "SiriusWJ/dsh-rp-tools",
+    "name": "dsh-rp-tools",
+    "owner": "SiriusWJ",
+    "description": "跑团 / DM 工具插件（DeepSeek Harness）：中立随机裁决 + 本地 ComfyUI 配图 + 按会话隔离的战役配置（角色卡 / 世界 / 随机表）。TTRPG/DM tools for dsh: dice, local ComfyUI illustrations, per-session campaign state.",
+    "html_url": "https://github.com/SiriusWJ/dsh-rp-tools",
+    "stars": 4,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [
+      "comfyui",
+      "deepseek-harness",
+      "dsh-plugin",
+      "dungeon-master",
+      "image-generation",
+      "trpg",
+      "ttrpg"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-13T09:03:35Z",
+    "updated_at": "2026-11-05T05:20:50Z",
+    "created_at": "2026-09-11T19:58:52Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "WhichWitchWin/character-archives",
@@ -699,8 +1243,21 @@
     "created_at": "2026-11-06T09:17:18Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "人物档案馆：让 NPC 记住各自知道与不知道的信息，避免角色串知",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "XGUIMAX/dsh-tavern-wrongbook",
@@ -728,8 +1285,61 @@
     "created_at": "2026-09-23T17:46:34Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "错题库：按人物卡分类记录调试中踩过的坑，调试时先查本卡、再跨卡检索",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
+  },
+  {
+    "full_name": "wanrenhuifu/NovelNovel",
+    "name": "NovelNovel",
+    "owner": "wanrenhuifu",
+    "description": "DeepSeek Harness 插件：让 agent 用 novel_* 工具写小说（章节 / SillyTavern 角色卡 / 世界观词条 / 写作预设 / 上下文组装 / 导出），数据落工作区文件",
+    "html_url": "https://github.com/wanrenhuifu/NovelNovel",
+    "stars": 4,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "ai-writing",
+      "character-card",
+      "cordis",
+      "deepseek-harness",
+      "dsh-plugin",
+      "sillytavern"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-01T16:37:20Z",
+    "updated_at": "2026-12-10T22:33:25Z",
+    "created_at": "2026-08-20T19:11:25Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "weixinlll/dshcard-genshin",
@@ -749,8 +1359,71 @@
     "created_at": "2026-11-20T11:36:40Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "code:dshcard",
+      "host:ctx.tavern",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
+  },
+  {
+    "full_name": "xia-sc/dsh-cc-studio",
+    "name": "dsh-cc-studio",
+    "owner": "xia-sc",
+    "description": "dsh-cc-studio · CCv3 角色卡工坊 从一句话点子到可导入 SillyTavern / Risu 的 chara_card_v3。专治「只有点子，世界观薄弱」。",
+    "html_url": "https://github.com/xia-sc/dsh-cc-studio",
+    "stars": 4,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [
+      "ccv3",
+      "dsh",
+      "dsh-pack",
+      "dsh-plugin",
+      "dsh-plugins",
+      "risuai",
+      "sillytavern",
+      "worldbook"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-12T15:44:37Z",
+    "updated_at": "2026-11-27T02:59:48Z",
+    "created_at": "2026-08-21T06:37:52Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "ActivityTime/dsh-free-search-fork-for-dsht",
@@ -770,8 +1443,20 @@
     "created_at": "2026-10-17T22:54:50Z",
     "homepage": "https://github.com/flizzywine/dsh-tavern/discussions",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "LanceLRQ/dsh-aha-tavern",
@@ -796,8 +1481,23 @@
     "created_at": "2026-10-08T03:10:35Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "Arktis-Jaeger/dsh-tavern-mode",
@@ -825,8 +1525,22 @@
     "created_at": "2026-10-13T23:30:06Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "LiweiDonVee/dsh-tavern-renderer",
@@ -849,8 +1563,20 @@
     "created_at": "2026-09-08T02:16:34Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "XuanFunni/dsh-tavern-gen",
@@ -870,8 +1596,21 @@
     "created_at": "2026-11-02T05:07:49Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "卡片工作台交互式生图插件：先与 Agent 商量画风与提示词，确认后再调用生图渠道出图",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "aipaigyx/wan-tavern",
@@ -896,8 +1635,18 @@
     "created_at": "2026-08-20T13:55:36Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "chen731215-dev/dsh-muv-engine",
@@ -917,8 +1666,20 @@
     "created_at": "2026-10-22T05:18:05Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "flizzywine/dshcard-linwei",
@@ -938,8 +1699,28 @@
     "created_at": "2026-12-06T05:13:31Z",
     "homepage": "",
     "open_issues": 2,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "code:dshcard",
+      "host:ctx.tavern",
+      "host:registerGameModeView",
+      "package.json:dsh.client.inject=dsh-tavern-plugin"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "swp-z/dsh-tavern-card-grid",
@@ -959,8 +1740,21 @@
     "created_at": "2026-10-17T06:37:21Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "人物卡宫格视图插件：2–6 列可调高密度宫格展示人物卡库与选卡窗口（*本体已吸收精简版宫格视图*）",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "victorygod/dsh-tavern-fengyue",
@@ -992,8 +1786,58 @@
     "created_at": "2026-09-22T16:47:52Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
+  },
+  {
+    "full_name": "wanghehe123/dsh-Friend",
+    "name": "dsh-Friend",
+    "owner": "wanghehe123",
+    "description": "人格化伴侣插件 for DeepSeek Harness：角色卡、语音、Live2D、本地记忆与工作陪伴。",
+    "html_url": "https://github.com/wanghehe123/dsh-Friend",
+    "stars": 2,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "live2d"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-08-15T05:38:38Z",
+    "updated_at": "2026-11-14T06:17:08Z",
+    "created_at": "2026-08-13T17:37:12Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "xyf6696416/dsh-tavern-bridge",
@@ -1013,8 +1857,21 @@
     "created_at": "2026-11-07T16:30:08Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "桥接·兼容与数据接驳"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "桥接·兼容与数据接驳",
+    "marks": []
   },
   {
     "full_name": "0x18d/dsh-tavern-v2",
@@ -1034,8 +1891,22 @@
     "created_at": "2026-09-12T10:00:31Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "3121455692atou-sudo/dsh-tavern-mode",
@@ -1060,8 +1931,20 @@
     "created_at": "2026-09-12T13:40:44Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "CXY1523/dsh-swipe",
@@ -1081,8 +1964,20 @@
     "created_at": "2026-09-12T14:16:34Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "DrifterJD/ZITI",
@@ -1102,8 +1997,20 @@
     "created_at": "2026-10-19T12:17:38Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "DrifterJD/dsh-tavern-shortcut",
@@ -1123,8 +2030,20 @@
     "created_at": "2026-10-19T12:50:41Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "Windows 桌面快捷方式插件：生成独立酒馆桌面图标，将酒馆与 DSH 工作页分离为两个窗口",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "EricFour1944/dsh-tavern-tcode-esp32-controller",
@@ -1144,8 +2063,21 @@
     "created_at": "2026-10-29T17:14:00Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "硬件联动（18+）",
+    "official_desc": "OSR2 / SR6 中文控制器（TCode over WiFi / 串口，ESP32 通用）：动作库、AI 编排与 WebGL 3D 预览，18+ 测试版，使用前请阅读仓库安全说明",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "硬件联动（18+）",
+    "marks": []
   },
   {
     "full_name": "JshGao/dsh-tavern-server",
@@ -1172,8 +2104,21 @@
     "created_at": "2026-09-17T23:14:17Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "SilverLark257/dsh-tavern-adventure-medal",
@@ -1193,8 +2138,20 @@
     "created_at": "2026-11-22T10:47:55Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "冒险奖牌生成器：读取角色卡与存档轮数，生成可保存的 1080×1440 战绩奖牌（*本体游玩成就插件基于此演进*）",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "araragiritsu/dsh-tavern-image-dock",
@@ -1214,8 +2171,21 @@
     "created_at": "2026-10-27T15:40:12Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "侧栏生图面板：将当前局插图固定在右侧栏常驻展示，支持历史缩略图切换、补画与一键导出 PNG",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-desktop-pet",
@@ -1241,8 +2211,23 @@
     "created_at": "2026-10-18T04:44:00Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "Live2D 桌宠插件：悬浮展示 Live2D 模型，跟着正文吐槽、按情绪换表情，可接入 Tavern 配音渠道",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-fate-dice",
@@ -1262,8 +2247,21 @@
     "created_at": "2026-11-15T11:50:34Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "命运之骰 2.0：真随机动态行动检定、角色能力推演、移动端动画，与叙事阻尼器双向联动（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)）",
+    "builtin": true,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-rewrite",
@@ -1288,8 +2286,22 @@
     "created_at": "2026-10-20T14:07:22Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "revnovel 润色：正文边写边润（或写完后整段润色），调用 revnovel OpenAI 兼容 API 改写并写入存档",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "chen731215-dev/dsh-muv-table",
@@ -1309,8 +2321,20 @@
     "created_at": "2026-10-22T05:18:13Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "crrvx/dsh-tavern-page-switch",
@@ -1332,8 +2356,21 @@
     "created_at": "2026-11-21T12:31:34Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "左侧栏页面切换：在酒馆与 DSH 原生左栏视图之间一键切换，保持对话与右侧面板不变",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "dearacknowl/dsh-tavern-knock-knock",
@@ -1356,8 +2393,31 @@
     "created_at": "2026-10-17T18:01:22Z",
     "homepage": "https://github.com/dearacknowl/dsh-tavern-knock-knock/releases/latest",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "host:ctx.tavern",
+      "host:onTurnSettled",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "敲敲门（长局后续提醒）：记录约定、托办与来信，到时间提醒正文触发后续事件",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "游戏·玩法与剧情",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "flizzywine/dshcard-newport-2038-engine",
@@ -1377,8 +2437,19 @@
     "created_at": "2026-12-05T17:42:43Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "gluztm/dsh-chief-hub",
@@ -1398,8 +2469,19 @@
     "created_at": "2026-12-12T09:41:04Z",
     "homepage": "https://github.com/gluztm/dsh-chief",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "kiska666888/dsh-tavern-lite",
@@ -1425,8 +2507,20 @@
     "created_at": "2026-11-28T12:44:10Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "leonardwwq/dsh-tavern",
@@ -1452,8 +2546,20 @@
     "created_at": "2026-10-29T08:45:04Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "molia1911/DSHT-Program-Card",
@@ -1473,8 +2579,18 @@
     "created_at": "2026-12-11T16:24:40Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsht plugin",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsht plugin"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "nanshan69/dsh-tavern-harmony",
@@ -1494,8 +2610,20 @@
     "created_at": "2026-10-22T08:00:12Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "niaonhu001/dsh-live-tavern-lite",
@@ -1515,8 +2643,22 @@
     "created_at": "2026-10-25T02:43:32Z",
     "homepage": "",
     "open_issues": 1,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "swp-z/dsh-tavern-mvupanel",
@@ -1536,8 +2678,21 @@
     "created_at": "2026-10-14T15:45:20Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "人物卡 MVU 极速转换插件：支持批量 0-Token 毫秒级转换人物卡并注入固定状态面板",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "1015677515/holo-tavern-assets",
@@ -1557,8 +2712,18 @@
     "created_at": "2026-11-03T08:10:46Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "合集·素材与索引导航"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "合集·素材与索引导航",
+    "marks": []
   },
   {
     "full_name": "2380557712/dsh-tavern",
@@ -1578,8 +2743,20 @@
     "created_at": "2026-08-14T23:33:41Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "ActivityTime/dsh-bubble-quote-ink",
@@ -1599,8 +2776,18 @@
     "created_at": "2026-11-08T06:32:51Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "ActivityTime/dsh-session-prefix-supplement",
@@ -1620,8 +2807,18 @@
     "created_at": "2026-11-28T13:56:46Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "ActivityTime/dsh-tavern-cards",
@@ -1641,8 +2838,20 @@
     "created_at": "2026-12-07T17:01:23Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "ActivityTime/narrative-anchor",
@@ -1662,8 +2871,20 @@
     "created_at": "2026-10-14T18:20:06Z",
     "homepage": "https://github.com/flizzywine/dsh-tavern",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "Chey473/dsh-tavern-card-diff",
@@ -1683,8 +2904,20 @@
     "created_at": "2026-11-27T11:26:03Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "改卡历史与差异对比：记录人物卡每次改动，支持版本对比与按字段选择性恢复",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "LYH123321/dsh-tavern-manager",
@@ -1704,8 +2937,20 @@
     "created_at": "2026-11-11T13:01:15Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "Lindemellis/dsh-tavern-extras",
@@ -1731,8 +2976,23 @@
     "created_at": "2026-10-07T10:38:58Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "写作·叙事与文本处理"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "附加功能包：支持「编辑上一条发言」一键回退重发，以及带子 Agent 审阅的长篇写作模式",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "Lindemellis/dsh-tavern-preset-roles",
@@ -1757,8 +3017,23 @@
     "created_at": "2026-10-07T10:38:51Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "游玩时让 SillyTavern 预设条目按自身 `role`（system / user / assistant）发送，不再统一强制改写",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "LingYuYue1/dsh-tavern-bridge",
@@ -1778,8 +3053,20 @@
     "created_at": "2026-11-12T17:29:35Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "NianPrime/dsh-tavern-message-actions",
@@ -1799,8 +3086,60 @@
     "created_at": "2026-10-09T12:28:15Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "消息操作插件：提供复制、历史正文编辑、分支、删除与按轮回退功能",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
+  },
+  {
+    "full_name": "Nico233333/dsh-persona",
+    "name": "dsh-persona",
+    "owner": "Nico233333",
+    "description": "Global persona system for DeepSeek Harness: one persona mounted across every session, dedicated persona page, editable card library, any-format import.",
+    "html_url": "https://github.com/Nico233333/dsh-persona",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [
+      "character-card",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "persona",
+      "sillytavern"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-06T13:58:06Z",
+    "updated_at": "2026-11-06T16:53:17Z",
+    "created_at": "2026-11-06T16:47:01Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-supplement"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "PatrickSink/dsh-tavern-image-runninghub",
@@ -1820,8 +3159,20 @@
     "created_at": "2026-10-17T01:52:35Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "`dsh-tavern-image` 的社区分支，额外适配 RunningHub 等扩展能力",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "PawNzZi/hdsh-tavern",
@@ -1841,8 +3192,18 @@
     "created_at": "2026-11-01T05:19:12Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "SereinLeaves/dsh-tavern-public",
@@ -1862,8 +3223,20 @@
     "created_at": "2026-11-08T02:57:46Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "SilverLark257/DSHT-Skin-Engine",
@@ -1892,8 +3265,20 @@
     "created_at": "2026-11-03T06:00:34Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "topic:dsh-tavern",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern plugin",
+      "repo:dsht plugin",
+      "repo:topic:dsh-tavern"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "配图、视觉、皮肤与桌宠",
+    "official_desc": "皮肤引擎（`dsh-tavern-skin-engine`）：token 变量层、分区/组件/字体定制与完整主题包导入导出，与内置皮肤共存",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "Sophiacyl/dsh-tavern-lwb",
@@ -1913,8 +3298,20 @@
     "created_at": "2026-11-15T15:10:51Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "LWB Bridge（基于 LittleWhiteBox 小白X）：提供受限 State2、便携记忆包导入导出、手动总结候选与只读宏模板",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "Stocking6869/dshm-tavern",
@@ -1934,8 +3331,20 @@
     "created_at": "2026-11-23T07:50:54Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "Tavern-Kit/dsh-tavern-kit",
@@ -1955,8 +3364,20 @@
     "created_at": "2026-11-19T20:28:01Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "XuanFunni/dsh-tavern-workbench-tasks",
@@ -1976,8 +3397,20 @@
     "created_at": "2026-11-29T13:47:32Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "自定义工作台起始任务：在设置页自由新增卡片工作台起始入口，定制开场预填、上下文继承、系统段与工具范围",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "Z200209/dsh-tavern-kit",
@@ -1997,8 +3430,20 @@
     "created_at": "2026-11-24T15:18:50Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "ZhenyaPav/dsh-deep-tavern",
@@ -2018,8 +3463,22 @@
     "created_at": "2026-09-06T09:25:38Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-plot-compass",
@@ -2039,8 +3498,21 @@
     "created_at": "2026-11-16T03:07:02Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "游戏·玩法与剧情"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "剧情罗盘：今期 / 中期 / 长期多路线分支推演、盲盒防剧透、脑暴对话、自动节拍核对与分叉试玩（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)）",
+    "builtin": true,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-tool-trace-cleaner",
@@ -2060,8 +3532,19 @@
     "created_at": "2026-11-28T14:00:57Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "清理前台读变量、Skill、查世界书、召回历史在上下文与正文中的痕迹（*已内置于本体*）",
+    "builtin": true,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "bigmalove/dsh-tavern-worldbook-panel",
@@ -2081,8 +3564,21 @@
     "created_at": "2026-10-20T04:40:49Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "加强版世界书面板：提供换书、开关条目、大窗编辑、查找替换、常用条目、文件夹分类与移动端标签页",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "clanso/dsh-tavern-chat-search",
@@ -2102,29 +3598,20 @@
     "created_at": "2026-10-27T17:28:01Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
-  },
-  {
-    "full_name": "danofsteele/dsHtml2ImagePlugin",
-    "name": "dsHtml2ImagePlugin",
-    "owner": "danofsteele",
-    "description": "",
-    "html_url": "https://github.com/danofsteele/dsHtml2ImagePlugin",
-    "stars": 0,
-    "forks": 0,
-    "language": "",
-    "license": "",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2012-02-23T16:21:43Z",
-    "updated_at": "2013-10-15T10:43:31Z",
-    "created_at": "2012-02-23T11:12:53Z",
-    "homepage": "",
-    "open_issues": 0,
-    "matched_query": "dsht plugin",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "搜对话：在右侧栏按关键词或自然语言情节描述搜索长对话，点击结果跳转并高亮原句",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "edz017/dsh-tavern-mvu-test",
@@ -2144,8 +3631,51 @@
     "created_at": "2026-11-26T15:44:52Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
+  },
+  {
+    "full_name": "edz017/dsh-tavern-mvu-test-browser",
+    "name": "dsh-tavern-mvu-test-browser",
+    "owner": "edz017",
+    "description": "DSH 酒馆 MVU 卡自动测试（浏览器版）：走真实游玩链路，变量读服务端回执",
+    "html_url": "https://github.com/edz017/dsh-tavern-mvu-test-browser",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "NOASSERTION",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-15T03:46:22Z",
+    "updated_at": "2026-12-15T03:46:45Z",
+    "created_at": "2026-11-26T21:23:24Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "frankfurtlin/dsh-tavern",
@@ -2174,8 +3704,20 @@
     "created_at": "2026-11-19T06:52:37Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "fuyiyi1982/dsh-tavern",
@@ -2195,8 +3737,25 @@
     "created_at": "2026-12-07T13:08:02Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "gaogzs/tavern-image-people-library",
@@ -2216,29 +3775,49 @@
     "created_at": "2026-12-10T14:29:42Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh tavern 插件",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh tavern 插件"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
-    "full_name": "gundamff/lx04-dsh-plugin",
-    "name": "lx04-dsh-plugin",
-    "owner": "gundamff",
-    "description": "Pure DeepSeek Harness (DSH) companion plugin for 老爱桌面 / LX04 speaker — not DSH Tavern",
-    "html_url": "https://github.com/gundamff/lx04-dsh-plugin",
+    "full_name": "huajiao1998/dsh-tavern-sqlite-v1",
+    "name": "dsh-tavern-sqlite-v1",
+    "owner": "huajiao1998",
+    "description": "DSH Tavern SQLite V1：原档只读、新ID数据库分叉、纯尾回退与本地优先SH装卸",
+    "html_url": "https://github.com/huajiao1998/dsh-tavern-sqlite-v1",
     "stars": 0,
     "forks": 0,
     "language": "JavaScript",
-    "license": "",
+    "license": "AGPL-3.0",
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-07T13:15:48Z",
-    "updated_at": "2026-12-06T14:31:02Z",
-    "created_at": "2026-12-06T14:30:53Z",
+    "pushed_at": "2026-10-03T15:23:27Z",
+    "updated_at": "2026-10-03T15:23:31Z",
+    "created_at": "2026-10-03T11:20:30Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "语音与朗读"
+    "sources": [
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "SQLite 会话存储接管插件：将聊天、会话事件与 MVU 历史改用 SQLite 增量管理，优化长对话读写与尾部回退",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "itdogwowo/dsh-tavern",
@@ -2258,8 +3837,20 @@
     "created_at": "2026-09-18T02:17:09Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "jonah791/dsh-dream-tavern",
@@ -2283,8 +3874,20 @@
     "created_at": "2026-09-21T16:51:59Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "kataomoi0322/visualize_dsh_tavern_wiki",
@@ -2304,8 +3907,22 @@
     "created_at": "2026-11-30T09:29:06Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": []
   },
   {
     "full_name": "lurenyi4/dsh-tavern",
@@ -2325,8 +3942,20 @@
     "created_at": "2026-10-05T11:00:46Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "melanicarus-droid/dsh-tavern-plugin-wbmonitor",
@@ -2346,8 +3975,21 @@
     "created_at": "2026-12-12T23:36:33Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "mimangxiaoye/dsh-tavern-helper",
@@ -2367,8 +4009,51 @@
     "created_at": "2026-12-14T05:34:51Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "桥接·兼容与数据接驳"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "桥接·兼容与数据接驳",
+    "marks": []
+  },
+  {
+    "full_name": "n4na41/DSH-Tavern-for-fnOS",
+    "name": "DSH-Tavern-for-fnOS",
+    "owner": "n4na41",
+    "description": "将 dsh-tavern 封装为飞牛 fnOS 原生应用包，并提供可视化管理界面。",
+    "html_url": "https://github.com/n4na41/DSH-Tavern-for-fnOS",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-09-14T10:45:11Z",
+    "updated_at": "2026-09-14T10:44:26Z",
+    "created_at": "2026-09-13T18:38:03Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
   },
   {
     "full_name": "nanshan69/dsh-tavern-gate",
@@ -2388,8 +4073,20 @@
     "created_at": "2026-10-20T17:37:15Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "plokid/dsh-tavern-style-library",
@@ -2413,8 +4110,23 @@
     "created_at": "2026-11-01T03:27:46Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "合集·素材与索引导航"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:topic:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name",
+      "repo:topic:tavern-plugin"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "写作、文风与上下文增强",
+    "official_desc": "参考样文库：摘录喜欢的文章片段按笔调打标签，游玩时逐字注入样文，并可提炼风格卡",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": []
   },
   {
     "full_name": "qingwusuan/dsh-tavern-persona",
@@ -2434,8 +4146,20 @@
     "created_at": "2026-10-20T19:07:37Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": []
   },
   {
     "full_name": "rappa850/dsh-tavern",
@@ -2455,8 +4179,20 @@
     "created_at": "2026-09-15T09:56:21Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "sadwen/dsh-tavern-import",
@@ -2476,29 +4212,20 @@
     "created_at": "2026-11-14T09:39:28Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "角色卡·世界书·记忆与预设"
-  },
-  {
-    "full_name": "shady2713/DSHTEST",
-    "name": "DSHTEST",
-    "owner": "shady2713",
-    "description": "Web testing development and installable DSH plugin plan",
-    "html_url": "https://github.com/shady2713/DSHTEST",
-    "stars": 0,
-    "forks": 0,
-    "language": "TypeScript",
-    "license": "MIT",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-10-21T20:07:16Z",
-    "updated_at": "2026-10-04T06:59:14Z",
-    "created_at": "2026-10-04T05:16:54Z",
-    "homepage": "",
-    "open_issues": 12,
-    "matched_query": "dsht plugin",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "侧栏一键导入：粘贴链接或选择本地文件，直接导入人物卡、世界书、预设、正则包与剧本素材",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "sjennxienkdi/dsh-tavern-bundle",
@@ -2518,8 +4245,20 @@
     "created_at": "2026-08-26T02:31:21Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
   },
   {
     "full_name": "tridkx/dsh-skill-tavern-ops",
@@ -2539,8 +4278,66 @@
     "created_at": "2026-08-30T10:02:39Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "工具与增强"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
+  },
+  {
+    "full_name": "wanwamT/Ash-Workshop",
+    "name": "Ash-Workshop",
+    "owner": "wanwamT",
+    "description": "Ash 的个人作品与前端修改归档：安装包、对应源码及恢复说明；各项目保留原许可",
+    "html_url": "https://github.com/wanwamT/Ash-Workshop",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-11-19T06:05:12Z",
+    "updated_at": "2026-11-19T06:39:57Z",
+    "created_at": "2026-11-03T02:55:38Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "client:registerTextMarker",
+      "code:dshcard",
+      "code:tavern-user-plugin",
+      "host:ctx.tavern",
+      "host:mvuSettlementProvider",
+      "host:onTurnSettled",
+      "host:registerGameModeView",
+      "host:worldbookStrategy",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": true,
+    "category": "合集·素材与索引导航",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "win10ogod/dsh-tavern-room",
@@ -2560,8 +4357,22 @@
     "created_at": "2026-09-28T15:47:11Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "tavern plugin in:description",
-    "category": "生图·视觉·皮肤与界面"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": []
   },
   {
     "full_name": "xllibj-cmd/dsh-tavern",
@@ -2581,8 +4392,20 @@
     "created_at": "2026-12-12T10:04:37Z",
     "homepage": "",
     "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "完整酒馆实现与衍生分支"
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "完整酒馆实现与衍生分支",
+    "marks": []
   },
   {
     "full_name": "yao00jun/dsh-tavern-narrative-anchor",
@@ -2601,8 +4424,82 @@
     "updated_at": "2026-10-13T16:10:49Z",
     "created_at": "2026-10-12T18:30:51Z",
     "homepage": "",
-    "open_issues": 0,
-    "matched_query": "dsh-tavern in:name,description",
-    "category": "写作·叙事与文本处理"
+    "open_issues": 1,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "叙事锚定与多维记忆管理插件（Narrative Anchor v2）",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
+  },
+  {
+    "full_name": "ActivityTime/dsh-bubble-lite",
+    "name": "dsh-bubble-lite",
+    "owner": "ActivityTime",
+    "description": "独立对话气泡渲染插件：不依赖舞台角色表，按 `【名字】（动作）〈译文〉「台词」` 格式渲染气泡，支持头像、稳定配色与复用酒馆配音后台",
+    "html_url": "https://github.com/ActivityTime/dsh-bubble-lite",
+    "stars": null,
+    "forks": null,
+    "language": "",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "",
+    "updated_at": "",
+    "created_at": "",
+    "homepage": "",
+    "open_issues": null,
+    "sources": [
+      "official-wiki"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "界面、交互与对话管理",
+    "official_desc": "独立对话气泡渲染插件：不依赖舞台角色表，按 `【名字】（动作）〈译文〉「台词」` 格式渲染气泡，支持头像、稳定配色与复用酒馆配音后台",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": []
+  },
+  {
+    "full_name": "Roivasu/dsh-ruby-runtime",
+    "name": "dsh-ruby-runtime",
+    "owner": "Roivasu",
+    "description": "RUBY 卡周期分析执行器：按卡内 `RubyAnalyzer` 契约在后台自动排期执行分析并将结果回注到下一轮，不改卡、不写世界书",
+    "html_url": "https://github.com/Roivasu/dsh-ruby-runtime",
+    "stars": null,
+    "forks": null,
+    "language": "",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "",
+    "updated_at": "",
+    "created_at": "",
+    "homepage": "",
+    "open_issues": null,
+    "sources": [
+      "official-wiki"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "剧情、玩法与记忆扩展",
+    "official_desc": "RUBY 卡周期分析执行器：按卡内 `RubyAnalyzer` 契约在后台自动排期执行分析并将结果回注到下一轮，不改卡、不写世界书",
+    "builtin": false,
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
   }
 ]
