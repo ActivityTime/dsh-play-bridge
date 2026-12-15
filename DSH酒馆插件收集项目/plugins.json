@@ -36,6 +36,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -80,16 +81,23 @@
       "repo:tavern plugin in:description"
     ],
     "code_features": [
-      "client:__ModuleLoader__"
+      "client:__ModuleLoader__",
+      "host:worldbookSource"
     ],
-    "in_scope_reason": "关键词",
+    "in_scope_reason": "代码特征",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面",
+      "世界书策略"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
-    "marks": []
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "LiarMTTT/TavernWeave",
@@ -112,16 +120,21 @@
     "homepage": "",
     "open_issues": 1,
     "sources": [
-      "code-supplement"
+      "code-search"
     ],
     "code_features": [
-      "client:__ModuleLoader__"
+      "client:__ModuleLoader__",
+      "host:worldbookEntries"
     ],
     "in_scope_reason": "关键词",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面",
+      "世界书策略"
+    ],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -162,10 +175,100 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "宿主接口",
+      "浏览器界面",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": [
       "检出 ctx.tavern 接口"
+    ]
+  },
+  {
+    "full_name": "hewzhew/dsh-agent-rp",
+    "name": "dsh-agent-rp",
+    "owner": "hewzhew",
+    "description": "SillyTavern migration and next-generation Agent RP for DSH",
+    "html_url": "https://github.com/hewzhew/dsh-agent-rp",
+    "stars": 218,
+    "forks": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "dsh",
+      "roleplay",
+      "sillytavern"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-09-05T16:31:18Z",
+    "updated_at": "2026-12-06T03:44:01Z",
+    "created_at": "2026-08-13T12:49:30Z",
+    "homepage": "",
+    "open_issues": 11,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:worldbookEntries"
+    ],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "世界书策略"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
+  },
+  {
+    "full_name": "jingyi0605/Codingns4DSH",
+    "name": "Codingns4DSH",
+    "owner": "jingyi0605",
+    "description": "把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。",
+    "html_url": "https://github.com/jingyi0605/Codingns4DSH",
+    "stars": 93,
+    "forks": 12,
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "topics": [
+      "coding-agent",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "terminal"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-15T07:20:54Z",
+    "updated_at": "2026-12-15T06:06:01Z",
+    "created_at": "2026-09-25T00:53:17Z",
+    "homepage": "",
+    "open_issues": 9,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:onTurnSettled"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "轮次回调"
+    ],
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": [
+      "检出插件接口"
     ]
   },
   {
@@ -199,6 +302,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -240,6 +344,10 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -279,6 +387,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -312,6 +423,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -346,6 +458,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -382,7 +495,7 @@
     "homepage": "https://github.com/deepseek-ai/deepseek-harness",
     "open_issues": 1,
     "sources": [
-      "code-supplement"
+      "code-search"
     ],
     "code_features": [
       "package.json:dsh.client"
@@ -392,6 +505,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "标准清单"
+    ],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -434,6 +550,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -475,6 +594,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -516,6 +636,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "剧情自动配图插件，支持 ComfyUI、NovelAI、Gemini 等多种生图服务与人物库（*已内嵌到本体，独立仓库停留在 v3.0.0*）",
     "builtin": true,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -550,6 +671,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -584,6 +708,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "SQLite 会话存储接管插件：将聊天、会话事件与 MVU 历史改用 SQLite 增量管理，优化长对话读写与尾部回退",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -624,6 +749,11 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "宿主接口",
+      "浏览器界面",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": [
@@ -660,6 +790,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -693,6 +824,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -726,6 +858,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "导入 SillyTavern 预设并以隔离上下文重新生成正文，保留美化前消息源文（*已部分内置*）",
     "builtin": true,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -766,6 +899,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -812,6 +946,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -844,7 +979,8 @@
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
       "host:ctx.tavern",
-      "host:onTurnSettled",
+      "host:readTurnData",
+      "host:saveTurnData",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
     ],
@@ -853,6 +989,13 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "澄文 AutoProof：自适应叙事精修与去 AI 味引擎，支持生成前多轮文风恒温、本地 0-Token 净化、并行精编与可回溯校审",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "浏览器界面",
+      "数据持久化",
+      "文档标注"
+    ],
     "has_manifest": true,
     "category": "写作·文风与叙事",
     "marks": [
@@ -896,6 +1039,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "桥接·兼容与数据接驳",
     "marks": []
@@ -940,6 +1084,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -976,8 +1121,11 @@
     "code_features": [
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
+      "client:registerTextMarker",
       "code:dshcard",
       "host:mvuSettlementProvider",
+      "host:readTurnData",
+      "host:saveTurnData",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
     ],
@@ -986,6 +1134,15 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "浏览器界面",
+      "正文渲染",
+      "结算接管",
+      "数据持久化",
+      "卡内插件",
+      "文档标注"
+    ],
     "has_manifest": true,
     "category": "人物卡·工作台与卡内插件",
     "marks": [
@@ -1024,6 +1181,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -1057,6 +1215,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "人物卡更新器：监控作者发布页，一键检测人物卡新版、比对差异并合并更新",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -1091,6 +1250,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "白手套纯净写作插件：把世界书查询、变量读取与工具调用交给白手套 Agent，让前台模型专注生成正文（详见[白手套与游玩成就](白手套与游玩成就)）",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -1136,6 +1296,11 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "宿主接口",
+      "浏览器界面",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": [
@@ -1171,6 +1336,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "回合制战斗插件：从当前剧情与 MVU 整理队伍、技能与补给，全屏回合制战斗结算并回填续写",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -1212,6 +1378,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -1255,6 +1424,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "人物档案馆：让 NPC 记住各自知道与不知道的信息，避免角色串知",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -1297,6 +1467,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "错题库：按人物卡分类记录调试中踩过的坑，调试时先查本卡、再跨卡检索",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -1337,6 +1508,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -1369,6 +1543,9 @@
       "client:__ModuleLoader__+tavernUi",
       "code:dshcard",
       "host:ctx.tavern",
+      "host:readTurnData",
+      "host:saveTurnData",
+      "host:settlementTool",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
     ],
@@ -1377,6 +1554,15 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "浏览器界面",
+      "结算接管",
+      "数据持久化",
+      "卡内插件",
+      "文档标注"
+    ],
     "has_manifest": true,
     "category": "人物卡·工作台与卡内插件",
     "marks": [
@@ -1421,6 +1607,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -1454,6 +1643,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -1495,6 +1685,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -1538,6 +1729,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -1574,6 +1766,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -1608,9 +1801,48 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "卡片工作台交互式生图插件：先与 Agent 商量画风与提示词，确认后再调用生图渠道出图",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
+  },
+  {
+    "full_name": "aam452/dsh-worldbook",
+    "name": "dsh-worldbook",
+    "owner": "aam452",
+    "description": "deepseek harness的世界书插件",
+    "html_url": "https://github.com/aam452/dsh-worldbook",
+    "stars": 2,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-08-24T08:13:12Z",
+    "updated_at": "2026-08-24T08:15:04Z",
+    "created_at": "2026-08-20T20:34:29Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:worldbookSource"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "世界书策略"
+    ],
+    "has_manifest": false,
+    "category": "角色卡·世界书·记忆与预设",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "aipaigyx/wan-tavern",
@@ -1644,6 +1876,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -1677,6 +1910,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -1708,7 +1942,10 @@
       "client:__ModuleLoader__+tavernUi",
       "code:dshcard",
       "host:ctx.tavern",
+      "host:readTurnData",
       "host:registerGameModeView",
+      "host:saveTurnData",
+      "host:settlementTool",
       "package.json:dsh.client.inject=dsh-tavern-plugin"
     ],
     "in_scope_reason": "代码特征",
@@ -1716,6 +1953,15 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "浏览器界面",
+      "结算接管",
+      "独立玩法",
+      "数据持久化",
+      "卡内插件"
+    ],
     "has_manifest": true,
     "category": "人物卡·工作台与卡内插件",
     "marks": [
@@ -1752,6 +1998,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "人物卡宫格视图插件：2–6 列可调高密度宫格展示人物卡库与选卡窗口（*本体已吸收精简版宫格视图*）",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -1797,6 +2044,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -1835,6 +2083,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -1869,6 +2120,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "桥接·兼容与数据接驳",
     "marks": []
@@ -1904,6 +2156,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -1942,6 +2195,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -1975,6 +2229,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -2008,6 +2263,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -2041,6 +2297,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "Windows 桌面快捷方式插件：生成独立酒馆桌面图标，将酒馆与 DSH 工作页分离为两个窗口",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -2075,6 +2332,7 @@
     "official_category": "硬件联动（18+）",
     "official_desc": "OSR2 / SR6 中文控制器（TCode over WiFi / 串口，ESP32 通用）：动作库、AI 编排与 WebGL 3D 预览，18+ 测试版，使用前请阅读仓库安全说明",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "硬件联动（18+）",
     "marks": []
@@ -2116,6 +2374,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -2149,6 +2408,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "冒险奖牌生成器：读取角色卡与存档轮数，生成可保存的 1080×1440 战绩奖牌（*本体游玩成就插件基于此演进*）",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -2183,6 +2443,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "侧栏生图面板：将当前局插图固定在右侧栏常驻展示，支持历史缩略图切换、补画与一键导出 PNG",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -2225,6 +2486,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "Live2D 桌宠插件：悬浮展示 Live2D 模型，跟着正文吐槽、按情绪换表情，可接入 Tavern 配音渠道",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -2259,6 +2521,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "命运之骰 2.0：真随机动态行动检定、角色能力推演、移动端动画，与叙事阻尼器双向联动（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)）",
     "builtin": true,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -2299,6 +2562,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "revnovel 润色：正文边写边润（或写完后整段润色），调用 revnovel OpenAI 兼容 API 改写并写入存档",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -2332,6 +2596,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -2368,6 +2633,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "左侧栏页面切换：在酒馆与 DSH 原生左栏视图之间一键切换，保持对话与右侧面板不变",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -2404,7 +2670,11 @@
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
       "host:ctx.tavern",
-      "host:onTurnSettled",
+      "host:readTurnData",
+      "host:runTask",
+      "host:saveTurnData",
+      "host:versionSignal",
+      "host:worldbookSource",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
     ],
@@ -2413,6 +2683,16 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "敲敲门（长局后续提醒）：记录约定、托办与来信，到时间提醒正文触发后续事件",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "浏览器界面",
+      "世界书策略",
+      "后台任务",
+      "数据持久化",
+      "版本条件",
+      "文档标注"
+    ],
     "has_manifest": true,
     "category": "游戏·玩法与剧情",
     "marks": [
@@ -2447,6 +2727,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -2479,6 +2760,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
@@ -2518,6 +2800,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -2557,6 +2840,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -2588,6 +2872,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -2621,6 +2906,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -2656,6 +2942,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -2690,6 +2979,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "人物卡 MVU 极速转换插件：支持批量 0-Token 毫秒级转换人物卡并注入固定状态面板",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -2721,9 +3011,48 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "合集·素材与索引导航",
     "marks": []
+  },
+  {
+    "full_name": "1362278443/dsh-airp",
+    "name": "dsh-airp",
+    "owner": "1362278443",
+    "description": "",
+    "html_url": "https://github.com/1362278443/dsh-airp",
+    "stars": 0,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-04T09:20:49Z",
+    "updated_at": "2026-11-29T08:35:05Z",
+    "created_at": "2026-11-29T07:47:40Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:worldbookSource"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "世界书策略"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "2380557712/dsh-tavern",
@@ -2754,6 +3083,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -2785,6 +3115,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -2816,6 +3147,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -2849,6 +3181,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -2882,6 +3215,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -2915,6 +3249,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "改卡历史与差异对比：记录人物卡每次改动，支持版本对比与按字段选择性恢复",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -2948,6 +3283,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -2990,6 +3326,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "附加功能包：支持「编辑上一条发言」一键回退重发，以及带子 Agent 审阅的长篇写作模式",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -3031,6 +3368,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "游玩时让 SillyTavern 预设条目按自身 `role`（system / user / assistant）发送，不再统一强制改写",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -3064,6 +3402,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -3096,6 +3435,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "消息操作插件：提供复制、历史正文编辑、分支、删除与按轮回退功能",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -3137,6 +3477,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -3170,6 +3513,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "`dsh-tavern-image` 的社区分支，额外适配 RunningHub 等扩展能力",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -3201,6 +3545,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3234,6 +3579,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3276,6 +3622,7 @@
     "official_category": "配图、视觉、皮肤与桌宠",
     "official_desc": "皮肤引擎（`dsh-tavern-skin-engine`）：token 变量层、分区/组件/字体定制与完整主题包导入导出，与内置皮肤共存",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -3309,6 +3656,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "LWB Bridge（基于 LittleWhiteBox 小白X）：提供受限 State2、便携记忆包导入导出、手动总结候选与只读宏模板",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -3342,6 +3690,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3375,6 +3724,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
     "marks": []
@@ -3408,9 +3758,48 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "自定义工作台起始任务：在设置页自由新增卡片工作台起始入口，定制开场预填、上下文继承、系统段与工具范围",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
+  },
+  {
+    "full_name": "Yuee98/dsh-arbiter",
+    "name": "dsh-arbiter",
+    "owner": "Yuee98",
+    "description": "Permission rules and automated review for DSH; TypeScript project scaffold and design documentation.",
+    "html_url": "https://github.com/Yuee98/dsh-arbiter",
+    "stars": 0,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-13T20:51:22Z",
+    "updated_at": "2026-11-10T08:37:33Z",
+    "created_at": "2026-10-20T15:06:04Z",
+    "homepage": "",
+    "open_issues": 40,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:settlementSection"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "结算接管"
+    ],
+    "has_manifest": false,
+    "category": "生图·视觉·皮肤与桌宠",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "Z200209/dsh-tavern-kit",
@@ -3441,6 +3830,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -3476,6 +3866,9 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3510,6 +3903,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "剧情罗盘：今期 / 中期 / 长期多路线分支推演、盲盒防剧透、脑暴对话、自动节拍核对与分叉试玩（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)）",
     "builtin": true,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -3542,6 +3936,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "清理前台读变量、Skill、查世界书、召回历史在上下文与正文中的痕迹（*已内置于本体*）",
     "builtin": true,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -3576,6 +3971,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "加强版世界书面板：提供换书、开关条目、大窗编辑、查找替换、常用条目、文件夹分类与移动端标签页",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -3609,6 +4005,7 @@
     "official_category": "界面、交互与对话管理",
     "official_desc": "搜对话：在右侧栏按关键词或自然语言情节描述搜索长对话，点击结果跳转并高亮原句",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -3642,6 +4039,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -3673,6 +4071,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -3715,6 +4114,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3753,6 +4153,10 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "浏览器界面",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3784,6 +4188,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -3815,6 +4220,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "SQLite 会话存储接管插件：将聊天、会话事件与 MVU 历史改用 SQLite 增量管理，优化长对话读写与尾部回退",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -3848,6 +4254,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3885,6 +4292,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3913,16 +4321,25 @@
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [
+      "host:settlementTool",
+      "host:worldbookSource",
       "readme:dsh-tavern"
     ],
-    "in_scope_reason": "关键词",
+    "in_scope_reason": "代码特征",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "结算接管",
+      "世界书策略",
+      "文档标注"
+    ],
     "has_manifest": false,
     "category": "生图·视觉·皮肤与桌宠",
-    "marks": []
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "lurenyi4/dsh-tavern",
@@ -3953,6 +4370,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -3987,6 +4405,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -4020,6 +4439,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "桥接·兼容与数据接驳",
     "marks": []
@@ -4051,6 +4471,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
@@ -4084,6 +4505,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -4124,6 +4546,7 @@
     "official_category": "写作、文风与上下文增强",
     "official_desc": "参考样文库：摘录喜欢的文章片段按笔调打标签，游玩时逐字注入样文，并可提炼风格卡",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "写作·文风与叙事",
     "marks": []
@@ -4157,6 +4580,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
     "marks": []
@@ -4190,6 +4614,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -4223,6 +4648,7 @@
     "official_category": "人物卡、工作台与存储工具",
     "official_desc": "侧栏一键导入：粘贴链接或选择本地文件，直接导入人物卡、世界书、预设、正则包与剧本素材",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -4256,6 +4682,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -4289,6 +4716,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
@@ -4317,13 +4745,20 @@
     "code_features": [
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
+      "client:callHost",
       "client:registerTextMarker",
       "code:dshcard",
       "code:tavern-user-plugin",
+      "host:capabilities",
       "host:ctx.tavern",
       "host:mvuSettlementProvider",
-      "host:onTurnSettled",
+      "host:readTurnData",
       "host:registerGameModeView",
+      "host:reply-committed",
+      "host:runTask",
+      "host:saveTurnData",
+      "host:settlementTool",
+      "host:worldbookSource",
       "host:worldbookStrategy",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
@@ -4333,6 +4768,22 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "能力探测",
+      "浏览器界面",
+      "正文渲染",
+      "前端调宿主",
+      "轮次回调",
+      "结算接管",
+      "世界书策略",
+      "独立玩法",
+      "后台任务",
+      "数据持久化",
+      "卡内插件",
+      "文档标注"
+    ],
     "has_manifest": true,
     "category": "合集·素材与索引导航",
     "marks": [
@@ -4370,6 +4821,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "人物卡·工作台与卡内插件",
     "marks": []
@@ -4403,6 +4855,7 @@
     "official_category": "",
     "official_desc": "",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
@@ -4436,6 +4889,7 @@
     "official_category": "剧情、玩法与记忆扩展",
     "official_desc": "叙事锚定与多维记忆管理插件（Narrative Anchor v2）",
     "builtin": false,
+    "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
     "marks": []
@@ -4462,6 +4916,7 @@
       "official-wiki"
     ],
     "code_features": [],
+    "capabilities": [],
     "in_scope_reason": "官方清单",
     "official_listed": true,
     "official_category": "界面、交互与对话管理",
@@ -4493,6 +4948,7 @@
       "official-wiki"
     ],
     "code_features": [],
+    "capabilities": [],
     "in_scope_reason": "官方清单",
     "official_listed": true,
     "official_category": "剧情、玩法与记忆扩展",
