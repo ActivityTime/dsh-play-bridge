@@ -5,8 +5,8 @@
     "owner": "daha1216",
     "description": "DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。",
     "html_url": "https://github.com/daha1216/dsh-adult-tension",
-    "stars": 752,
-    "forks": 75,
+    "stars": 755,
+    "forks": 77,
     "language": "Python",
     "license": "",
     "topics": [
@@ -23,7 +23,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-04T00:01:42Z",
-    "updated_at": "2026-12-16T20:36:38Z",
+    "updated_at": "2026-12-17T19:00:06Z",
     "created_at": "2026-08-19T15:04:31Z",
     "homepage": "",
     "open_issues": 4,
@@ -48,7 +48,7 @@
     "description": "DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers.",
     "html_url": "https://github.com/a86582751/dsh-nexttavern",
     "stars": 274,
-    "forks": 21,
+    "forks": 22,
     "language": "JavaScript",
     "license": "GPL-3.0",
     "topics": [
@@ -67,7 +67,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-14T09:02:24Z",
+    "pushed_at": "2026-12-17T12:23:21Z",
     "updated_at": "2026-12-16T14:15:38Z",
     "created_at": "2026-09-11T13:46:21Z",
     "homepage": "https://a86582751.github.io/dsh-nexttavern/",
@@ -105,8 +105,8 @@
     "owner": "LiarMTTT",
     "description": "Noncommercial Agent Skills for SillyTavern rolecard engineering.",
     "html_url": "https://github.com/LiarMTTT/TavernWeave",
-    "stars": 266,
-    "forks": 25,
+    "stars": 267,
+    "forks": 24,
     "language": "JavaScript",
     "license": "NOASSERTION",
     "topics": [
@@ -115,7 +115,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-15T10:55:10Z",
-    "updated_at": "2026-12-16T12:14:35Z",
+    "updated_at": "2026-12-17T14:49:40Z",
     "created_at": "2026-07-22T08:56:01Z",
     "homepage": "",
     "open_issues": 1,
@@ -250,7 +250,7 @@
     "updated_at": "2026-12-16T00:46:38Z",
     "created_at": "2026-09-25T00:53:17Z",
     "homepage": "",
-    "open_issues": 2,
+    "open_issues": 3,
     "sources": [
       "code-search"
     ],
@@ -728,7 +728,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T13:51:19Z",
+    "pushed_at": "2026-12-17T11:11:52Z",
     "updated_at": "2026-12-15T15:01:39Z",
     "created_at": "2026-12-02T14:07:01Z",
     "homepage": "https://github.com/chen731215-dev/dsh-tavern-v3",
@@ -964,7 +964,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T10:56:54Z",
+    "pushed_at": "2026-12-17T14:26:56Z",
     "updated_at": "2026-12-06T16:49:16Z",
     "created_at": "2026-11-14T04:28:28Z",
     "homepage": "",
@@ -1778,7 +1778,7 @@
     "description": "DSH Tavern 卡片工作台的生图插件",
     "html_url": "https://github.com/XuanFunni/dsh-tavern-gen",
     "stars": 2,
-    "forks": 1,
+    "forks": 0,
     "language": "JavaScript",
     "license": "MIT",
     "topics": [],
@@ -1788,7 +1788,7 @@
     "updated_at": "2026-11-17T13:33:49Z",
     "created_at": "2026-11-02T05:07:49Z",
     "homepage": "",
-    "open_issues": 1,
+    "open_issues": 0,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh tavern 插件",
@@ -2053,7 +2053,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T13:32:00Z",
+    "pushed_at": "2026-12-17T14:26:46Z",
     "updated_at": "2026-12-16T17:28:25Z",
     "created_at": "2026-12-16T13:26:31Z",
     "homepage": "",
@@ -2286,7 +2286,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T13:04:14Z",
+    "pushed_at": "2026-12-17T13:42:54Z",
     "updated_at": "2026-12-16T11:41:32Z",
     "created_at": "2026-12-13T10:28:49Z",
     "homepage": "https://644-l.github.io/touhou-gensokyo--kb/",
@@ -2296,19 +2296,24 @@
       "repo:dsh-tavern in:name,description"
     ],
     "code_features": [
-      "client:__ModuleLoader__"
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "package.json:dsh.client.inject=dsh-tavern-plugin"
     ],
-    "in_scope_reason": "关键词",
+    "in_scope_reason": "代码特征",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
     "capabilities": [
+      "标准清单",
       "浏览器界面"
     ],
-    "has_manifest": false,
+    "has_manifest": true,
     "category": "角色卡·世界书·记忆与预设",
-    "marks": []
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "ActivityTime/dsh-play-bridge",
@@ -2323,7 +2328,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-15T22:05:19Z",
+    "pushed_at": "2026-12-16T20:47:17Z",
     "updated_at": "2026-12-16T08:13:04Z",
     "created_at": "2026-12-14T06:21:09Z",
     "homepage": "",
@@ -3181,7 +3186,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T15:04:26Z",
+    "pushed_at": "2026-12-17T07:20:12Z",
     "updated_at": "2026-11-29T08:35:05Z",
     "created_at": "2026-11-29T07:47:40Z",
     "homepage": "",
@@ -3317,7 +3322,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-09T18:15:31Z",
+    "pushed_at": "2026-12-17T05:47:08Z",
     "updated_at": "2026-12-07T17:06:35Z",
     "created_at": "2026-12-07T17:01:23Z",
     "homepage": "",
@@ -4406,44 +4411,6 @@
     "marks": []
   },
   {
-    "full_name": "jonah791/dsh-dream-tavern",
-    "name": "dsh-dream-tavern",
-    "owner": "jonah791",
-    "description": "基于 DeepSeek Harness 的文字游戏宿主：每次模型请求都产出逐字节可验的上下文装配单（SillyTavern 人物卡/世界书迁移 + 三 Agent 职责互斥 + 原子回退）",
-    "html_url": "https://github.com/jonah791/dsh-dream-tavern",
-    "stars": 0,
-    "forks": 0,
-    "language": "TypeScript",
-    "license": "",
-    "topics": [
-      "deepseek-harness",
-      "dsh-plugin",
-      "sillytavern"
-    ],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-11-12T03:31:47Z",
-    "updated_at": "2026-11-12T04:31:51Z",
-    "created_at": "2026-09-21T16:51:59Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
-      "repo:dsh-tavern- in:name"
-    ],
-    "code_features": [],
-    "in_scope_reason": "关键词",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [],
-    "has_manifest": false,
-    "category": "完整酒馆实现与衍生分支",
-    "marks": []
-  },
-  {
     "full_name": "kataomoi0322/visualize_dsh_tavern_wiki",
     "name": "visualize_dsh_tavern_wiki",
     "owner": "kataomoi0322",
@@ -4936,7 +4903,6 @@
       "host:runTask",
       "host:saveTurnData",
       "host:settlementTool",
-      "host:worldbookEntries",
       "host:worldbookSource",
       "host:worldbookStrategy",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
@@ -5058,6 +5024,8 @@
     "homepage": "",
     "open_issues": 1,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
