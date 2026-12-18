@@ -5,7 +5,7 @@
     "owner": "daha1216",
     "description": "DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。",
     "html_url": "https://github.com/daha1216/dsh-adult-tension",
-    "stars": 755,
+    "stars": 758,
     "forks": 77,
     "language": "Python",
     "license": "",
@@ -23,7 +23,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-04T00:01:42Z",
-    "updated_at": "2026-12-17T19:00:06Z",
+    "updated_at": "2026-12-18T18:14:03Z",
     "created_at": "2026-08-19T15:04:31Z",
     "homepage": "",
     "open_issues": 4,
@@ -105,7 +105,7 @@
     "owner": "LiarMTTT",
     "description": "Noncommercial Agent Skills for SillyTavern rolecard engineering.",
     "html_url": "https://github.com/LiarMTTT/TavernWeave",
-    "stars": 267,
+    "stars": 269,
     "forks": 24,
     "language": "JavaScript",
     "license": "NOASSERTION",
@@ -115,16 +115,15 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-15T10:55:10Z",
-    "updated_at": "2026-12-17T14:49:40Z",
+    "updated_at": "2026-12-18T15:46:36Z",
     "created_at": "2026-07-22T08:56:01Z",
     "homepage": "",
     "open_issues": 1,
     "sources": [
-      "code-search"
+      "code-supplement"
     ],
     "code_features": [
-      "client:__ModuleLoader__",
-      "host:worldbookEntries"
+      "client:__ModuleLoader__"
     ],
     "in_scope_reason": "关键词",
     "official_listed": false,
@@ -132,8 +131,7 @@
     "official_desc": "",
     "builtin": false,
     "capabilities": [
-      "浏览器界面",
-      "世界书策略"
+      "浏览器界面"
     ],
     "has_manifest": false,
     "category": "角色卡·世界书·记忆与预设",
@@ -161,7 +159,7 @@
     "updated_at": "2026-12-15T06:38:16Z",
     "created_at": "2026-08-19T19:41:25Z",
     "homepage": "",
-    "open_issues": 3,
+    "open_issues": 4,
     "sources": [
       "code-search"
     ],
@@ -246,11 +244,11 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T15:47:28Z",
+    "pushed_at": "2026-12-18T06:06:07Z",
     "updated_at": "2026-12-16T00:46:38Z",
     "created_at": "2026-09-25T00:53:17Z",
     "homepage": "",
-    "open_issues": 3,
+    "open_issues": 6,
     "sources": [
       "code-search"
     ],
@@ -964,7 +962,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T14:26:56Z",
+    "pushed_at": "2026-12-17T21:59:07Z",
     "updated_at": "2026-12-06T16:49:16Z",
     "created_at": "2026-11-14T04:28:28Z",
     "homepage": "",
@@ -1279,7 +1277,7 @@
     "updated_at": "2026-11-28T16:33:03Z",
     "created_at": "2026-08-16T01:51:57Z",
     "homepage": "",
-    "open_issues": 3,
+    "open_issues": 2,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh tavern 插件",
@@ -1691,6 +1689,42 @@
     "marks": []
   },
   {
+    "full_name": "ufo5106/dsh-tavern-group-dm",
+    "name": "dsh-tavern-group-dm",
+    "owner": "ufo5106",
+    "description": "DSH Tavern v3.6+ Group DM plugin: main agent as DM + isolated persistent character-card subagents (epistemic isolation, off-screen engine, on-demand lorebook, bundled blank stage card)",
+    "html_url": "https://github.com/ufo5106/dsh-tavern-group-dm",
+    "stars": 3,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-17T14:26:46Z",
+    "updated_at": "2026-12-18T02:56:05Z",
+    "created_at": "2026-12-16T13:26:31Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern plugin",
+      "repo:dsh-tavern in:name,description",
+      "repo:tavern plugin in:description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [],
+    "has_manifest": false,
+    "category": "游戏·玩法与剧情",
+    "marks": []
+  },
+  {
     "full_name": "Arktis-Jaeger/dsh-tavern-mode",
     "name": "dsh-tavern-mode",
     "owner": "Arktis-Jaeger",
@@ -1965,7 +1999,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-14T16:09:11Z",
+    "pushed_at": "2026-12-18T18:03:49Z",
     "updated_at": "2026-12-10T16:46:43Z",
     "created_at": "2026-12-06T05:13:31Z",
     "homepage": "",
@@ -1982,7 +2016,6 @@
       "host:readTurnData",
       "host:registerGameModeView",
       "host:saveTurnData",
-      "host:settlementTool",
       "package.json:dsh.client.inject=dsh-tavern-plugin"
     ],
     "in_scope_reason": "代码特征",
@@ -1994,7 +2027,6 @@
       "标准清单",
       "宿主接口",
       "浏览器界面",
-      "结算接管",
       "独立玩法",
       "数据持久化",
       "卡内插件"
@@ -2038,42 +2070,6 @@
     "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
-    "marks": []
-  },
-  {
-    "full_name": "ufo5106/dsh-tavern-group-dm",
-    "name": "dsh-tavern-group-dm",
-    "owner": "ufo5106",
-    "description": "DSH Tavern v3.6+ Group DM plugin: main agent as DM + isolated persistent character-card subagents (epistemic isolation, off-screen engine, on-demand lorebook, bundled blank stage card)",
-    "html_url": "https://github.com/ufo5106/dsh-tavern-group-dm",
-    "stars": 2,
-    "forks": 0,
-    "language": "JavaScript",
-    "license": "MIT",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-17T14:26:46Z",
-    "updated_at": "2026-12-16T17:28:25Z",
-    "created_at": "2026-12-16T13:26:31Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern plugin",
-      "repo:dsh-tavern in:name,description",
-      "repo:tavern plugin in:description",
-      "repo:dsh-tavern- in:name"
-    ],
-    "code_features": [],
-    "in_scope_reason": "关键词",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [],
-    "has_manifest": false,
-    "category": "游戏·玩法与剧情",
     "marks": []
   },
   {
@@ -2286,7 +2282,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T13:42:54Z",
+    "pushed_at": "2026-12-18T04:21:00Z",
     "updated_at": "2026-12-16T11:41:32Z",
     "created_at": "2026-12-13T10:28:49Z",
     "homepage": "https://644-l.github.io/touhou-gensokyo--kb/",
@@ -2328,7 +2324,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T20:47:17Z",
+    "pushed_at": "2026-12-17T19:43:12Z",
     "updated_at": "2026-12-16T08:13:04Z",
     "created_at": "2026-12-14T06:21:09Z",
     "homepage": "",
@@ -3360,7 +3356,7 @@
     "updated_at": "2026-10-29T21:49:13Z",
     "created_at": "2026-10-14T18:20:06Z",
     "homepage": "https://github.com/flizzywine/dsh-tavern",
-    "open_issues": 0,
+    "open_issues": 1,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh tavern 插件",
@@ -3375,6 +3371,40 @@
     "capabilities": [],
     "has_manifest": false,
     "category": "游戏·玩法与剧情",
+    "marks": []
+  },
+  {
+    "full_name": "BaiLuNuanKong/dsh-tavern-mcp",
+    "name": "dsh-tavern-mcp",
+    "owner": "BaiLuNuanKong",
+    "description": "DSH Tavern 的 MCP stdio 服务器：带本地守卫的宿主 RPC 工具，用于资料库、卡片生命周期、预设、迁移、诊断与观察。",
+    "html_url": "https://github.com/BaiLuNuanKong/dsh-tavern-mcp",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-18T16:25:44Z",
+    "updated_at": "2026-12-18T16:25:47Z",
+    "created_at": "2026-12-18T13:42:29Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [],
+    "has_manifest": false,
+    "category": "工具与增强",
     "marks": []
   },
   {
@@ -3396,8 +3426,6 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -3512,10 +3540,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
       "repo:dsh-tavern plugin",
       "repo:topic:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:tavern plugin in:description",
       "repo:dsh-tavern- in:name"
     ],
@@ -3595,50 +3621,6 @@
     "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
-    "marks": []
-  },
-  {
-    "full_name": "Nico233333/dsh-persona",
-    "name": "dsh-persona",
-    "owner": "Nico233333",
-    "description": "Global persona system for DeepSeek Harness: one persona mounted across every session, dedicated persona page, editable card library, any-format import.",
-    "html_url": "https://github.com/Nico233333/dsh-persona",
-    "stars": 0,
-    "forks": 0,
-    "language": "JavaScript",
-    "license": "MIT",
-    "topics": [
-      "character-card",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "persona",
-      "sillytavern"
-    ],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-06T13:58:06Z",
-    "updated_at": "2026-11-06T16:53:17Z",
-    "created_at": "2026-11-06T16:47:01Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "code-supplement"
-    ],
-    "code_features": [
-      "client:__ModuleLoader__"
-    ],
-    "in_scope_reason": "关键词",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "浏览器界面"
-    ],
-    "has_manifest": false,
-    "category": "角色卡·世界书·记忆与预设",
     "marks": []
   },
   {
@@ -3851,6 +3833,40 @@
     "marks": []
   },
   {
+    "full_name": "SuperAlways/dsh-changsheng-tavern",
+    "name": "dsh-changsheng-tavern",
+    "owner": "SuperAlways",
+    "description": "",
+    "html_url": "https://github.com/SuperAlways/dsh-changsheng-tavern",
+    "stars": 0,
+    "forks": 0,
+    "language": "",
+    "license": "MIT",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-18T02:23:00Z",
+    "updated_at": "2026-12-18T02:21:15Z",
+    "created_at": "2026-12-18T02:21:13Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": []
+  },
+  {
     "full_name": "Tavern-Kit/dsh-tavern-kit",
     "name": "dsh-tavern-kit",
     "owner": "Tavern-Kit",
@@ -4027,6 +4043,40 @@
     "marks": []
   },
   {
+    "full_name": "bbyyds/dsh-tavern-helper-compat",
+    "name": "dsh-tavern-helper-compat",
+    "owner": "bbyyds",
+    "description": "迁移JS-Slash-Runner适用于dsh-tavern的酒馆助手增强",
+    "html_url": "https://github.com/bbyyds/dsh-tavern-helper-compat",
+    "stars": 0,
+    "forks": 0,
+    "language": "",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-18T08:10:02Z",
+    "updated_at": "2026-12-18T08:10:02Z",
+    "created_at": "2026-12-18T08:09:59Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "关键词",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [],
+    "has_manifest": false,
+    "category": "桥接·兼容与数据接驳",
+    "marks": []
+  },
+  {
     "full_name": "bigmalove/dsh-tavern-plot-compass",
     "name": "dsh-tavern-plot-compass",
     "owner": "bigmalove",
@@ -4045,9 +4095,7 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
       "repo:dsh tavern 插件",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -4113,9 +4161,7 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
       "repo:dsh tavern 插件",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -4182,6 +4228,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -4389,7 +4437,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-13T17:49:16Z",
+    "pushed_at": "2026-12-18T00:15:11Z",
     "updated_at": "2026-11-12T10:48:38Z",
     "created_at": "2026-09-18T02:17:09Z",
     "homepage": "",
@@ -4429,6 +4477,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [
@@ -4903,6 +4953,7 @@
       "host:runTask",
       "host:saveTurnData",
       "host:settlementTool",
+      "host:worldbookEntries",
       "host:worldbookSource",
       "host:worldbookStrategy",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
@@ -5024,8 +5075,6 @@
     "homepage": "",
     "open_issues": 1,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
