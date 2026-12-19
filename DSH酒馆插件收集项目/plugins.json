@@ -6,7 +6,7 @@
     "description": "DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。",
     "html_url": "https://github.com/daha1216/dsh-adult-tension",
     "stars": 758,
-    "forks": 77,
+    "forks": 76,
     "language": "Python",
     "license": "",
     "topics": [
@@ -22,8 +22,8 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-04T00:01:42Z",
-    "updated_at": "2026-12-18T18:14:03Z",
+    "pushed_at": "2026-12-19T16:50:09Z",
+    "updated_at": "2026-12-19T14:56:54Z",
     "created_at": "2026-08-19T15:04:31Z",
     "homepage": "",
     "open_issues": 4,
@@ -47,7 +47,7 @@
     "owner": "a86582751",
     "description": "DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers.",
     "html_url": "https://github.com/a86582751/dsh-nexttavern",
-    "stars": 274,
+    "stars": 275,
     "forks": 22,
     "language": "JavaScript",
     "license": "GPL-3.0",
@@ -68,7 +68,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-17T12:23:21Z",
-    "updated_at": "2026-12-16T14:15:38Z",
+    "updated_at": "2026-12-19T09:39:43Z",
     "created_at": "2026-09-11T13:46:21Z",
     "homepage": "https://a86582751.github.io/dsh-nexttavern/",
     "open_issues": 4,
@@ -143,8 +143,8 @@
     "owner": "Amakurai",
     "description": "A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: character cards, prompt presets, lorebooks, personas, BM25 long-term memory, world-state deltas, and rollback-able floor operations, all on the dsh agent runtime.",
     "html_url": "https://github.com/Amakurai/dsh-liketavern",
-    "stars": 238,
-    "forks": 10,
+    "stars": 237,
+    "forks": 11,
     "language": "TypeScript",
     "license": "MIT",
     "topics": [
@@ -156,7 +156,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-16T06:11:14Z",
-    "updated_at": "2026-12-15T06:38:16Z",
+    "updated_at": "2026-12-19T09:39:33Z",
     "created_at": "2026-08-19T19:41:25Z",
     "homepage": "",
     "open_issues": 4,
@@ -244,11 +244,11 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-18T06:06:07Z",
+    "pushed_at": "2026-12-19T14:50:30Z",
     "updated_at": "2026-12-16T00:46:38Z",
     "created_at": "2026-09-25T00:53:17Z",
     "homepage": "",
-    "open_issues": 6,
+    "open_issues": 3,
     "sources": [
       "code-search"
     ],
@@ -962,11 +962,11 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T21:59:07Z",
+    "pushed_at": "2026-12-19T04:20:08Z",
     "updated_at": "2026-12-06T16:49:16Z",
     "created_at": "2026-11-14T04:28:28Z",
     "homepage": "",
-    "open_issues": 0,
+    "open_issues": 1,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh tavern 插件",
@@ -1689,6 +1689,55 @@
     "marks": []
   },
   {
+    "full_name": "flizzywine/dshcard-linwei",
+    "name": "dshcard-linwei",
+    "owner": "flizzywine",
+    "description": "林微 · 一间屋子（DSH Tavern 角色卡）",
+    "html_url": "https://github.com/flizzywine/dshcard-linwei",
+    "stars": 3,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-18T19:06:58Z",
+    "updated_at": "2026-12-18T19:19:15Z",
+    "created_at": "2026-12-06T05:13:31Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "host:ctx.tavern",
+      "host:readTurnData",
+      "host:registerGameModeView",
+      "host:saveTurnData",
+      "package.json:dsh.client.inject=dsh-tavern-plugin"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "宿主接口",
+      "浏览器界面",
+      "独立玩法",
+      "数据持久化"
+    ],
+    "has_manifest": true,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
+  },
+  {
     "full_name": "ufo5106/dsh-tavern-group-dm",
     "name": "dsh-tavern-group-dm",
     "owner": "ufo5106",
@@ -1701,7 +1750,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T14:26:46Z",
+    "pushed_at": "2026-12-18T19:22:37Z",
     "updated_at": "2026-12-18T02:56:05Z",
     "created_at": "2026-12-16T13:26:31Z",
     "homepage": "",
@@ -1985,57 +2034,6 @@
     "has_manifest": false,
     "category": "界面·交互与对话管理",
     "marks": []
-  },
-  {
-    "full_name": "flizzywine/dshcard-linwei",
-    "name": "dshcard-linwei",
-    "owner": "flizzywine",
-    "description": "林微 · 一间屋子（DSH Tavern 角色卡）",
-    "html_url": "https://github.com/flizzywine/dshcard-linwei",
-    "stars": 2,
-    "forks": 0,
-    "language": "JavaScript",
-    "license": "",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-18T18:03:49Z",
-    "updated_at": "2026-12-10T16:46:43Z",
-    "created_at": "2026-12-06T05:13:31Z",
-    "homepage": "",
-    "open_issues": 2,
-    "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description"
-    ],
-    "code_features": [
-      "client:__ModuleLoader__",
-      "client:__ModuleLoader__+tavernUi",
-      "code:dshcard",
-      "host:ctx.tavern",
-      "host:readTurnData",
-      "host:registerGameModeView",
-      "host:saveTurnData",
-      "package.json:dsh.client.inject=dsh-tavern-plugin"
-    ],
-    "in_scope_reason": "代码特征",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "标准清单",
-      "宿主接口",
-      "浏览器界面",
-      "独立玩法",
-      "数据持久化",
-      "卡内插件"
-    ],
-    "has_manifest": true,
-    "category": "人物卡·工作台与卡内插件",
-    "marks": [
-      "检出 dsh 清单特征"
-    ]
   },
   {
     "full_name": "swp-z/dsh-tavern-card-grid",
@@ -2324,7 +2322,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T19:43:12Z",
+    "pushed_at": "2026-12-18T18:42:23Z",
     "updated_at": "2026-12-16T08:13:04Z",
     "created_at": "2026-12-14T06:21:09Z",
     "homepage": "",
@@ -3318,7 +3316,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-17T05:47:08Z",
+    "pushed_at": "2026-12-19T06:21:49Z",
     "updated_at": "2026-12-07T17:06:35Z",
     "created_at": "2026-12-07T17:01:23Z",
     "homepage": "",
@@ -3356,7 +3354,7 @@
     "updated_at": "2026-10-29T21:49:13Z",
     "created_at": "2026-10-14T18:20:06Z",
     "homepage": "https://github.com/flizzywine/dsh-tavern",
-    "open_issues": 1,
+    "open_issues": 2,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh tavern 插件",
@@ -4373,7 +4371,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-15T13:42:09Z",
+    "pushed_at": "2026-12-19T15:47:01Z",
     "updated_at": "2026-12-12T22:46:33Z",
     "created_at": "2026-12-10T14:29:42Z",
     "homepage": "",
@@ -4477,8 +4475,6 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [
@@ -4638,6 +4634,56 @@
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
+  },
+  {
+    "full_name": "molia1911/dsh-tavern-ux-improve",
+    "name": "dsh-tavern-ux-improve",
+    "owner": "molia1911",
+    "description": "DSH-Tavern 右侧工作台前端体验改进文档与交互复现记录",
+    "html_url": "https://github.com/molia1911/dsh-tavern-ux-improve",
+    "stars": 0,
+    "forks": 1,
+    "language": "JavaScript",
+    "license": "",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-19T14:27:16Z",
+    "updated_at": "2026-12-19T09:59:50Z",
+    "created_at": "2026-12-19T09:46:13Z",
+    "homepage": "",
+    "open_issues": 1,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [
+      "client:__ModuleLoader__",
+      "client:__ModuleLoader__+tavernUi",
+      "client:registerTextMarker",
+      "code:tavern-user-plugin",
+      "host:registerGameModeView",
+      "package.json:dsh.client.inject=dsh-tavern-plugin",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "标准清单",
+      "浏览器界面",
+      "正文渲染",
+      "独立玩法",
+      "文档标注"
+    ],
+    "has_manifest": true,
+    "category": "人物卡·工作台与卡内插件",
+    "marks": [
+      "检出 dsh 清单特征"
+    ]
   },
   {
     "full_name": "n4na41/DSH-Tavern-for-fnOS",
@@ -4953,7 +4999,6 @@
       "host:runTask",
       "host:saveTurnData",
       "host:settlementTool",
-      "host:worldbookEntries",
       "host:worldbookSource",
       "host:worldbookStrategy",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
@@ -5075,6 +5120,8 @@
     "homepage": "",
     "open_issues": 1,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
