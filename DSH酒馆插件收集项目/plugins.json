@@ -28,11 +28,11 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-20T16:28:26Z",
+    "pushed_at": "2026-12-20T17:31:14Z",
     "updated_at": "2026-12-20T10:38:31Z",
     "created_at": "2026-05-31T14:58:56Z",
     "homepage": "https://loopx-project.github.io/loopx/",
-    "open_issues": 332,
+    "open_issues": 325,
     "sources": [
       "repo:dsh-plugin",
       "repo:topic:dsh-plugin"
@@ -102,7 +102,7 @@
     "owner": "a86582751",
     "description": "DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers.",
     "html_url": "https://github.com/a86582751/dsh-nexttavern",
-    "stars": 277,
+    "stars": 276,
     "forks": 22,
     "language": "JavaScript",
     "license": "GPL-3.0",
@@ -123,7 +123,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-17T12:23:21Z",
-    "updated_at": "2026-12-20T15:55:40Z",
+    "updated_at": "2026-12-20T16:58:54Z",
     "created_at": "2026-09-11T13:46:21Z",
     "homepage": "https://a86582751.github.io/dsh-nexttavern/",
     "open_issues": 4,
@@ -279,6 +279,50 @@
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
+  },
+  {
+    "full_name": "jingyi0605/Codingns4DSH",
+    "name": "Codingns4DSH",
+    "owner": "jingyi0605",
+    "description": "把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。",
+    "html_url": "https://github.com/jingyi0605/Codingns4DSH",
+    "stars": 92,
+    "forks": 12,
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "topics": [
+      "coding-agent",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "terminal"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-20T04:33:21Z",
+    "updated_at": "2026-12-16T00:46:38Z",
+    "created_at": "2026-09-25T00:53:17Z",
+    "homepage": "",
+    "open_issues": 4,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:onTurnSettled"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "轮次回调"
+    ],
+    "has_manifest": false,
+    "category": "界面·交互与对话管理",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "chen731215-dev/dsh-tavern",
@@ -986,7 +1030,6 @@
     ],
     "code_features": [
       "client:__ModuleLoader__",
-      "client:__ModuleLoader__+tavernUi",
       "host:ctx.tavern",
       "host:readTurnData",
       "host:saveTurnData",
@@ -1760,7 +1803,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-20T10:49:29Z",
+    "pushed_at": "2026-12-20T17:21:15Z",
     "updated_at": "2026-12-18T02:56:05Z",
     "created_at": "2026-12-16T13:26:31Z",
     "homepage": "",
@@ -2332,7 +2375,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-19T17:48:48Z",
+    "pushed_at": "2026-12-20T16:53:21Z",
     "updated_at": "2026-12-16T08:13:04Z",
     "created_at": "2026-12-14T06:21:09Z",
     "homepage": "",
@@ -2345,19 +2388,8 @@
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
       "client:callHost",
-      "client:registerTextMarker",
-      "code:tavern-user-plugin",
       "host:capabilities",
       "host:ctx.tavern",
-      "host:gameModeHandoff",
-      "host:mvuSettlementProvider",
-      "host:readTurnData",
-      "host:registerGameModeView",
-      "host:reply-committed",
-      "host:saveTurnData",
-      "host:settlementTool",
-      "host:worldbookSource",
-      "host:worldbookStrategy",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
     ],
@@ -2371,13 +2403,7 @@
       "宿主接口",
       "能力探测",
       "浏览器界面",
-      "正文渲染",
       "前端调宿主",
-      "轮次回调",
-      "结算接管",
-      "世界书策略",
-      "独立玩法",
-      "数据持久化",
       "文档标注"
     ],
     "has_manifest": true,
@@ -3976,44 +4002,6 @@
     "marks": []
   },
   {
-    "full_name": "Yuee98/dsh-arbiter",
-    "name": "dsh-arbiter",
-    "owner": "Yuee98",
-    "description": "Permission rules and automated review for DSH; TypeScript project scaffold and design documentation.",
-    "html_url": "https://github.com/Yuee98/dsh-arbiter",
-    "stars": 0,
-    "forks": 0,
-    "language": "TypeScript",
-    "license": "",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-15T22:43:18Z",
-    "updated_at": "2026-11-10T08:37:33Z",
-    "created_at": "2026-10-20T15:06:04Z",
-    "homepage": "",
-    "open_issues": 40,
-    "sources": [
-      "code-search"
-    ],
-    "code_features": [
-      "host:settlementSection"
-    ],
-    "in_scope_reason": "代码特征",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "结算接管"
-    ],
-    "has_manifest": false,
-    "category": "生图·视觉·皮肤与桌宠",
-    "marks": [
-      "检出插件接口"
-    ]
-  },
-  {
     "full_name": "Z200209/dsh-tavern-kit",
     "name": "dsh-tavern-kit",
     "owner": "Z200209",
@@ -4104,6 +4092,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -5195,8 +5185,6 @@
     "homepage": "",
     "open_issues": 1,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
