@@ -5,18 +5,18 @@
 
 ## 概览
 
-- 收录项目：**137 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **18 个**，可标注能力维度的 **32 个**）
+- 收录项目：**138 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **19 个**，可标注能力维度的 **33 个**）
 - 数据来源：GitHub 公开接口实时快照 + 官方 Wiki《插件》枢纽页及其子页（《DSH Tavern 专属插件清单》《插件开发指南》《运行模型与数据生命周期》《常见用法》《接口与示例索引》《发布、更新与兼容》《安装酒馆插件》）
 - 检索口径：**双通道** —— ①仓库检索（名称/简介/主题同时命中 DSH 系与酒馆系关键词）；②代码特征检索（`dsh-tavern-plugin`、`ctx.tavern`、`ctx.tavern.capabilities`、`tavernUi`、`__ModuleLoader__`、`registerTextMarker`、`tavernUi.callHost`、`onTurnSettled`、`reply-committed`、`mvuSettlementProvider`、`settlementTool`、`turnSection`、`worldbookSource`、`worldbookStrategy`、`registerGameModeView`、`readTurnData`、`saveTurnData`、`savePluginData`、`versionSignal`、`dshcard` 等 26 个插件接口特征串）
 - 收录范围：仅公开仓库；同名镜像、fork 与二次分发项目可能重复出现
-- 生成时间：2026-12-21 01:47（北京时间）
+- 生成时间：2026-12-21 02:38（北京时间）
 
 | 分类 | 数量 |
 | ---- | ---- |
 | 合集·素材与索引导航 | 8 |
 | 完整酒馆实现与衍生分支 | 25 |
 | 人物卡·工作台与卡内插件 | 17 |
-| 生图·视觉·皮肤与桌宠 | 15 |
+| 生图·视觉·皮肤与桌宠 | 16 |
 | 界面·交互与对话管理 | 12 |
 | 游戏·玩法与剧情 | 12 |
 | 写作·文风与叙事 | 13 |
@@ -174,6 +174,7 @@
 | [PatrickSink/dsh-tavern-image-runninghub](https://github.com/PatrickSink/dsh-tavern-image-runninghub) | `dsh-tavern-image` 的社区分支，额外适配 RunningHub 等扩展能力 | - | 0 | JavaScript | 2026-10-31 | 官方清单 |
 | [SilverLark257/DSHT-Skin-Engine](https://github.com/SilverLark257/DSHT-Skin-Engine) | 皮肤引擎（`dsh-tavern-skin-engine`）：token 变量层、分区/组件/字体定制与完整主题包导入导出，与内置皮肤共存 | - | 0 | JavaScript | 2026-11-03 | 官方清单 |
 | [Tavern-Kit/dsh-tavern-kit](https://github.com/Tavern-Kit/dsh-tavern-kit) | Design for RP players using DeepSeek Harness | - | 0 | TypeScript | 2026-11-23 |  |
+| [Yuee98/dsh-arbiter](https://github.com/Yuee98/dsh-arbiter) | Permission rules and automated review for DSH; TypeScript project scaffold and design documentation. | 结算接管 | 0 | TypeScript | 2026-12-15 | 检出插件接口 |
 | [kataomoi0322/visualize_dsh_tavern_wiki](https://github.com/kataomoi0322/visualize_dsh_tavern_wiki) | （未填简介） | 结算接管、世界书策略、文档标注 | 0 | JavaScript | 2026-11-30 | 检出插件接口 |
 
 ## 界面·交互与对话管理
@@ -184,7 +185,7 @@
 | [Arktis-Jaeger/dsh-tavern-mode](https://github.com/Arktis-Jaeger/dsh-tavern-mode) | DeepSeek Harness 的「酒馆模式」Agent 预设 + 对话级自定义 System Prompt 插件 | - | 2 | JavaScript | 2026-10-13 |  |
 | [crrvx/dsh-tavern-page-switch](https://github.com/crrvx/dsh-tavern-page-switch) | 左侧栏页面切换：在酒馆与 DSH 原生左栏视图之间一键切换，保持对话与右侧面板不变 | - | 2 | JavaScript | 2026-12-16 | 官方清单 |
 | [swp-z/dsh-tavern-card-grid](https://github.com/swp-z/dsh-tavern-card-grid) | 人物卡宫格视图插件：2–6 列可调高密度宫格展示人物卡库与选卡窗口（*本体已吸收精简版宫格视图*） | - | 2 | JavaScript | 2026-10-17 | 官方清单 |
-| [ActivityTime/dsh-play-bridge](https://github.com/ActivityTime/dsh-play-bridge) | DSH Tavern 陪玩控制桥：外部 AI 把文字填进输入框（默认只填不发），并自带外部 agent 接入 Skill | 标准清单、宿主接口、能力探测、浏览器界面 | 1 | JavaScript | 2026-12-20 | 检出 dsh 清单特征 |
+| [ActivityTime/dsh-play-bridge](https://github.com/ActivityTime/dsh-play-bridge) | DSH Tavern 陪玩控制桥：外部 AI 把文字填进输入框（默认只填不发），并自带外部 agent 接入 Skill | 标准清单、浏览器界面、正文渲染、前端调宿主 | 1 | JavaScript | 2026-12-20 | 检出 dsh 清单特征 |
 | [DrifterJD/dsh-tavern-shortcut](https://github.com/DrifterJD/dsh-tavern-shortcut) | Windows 桌面快捷方式插件：生成独立酒馆桌面图标，将酒馆与 DSH 工作页分离为两个窗口 | - | 1 | JavaScript | 2026-10-19 | 官方清单 |
 | [Lindemellis/dsh-tavern-extras](https://github.com/Lindemellis/dsh-tavern-extras) | 附加功能包：支持「编辑上一条发言」一键回退重发，以及带子 Agent 审阅的长篇写作模式 | - | 0 | JavaScript | 2026-10-07 | 官方清单 |
 | [NianPrime/dsh-tavern-message-actions](https://github.com/NianPrime/dsh-tavern-message-actions) | 消息操作插件：提供复制、历史正文编辑、分支、删除与按轮回退功能 | - | 0 | JavaScript | 2026-10-09 | 官方清单 |
