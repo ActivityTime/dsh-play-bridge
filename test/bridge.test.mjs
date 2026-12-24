@@ -31,7 +31,7 @@ console.log('handler 数量：' + handlers.size)
 
 console.log('\n[1] ping')
 const ping = await call('ping')
-check('返回 ok 与版本 ' + ping.version, ping.ok === true && ping.version === '0.3.0')
+check('返回 ok 与版本 ' + ping.version, ping.ok === true && ping.version === '0.3.1')
 
 console.log('\n[2] 入队 + 轮询 + 回执')
 const a = await call('set-draft', { gameId: 'session-test', text: '（测试）只填不发' })
