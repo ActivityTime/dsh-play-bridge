@@ -1,7 +1,7 @@
 {
   "name": "dsh-play-bridge",
   "displayName": "陪玩控制桥",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "把外部 AI 的输入框指令桥接进 DSHT：只填不发，可选排队发送。",
   "type": "module",
   "license": "MIT",

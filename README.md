@@ -3,8 +3,9 @@
 给**外部 AI**（不在 DSHT 页面里跑的那个 AI）一个受控入口：把文字塞进当前会话的输入框，**默认只填不发**。
 
 > 插件内自带一份接入知识包：`skill\dsht-play\`
-> 外部 agent 拿到这个目录就能干活——连接脚本（自动找端口 + 签 cookie）、控制桥用法、RPC 读写清单、导演插件队列、工作区初始化脚本，全在里面。
+> 外部 agent 拿到这个目录就能干活——连接脚本（自动找端口 + 签 cookie）、日常陪玩 SOP（读剧情分析、发送消息、改写正文、修改 Guide 队列）、控制桥用法、RPC 读写清单、导演插件队列、世界书与角色卡操作经验、工作区初始化脚本，全在里面。
 >
+> 第一次陪玩先看 `skill\dsht-play\references\07-陪玩操作SOP.md`：读剧情用 `getStoryTranscript`，发送消息先过目，改写正文走 `getBodyEdit → saveBodyEdit`，Guide 队列用 `state → set-queue`（`items` + 当前 `used` 数字）。
 > 写世界书与角色卡前先看 `skill\dsht-play\references\06-DSHT操作经验.md`：世界书界面列表按 uid 升序（displayIndex 只管注入顺序）；角色卡 PNG 必须内嵌 `chara` + `ccv3` 两个 V3 数据块，封面 PNG 不能直接当角色卡。
 
 ## 它解决什么
