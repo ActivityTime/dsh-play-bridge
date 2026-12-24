@@ -4,6 +4,8 @@
 
 > 插件内自带一份接入知识包：`skill\dsht-play\`
 > 外部 agent 拿到这个目录就能干活——连接脚本（自动找端口 + 签 cookie）、控制桥用法、RPC 读写清单、导演插件队列、工作区初始化脚本，全在里面。
+>
+> 写世界书与角色卡前先看 `skill\dsht-play\references\06-DSHT操作经验.md`：世界书界面列表按 uid 升序（displayIndex 只管注入顺序）；角色卡 PNG 必须内嵌 `chara` + `ccv3` 两个 V3 数据块，封面 PNG 不能直接当角色卡。
 
 ## 它解决什么
 

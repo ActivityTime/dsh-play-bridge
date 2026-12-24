@@ -1,6 +1,6 @@
 ---
 name: dsht-play
-description: 外部 AI 陪玩 DSH Tavern 的完整接入知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「把这段字填进酒馆输入框」，或要在外部脚本、外部 agent 里读写某一局时使用；含端口与鉴权、只读/写入接口清单、控制桥用法、导演插件队列、外部工作区初始化脚本。
+description: 外部 AI 陪玩 DSH Tavern 的完整接入知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「把这段字填进酒馆输入框」，或要在外部脚本、外部 agent 里读写某一局、操作世界书与角色卡时使用；含端口与鉴权、只读/写入接口清单、控制桥用法、导演插件队列、外部工作区初始化脚本与 DSHT 操作经验。
 ---
 
 # DSHT 陪玩（外部 AI 接入）
@@ -63,5 +63,6 @@ POST /api/dsh-tavern/callPluginHandler
 | `references/03-读写接口.md` | 只读 / 写入 RPC 清单，写类接口的权限纪律 |
 | `references/04-导演插件.md` | `dsh-tavern-story-director` 方法、Guide 队列字段与写法 |
 | `references/05-工作区初始化.md` | 外部工作区目录结构、AGENTS.md / memory.md 职责、总结节奏 |
+| `references/06-DSHT操作经验.md` | 世界书界面排序（uid 与 displayIndex 分工）、角色卡 V3 与内嵌 PNG 导出、RPC 字段边界与回读校验 |
 | `scripts/dsht-connect.ps1` | 自动找端口 + 签 cookie，返回 `Port / BaseUrl / Cookie` |
 | `scripts/init-workspace.ps1` | 一键生成外部陪玩工作区骨架 |
