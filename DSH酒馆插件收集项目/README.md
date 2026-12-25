@@ -5,23 +5,23 @@
 
 ## 概览
 
-- 收录项目：**142 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **19 个**，可标注能力维度的 **33 个**）
+- 收录项目：**141 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **20 个**，可标注能力维度的 **22 个**）
 - 数据来源：GitHub 公开接口实时快照 + 官方 Wiki《插件》枢纽页及其子页（《DSH Tavern 专属插件清单》《插件开发指南》《运行模型与数据生命周期》《常见用法》《接口与示例索引》《发布、更新与兼容》《安装酒馆插件》）
 - 检索口径：**双通道** —— ①仓库检索（名称/简介/主题同时命中 DSH 系与酒馆系关键词）；②代码特征检索（`dsh-tavern-plugin`、`ctx.tavern`、`ctx.tavern.capabilities`、`tavernUi`、`__ModuleLoader__`、`registerTextMarker`、`tavernUi.callHost`、`onTurnSettled`、`reply-committed`、`mvuSettlementProvider`、`settlementTool`、`turnSection`、`worldbookSource`、`worldbookStrategy`、`registerGameModeView`、`readTurnData`、`saveTurnData`、`savePluginData`、`versionSignal`、`dshcard` 等 26 个插件接口特征串）
 - 收录范围：仅公开仓库；同名镜像、fork 与二次分发项目可能重复出现
-- 生成时间：2026-12-25 00:01（北京时间）
+- 生成时间：2026-12-26 01:06（北京时间）
 
 | 分类 | 数量 |
 | ---- | ---- |
 | 合集·素材与索引导航 | 8 |
-| 完整酒馆实现与衍生分支 | 25 |
+| 完整酒馆实现与衍生分支 | 26 |
 | 人物卡·工作台与卡内插件 | 17 |
 | 生图·视觉·皮肤与桌宠 | 17 |
-| 界面·交互与对话管理 | 10 |
+| 界面·交互与对话管理 | 11 |
 | 语音与朗读 | 1 |
 | 游戏·玩法与剧情 | 13 |
-| 写作·文风与叙事 | 13 |
-| 角色卡·世界书·记忆与预设 | 13 |
+| 写作·文风与叙事 | 12 |
+| 角色卡·世界书·记忆与预设 | 11 |
 | 桥接·兼容与数据接驳 | 4 |
 | 工具与增强 | 20 |
 
@@ -97,7 +97,7 @@
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
 | [chen731215-dev/dsh-tavern-v2](https://github.com/chen731215-dev/dsh-tavern-v2) | [ARCHIVED] v2 已封档，仅保留历史；后续维护三合一 v3：https://github.com/chen731215-dev/dsh-tavern-v3 | - | 29 | JavaScript | 2026-12-01 | 归档 |
-| [clarag0d/DSHTavernCharaPack](https://github.com/clarag0d/DSHTavernCharaPack) | A multi-character Tavern Roleplay Collection. Includes V2 Character Cards, World Info, and Presets optimized f… | 文档标注 | 18 | JSON | 2026-11-11 |  |
+| [clarag0d/DSHTavernCharaPack](https://github.com/clarag0d/DSHTavernCharaPack) | A multi-character Tavern Roleplay Collection. Includes V2 Character Cards, World Info, and Presets optimized f… | - | 18 | JSON | 2026-11-11 |  |
 | [the-beating-light-of-the-nail/awesome-dsh-tavern](https://github.com/the-beating-light-of-the-nail/awesome-dsh-tavern) | 🍺 DeepSeek Harness (dsh) 酒馆与角色扮演插件精选 — 把酒馆搬进 agent ／ Curated tavern & roleplay plugins for dsh | - | 8 | - | 2026-11-26 |  |
 | [chen731215-dev/dsh-muv-engine](https://github.com/chen731215-dev/dsh-muv-engine) | [MERGED INTO dsh-tavern v3] 已整合进三合一插件 dsh-tavern v3：https://github.com/chen731215-dev/dsh-tavern-v3 | - | 2 | JavaScript | 2026-11-22 | 归档 |
 | [gluztm/dsh-chief-hub](https://github.com/gluztm/dsh-chief-hub) | Official community DIY workshop hub for dsh-chief: themes, prompts, pet packs, tavern packs & extension regist… | - | 2 | JavaScript | 2026-12-13 |  |
@@ -109,14 +109,14 @@
 
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
-| [a86582751/dsh-nexttavern](https://github.com/a86582751/dsh-nexttavern) | DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群… | 浏览器界面、世界书策略 | 278 | JavaScript | 2026-12-24 | 检出插件接口 |
-| [Amakurai/dsh-liketavern](https://github.com/Amakurai/dsh-liketavern) | A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: character cards, p… | 宿主接口、浏览器界面、文档标注 | 237 | TypeScript | 2026-12-23 | 检出 ctx.tavern 接口 |
+| [a86582751/dsh-nexttavern](https://github.com/a86582751/dsh-nexttavern) | DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群… | 世界书策略 | 278 | JavaScript | 2026-12-24 | 检出插件接口 |
+| [Amakurai/dsh-liketavern](https://github.com/Amakurai/dsh-liketavern) | A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: character cards, p… | 宿主接口 | 237 | TypeScript | 2026-12-23 | 检出 ctx.tavern 接口 |
 | [chen731215-dev/dsh-tavern](https://github.com/chen731215-dev/dsh-tavern) | [ARCHIVED] Migrated to dsh-tavern-v2 with PolyForm-Noncommercial-Copyleft-1.0.0 license | - | 39 | JavaScript | 2026-08-27 | 归档 |
-| [Player-MINEPIG/dsh-tavern](https://github.com/Player-MINEPIG/dsh-tavern) | 以 DSH 原生会话与执行机制为权威的酒馆兼容插件，提供前后端 API，支持自由组合酒馆能力与 DSH 原生功能。 ／ A SillyTavern compatibility plugin that keeps DSH … | 浏览器界面、文档标注 | 34 | JavaScript | 2026-12-22 |  |
-| [XCNXNXNX/dsh-portable-tavern](https://github.com/XCNXNXNX/dsh-portable-tavern) | DeepSeek Harness 的「便携酒馆」插件：RPG 式 SillyTavern V2/V3 角色卡生成器 + 酒馆角色扮演聊天。支持世界书、角色卡 JSON/PNG 导入导出、面板主题与本地音乐。独立插件，仅依… | 浏览器界面 | 25 | TypeScript | 2026-10-03 |  |
-| [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) | DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table… | 宿主接口、浏览器界面、文档标注 | 14 | JavaScript | 2026-12-17 | 检出 ctx.tavern 接口 |
+| [Player-MINEPIG/dsh-tavern](https://github.com/Player-MINEPIG/dsh-tavern) | 以 DSH 原生会话与执行机制为权威的酒馆兼容插件，提供前后端 API，支持自由组合酒馆能力与 DSH 原生功能。 ／ A SillyTavern compatibility plugin that keeps DSH … | - | 34 | JavaScript | 2026-12-22 |  |
+| [XCNXNXNX/dsh-portable-tavern](https://github.com/XCNXNXNX/dsh-portable-tavern) | DeepSeek Harness 的「便携酒馆」插件：RPG 式 SillyTavern V2/V3 角色卡生成器 + 酒馆角色扮演聊天。支持世界书、角色卡 JSON/PNG 导入导出、面板主题与本地音乐。独立插件，仅依… | - | 25 | TypeScript | 2026-10-03 |  |
+| [chen731215-dev/dsh-tavern-v3](https://github.com/chen731215-dev/dsh-tavern-v3) | DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table… | 宿主接口 | 15 | JavaScript | 2026-12-17 | 检出 ctx.tavern 接口 |
 | [makenwjz/dsh-novel-tavern](https://github.com/makenwjz/dsh-novel-tavern) | Novel writing & SillyTavern-compatible multi-agent workspace extension for DeepSeek Harness, featuring WeChat-… | - | 8 | TypeScript | 2026-12-09 |  |
-| [tk553521/dsh-tavern](https://github.com/tk553521/dsh-tavern) | DSH 酒馆：SillyTavern 风格角色扮演插件（人物卡 / 世界书 / 预设 / 多 agent） | 宿主接口、浏览器界面、文档标注 | 5 | TypeScript | 2026-12-24 | 检出 ctx.tavern 接口 |
+| [tk553521/dsh-tavern](https://github.com/tk553521/dsh-tavern) | DSH 酒馆：SillyTavern 风格角色扮演插件（人物卡 / 世界书 / 预设 / 多 agent） | 宿主接口 | 5 | TypeScript | 2026-12-24 | 检出 ctx.tavern 接口 |
 | [LanceLRQ/dsh-aha-tavern](https://github.com/LanceLRQ/dsh-aha-tavern) | DSH 酒馆插件，支持角色扮演单聊、群聊，把聊天写成小说；支持配置 ComfyUI 画图，台词语音合成。/ Aha Tavern: DSH Tavern Plugin, supporting roleplay singl… | - | 3 | TypeScript | 2026-10-17 |  |
 | [victorygod/dsh-tavern-fengyue](https://github.com/victorygod/dsh-tavern-fengyue) | 活用工具的酒馆agent，支持ST卡、FY卡直接导入，直接在叙事中调用自定义tool call，告别掉面板、瞎执行逻辑等问题，让模型专注于讲故事 | - | 2 | JavaScript | 2026-11-01 |  |
 | [0x18d/dsh-tavern-v2](https://github.com/0x18d/dsh-tavern-v2) | DeepSeek Harness Tavern Plugin - character card roleplay, worldbook management, preset switching, dark theme, … | - | 1 | - | 2026-09-12 |  |
@@ -127,12 +127,13 @@
 | [PawNzZi/hdsh-tavern](https://github.com/PawNzZi/hdsh-tavern) | HDSH酒馆插件，安装后可在HDSH中使用酒馆功能，支持角色语音回复、生成图片。在App中配置阿里百炼密钥即可，酒馆数据都存放在DSH宿主机内。官网：https://hdsh.lingyikz.cn/ HDSH 下载（H… | - | 0 | JavaScript | 2026-11-15 |  |
 | [SereinLeaves/dsh-tavern-public](https://github.com/SereinLeaves/dsh-tavern-public) | Unofficial modifications of tk553521/dsh-tavern 0.1.0; original MIT attribution retained. General code and syn… | - | 0 | JavaScript | 2026-11-18 |  |
 | [Stocking6869/dshm-tavern](https://github.com/Stocking6869/dshm-tavern) | （未填简介） | - | 0 | - | 2026-11-23 |  |
-| [ZhenyaPav/dsh-deep-tavern](https://github.com/ZhenyaPav/dsh-deep-tavern) | （未填简介） | 浏览器界面 | 0 | TypeScript | 2026-11-09 |  |
+| [ZhenyaPav/dsh-deep-tavern](https://github.com/ZhenyaPav/dsh-deep-tavern) | （未填简介） | - | 0 | TypeScript | 2026-11-09 |  |
 | [frankfurtlin/dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | ARCHIVED (2026-12-04): character-card chat app for DeepSeek Harness. No longer maintained — kept read-only for… | - | 0 | JavaScript | 2026-12-04 | 归档 |
-| [fuyiyi1982/dsh-tavern](https://github.com/fuyiyi1982/dsh-tavern) | DeepSeek Harness native roleplay tavern plugin: dual Director/Direct modes, multi-skin right-sidebar reader, i… | 浏览器界面、文档标注 | 0 | TypeScript | 2026-12-07 |  |
+| [fuyiyi1982/dsh-tavern](https://github.com/fuyiyi1982/dsh-tavern) | DeepSeek Harness native roleplay tavern plugin: dual Director/Direct modes, multi-skin right-sidebar reader, i… | - | 0 | TypeScript | 2026-12-07 |  |
 | [itdogwowo/dsh-tavern](https://github.com/itdogwowo/dsh-tavern) | （未填简介） | - | 0 | JavaScript | 2026-12-20 |  |
 | [lurenyi4/dsh-tavern](https://github.com/lurenyi4/dsh-tavern) | dsh-tavern | - | 0 | JavaScript | 2026-10-05 |  |
 | [rappa850/dsh-tavern](https://github.com/rappa850/dsh-tavern) | （未填简介） | - | 0 | - | 2026-09-15 |  |
+| [sssdex/dsh-tavern](https://github.com/sssdex/dsh-tavern) | DeepSeek Harness & DSH Go Tavern plugin: character cards, roleplay presets, context assembly, message ops; nat… | - | 0 | JavaScript | 2026-12-25 |  |
 | [xllibj-cmd/dsh-tavern](https://github.com/xllibj-cmd/dsh-tavern) | （未填简介） | - | 0 | JavaScript | 2026-12-14 |  |
 
 ## 人物卡·工作台与卡内插件
@@ -176,13 +177,14 @@
 | [SilverLark257/DSHT-Skin-Engine](https://github.com/SilverLark257/DSHT-Skin-Engine) | 皮肤引擎（`dsh-tavern-skin-engine`）：token 变量层、分区/组件/字体定制与完整主题包导入导出，与内置皮肤共存 | - | 0 | JavaScript | 2026-11-03 | 官方清单 |
 | [Tavern-Kit/dsh-tavern-kit](https://github.com/Tavern-Kit/dsh-tavern-kit) | Design for RP players using DeepSeek Harness | - | 0 | TypeScript | 2026-11-23 |  |
 | [Yuee98/dsh-arbiter](https://github.com/Yuee98/dsh-arbiter) | Permission rules and automated review for DSH; TypeScript project scaffold and design documentation. | 结算接管 | 0 | TypeScript | 2026-12-22 | 检出插件接口 |
-| [kataomoi0322/visualize_dsh_tavern_wiki](https://github.com/kataomoi0322/visualize_dsh_tavern_wiki) | （未填简介） | 结算接管、世界书策略、文档标注 | 0 | JavaScript | 2026-11-30 | 检出插件接口 |
+| [kataomoi0322/visualize_dsh_tavern_wiki](https://github.com/kataomoi0322/visualize_dsh_tavern_wiki) | （未填简介） | 结算接管、世界书策略 | 0 | JavaScript | 2026-11-30 | 检出插件接口 |
 | [mengsk3/dsh-tavern-docker](https://github.com/mengsk3/dsh-tavern-docker) | dsh-tavern Docker image for NAS | - | 0 | JavaScript | 2026-12-23 |  |
 
 ## 界面·交互与对话管理
 
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
+| [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) | 把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。 | 轮次回调 | 93 | TypeScript | 2026-12-25 | 检出插件接口 |
 | [Arktis-Jaeger/dsh-tavern-mode](https://github.com/Arktis-Jaeger/dsh-tavern-mode) | DeepSeek Harness 的「酒馆模式」Agent 预设 + 对话级自定义 System Prompt 插件 | - | 2 | JavaScript | 2026-10-13 |  |
 | [crrvx/dsh-tavern-page-switch](https://github.com/crrvx/dsh-tavern-page-switch) | 左侧栏页面切换：在酒馆与 DSH 原生左栏视图之间一键切换，保持对话与右侧面板不变 | - | 2 | JavaScript | 2026-12-16 | 官方清单 |
 | [swp-z/dsh-tavern-card-grid](https://github.com/swp-z/dsh-tavern-card-grid) | 人物卡宫格视图插件：2–6 列可调高密度宫格展示人物卡库与选卡窗口（*本体已吸收精简版宫格视图*） | - | 2 | JavaScript | 2026-10-17 | 官方清单 |
@@ -191,7 +193,7 @@
 | [Lindemellis/dsh-tavern-extras](https://github.com/Lindemellis/dsh-tavern-extras) | 附加功能包：支持「编辑上一条发言」一键回退重发，以及带子 Agent 审阅的长篇写作模式 | - | 0 | JavaScript | 2026-10-07 | 官方清单 |
 | [NianPrime/dsh-tavern-message-actions](https://github.com/NianPrime/dsh-tavern-message-actions) | 消息操作插件：提供复制、历史正文编辑、分支、删除与按轮回退功能 | - | 0 | JavaScript | 2026-10-09 | 官方清单 |
 | [bigmalove/dsh-tavern-worldbook-panel](https://github.com/bigmalove/dsh-tavern-worldbook-panel) | 加强版世界书面板：提供换书、开关条目、大窗编辑、查找替换、常用条目、文件夹分类与移动端标签页 | - | 0 | JavaScript | 2026-11-16 | 官方清单 |
-| [clanso/dsh-tavern-chat-search](https://github.com/clanso/dsh-tavern-chat-search) | 搜对话：在右侧栏按关键词或自然语言情节描述搜索长对话，点击结果跳转并高亮原句 | - | 0 | JavaScript | 2026-11-06 | 官方清单 |
+| [clanso/dsh-tavern-chat-search](https://github.com/clanso/dsh-tavern-chat-search) | 搜对话：在右侧栏按关键词或自然语言情节描述搜索长对话，点击结果跳转并高亮原句 | - | 0 | JavaScript | 2026-12-25 | 官方清单 |
 | [ActivityTime/dsh-bubble-lite](https://github.com/ActivityTime/dsh-bubble-lite) | 独立对话气泡渲染插件：不依赖舞台角色表，按 `【名字】（动作）〈译文〉「台词」` 格式渲染气泡，支持头像、稳定配色与复用酒馆配音后台 | - | - | - |  | 官方清单 |
 
 ## 语音与朗读
@@ -212,7 +214,7 @@
 | [bigmalove/dsh-tavern-fate-dice](https://github.com/bigmalove/dsh-tavern-fate-dice) | 命运之骰 2.0：真随机动态行动检定、角色能力推演、移动端动画，与叙事阻尼器双向联动（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)） | - | 1 | JavaScript | 2026-11-17 | 官方清单、已内置 |
 | [dearacknowl/dsh-tavern-knock-knock](https://github.com/dearacknowl/dsh-tavern-knock-knock) | 敲敲门（长局后续提醒）：记录约定、托办与来信，到时间提醒正文触发后续事件 | 标准清单、宿主接口、浏览器界面、世界书策略 | 1 | JavaScript | 2026-10-18 | 官方清单、检出 dsh 清单特征 |
 | [ActivityTime/dsh-tavern-auto-mode](https://github.com/ActivityTime/dsh-tavern-auto-mode) | DSH-Tavern 全自动模式插件：移植 SillyTavern 群聊 Auto Mode 的自动推进（默认 5 秒间隔、打字即停、连续轮数上限） | - | 0 | JavaScript | 2026-12-23 |  |
-| [ActivityTime/dsh-tavern-cards](https://github.com/ActivityTime/dsh-tavern-cards) | 《Fate Zero》第四次圣杯战争 GM 卡 | 文档标注 | 0 | - | 2026-12-19 |  |
+| [ActivityTime/dsh-tavern-cards](https://github.com/ActivityTime/dsh-tavern-cards) | 《Fate Zero》第四次圣杯战争 GM 卡 | - | 0 | - | 2026-12-19 |  |
 | [ActivityTime/narrative-anchor](https://github.com/ActivityTime/narrative-anchor) | 叙事锚定与多维记忆管理插件（Narrative Anchor System）：大纲路线、当前状态与多级记忆树，适配 DSH Desktop 3.0 / Plugin API v2 | - | 0 | JavaScript | 2026-12-23 | 官方清单 |
 | [Sophiacyl/dsh-tavern-lwb](https://github.com/Sophiacyl/dsh-tavern-lwb) | LWB Bridge（基于 LittleWhiteBox 小白X）：提供受限 State2、便携记忆包导入导出、手动总结候选与只读宏模板 | - | 0 | JavaScript | 2026-11-24 | 官方清单 |
 | [bigmalove/dsh-tavern-plot-compass](https://github.com/bigmalove/dsh-tavern-plot-compass) | 剧情罗盘：今期 / 中期 / 长期多路线分支推演、盲盒防剧透、脑暴对话、自动节拍核对与分叉试玩（*已内置于本体*，见[三个叙事插件](三个叙事插件：命运之骰、叙事阻尼器、剧情罗盘)） | - | 0 | JavaScript | 2026-11-16 | 官方清单、已内置 |
@@ -222,13 +224,12 @@
 
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
-| [loopx-project/loopx](https://github.com/loopx-project/loopx) | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Cla… | 结算接管 | 6894 | Python | 2026-12-24 | 检出插件接口 |
-| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。 | - | 775 | Python | 2026-12-23 |  |
+| [loopx-project/loopx](https://github.com/loopx-project/loopx) | The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Cla… | 结算接管 | 6901 | Python | 2026-12-25 | 检出插件接口 |
+| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。 | - | 775 | Python | 2026-12-25 |  |
 | [609476965/dsh-LorebookMD](https://github.com/609476965/dsh-LorebookMD) | DSH lorebook-driven fiction writer plugin: import Tavern/SillyTavern character cards & world books, save local… | - | 23 | TypeScript | 2026-08-14 |  |
 | [koabop/dsh-tavern-STcontext](https://github.com/koabop/dsh-tavern-STcontext) | 导入 SillyTavern 预设并以隔离上下文重新生成正文，保留美化前消息源文（*已部分内置*） | - | 8 | JavaScript | 2026-12-16 | 官方清单、已内置 |
-| [ufo5106/dsh-tavern-autoproof](https://github.com/ufo5106/dsh-tavern-autoproof) | 澄文 AutoProof：自适应叙事精修与去 AI 味引擎，支持生成前多轮文风恒温、本地 0-Token 净化、并行精编与可回溯校审 | 标准清单、宿主接口、浏览器界面、数据持久化 | 8 | JavaScript | 2026-12-24 | 官方清单、检出 dsh 清单特征 |
+| [ufo5106/dsh-tavern-autoproof](https://github.com/ufo5106/dsh-tavern-autoproof) | 澄文 AutoProof：自适应叙事精修与去 AI 味引擎，支持生成前多轮文风恒温、本地 0-Token 净化、并行精编与可回溯校审 | 标准清单、宿主接口、浏览器界面 | 8 | JavaScript | 2026-12-24 | 官方清单、检出 dsh 清单特征 |
 | [flizzywine/dsh-tavern-white-glove](https://github.com/flizzywine/dsh-tavern-white-glove) | 白手套纯净写作插件：把世界书查询、变量读取与工具调用交给白手套 Agent，让前台模型专注生成正文（详见[白手套与游玩成就](白手套与游玩成就)） | - | 5 | JavaScript | 2026-12-14 | 官方清单 |
-| [wanrenhuifu/NovelNovel](https://github.com/wanrenhuifu/NovelNovel) | DeepSeek Harness 插件：让 agent 用 novel_* 工具写小说（章节 / SillyTavern 角色卡 / 世界观词条 / 写作预设 / 上下文组装 / 导出），数据落工作区文件 | 浏览器界面 | 4 | TypeScript | 2026-12-22 |  |
 | [CXY1523/dsh-swipe](https://github.com/CXY1523/dsh-swipe) | dsh-swipe - Tavern-style swipe reroll plugin for DeepSeek Harness | - | 1 | JavaScript | 2026-09-12 |  |
 | [bigmalove/dsh-tavern-rewrite](https://github.com/bigmalove/dsh-tavern-rewrite) | revnovel 润色：正文边写边润（或写完后整段润色），调用 revnovel OpenAI 兼容 API 改写并写入存档 | - | 1 | JavaScript | 2026-12-05 | 官方清单 |
 | [shutong-queyue/dsh-tavern-context-lab](https://github.com/shutong-queyue/dsh-tavern-context-lab) | 上下文优化 0.5.1｜DSH Tavern 插件。核对实发输入、逐楼统计与六项可选优化。安装：设置 → DSH Tavern → 插件，粘贴本仓库地址或上传 ZIP，重启酒馆。首次使用请保留请求记录，在「优化管理」按需… | - | 1 | JavaScript | 2026-12-23 |  |
@@ -240,12 +241,10 @@
 
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
-| [LiarMTTT/TavernWeave](https://github.com/LiarMTTT/TavernWeave) | Noncommercial Agent Skills for SillyTavern rolecard engineering. | 浏览器界面 | 279 | JavaScript | 2026-12-24 |  |
-| [shenA2024/whale-persona](https://github.com/shenA2024/whale-persona) | 人设引擎 / DeepSeek Harness 插件：一份 config.json 管住 AI 的自称、称呼、立场、工作契约、思维链语言与长期记忆；出厂空白、装上不改变任何行为；记忆由 AI 提议、人工确认才生效（代码强… | 浏览器界面 | 15 | JavaScript | 2026-10-18 |  |
+| [chenkezhen480/dsh-world](https://github.com/chenkezhen480/dsh-world) | 给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测… | - | 692 | TypeScript | 2026-12-25 |  |
 | [RiemannRe3/DSH-RolePlay](https://github.com/RiemannRe3/DSH-RolePlay) | DeepSeek Harness 的 Tavern 角色卡兼容与原生 Agent RolePlay 插件。 | - | 10 | TypeScript | 2026-08-30 |  |
 | [SUNNYYUBER/DSH-Tavern-for-Android](https://github.com/SUNNYYUBER/DSH-Tavern-for-Android) | Android app that imports your SillyTavern data (cards / worldbooks / presets / chats). Early Alpha — may be un… | - | 6 | JavaScript | 2026-10-02 |  |
 | [Star-Guest/dsh-plugin-tavern](https://github.com/Star-Guest/dsh-plugin-tavern) | 酒馆（SillyTavern 精简版）DSH 插件：角色卡解析管理员 card-analyst + 角色扮演讲述者 roleplay | - | 5 | JavaScript | 2026-08-22 |  |
-| [xia-sc/dsh-cc-studio](https://github.com/xia-sc/dsh-cc-studio) | dsh-cc-studio · CCv3 角色卡工坊 从一句话点子到可导入 SillyTavern / Risu 的 chara_card_v3。专治「只有点子，世界观薄弱」。 | 浏览器界面 | 4 | JavaScript | 2026-12-24 |  |
 | [aam452/dsh-worldbook](https://github.com/aam452/dsh-worldbook) | deepseek harness的世界书插件 | 世界书策略 | 2 | JavaScript | 2026-08-24 | 检出插件接口 |
 | [3121455692atou-sudo/dsh-tavern-mode](https://github.com/3121455692atou-sudo/dsh-tavern-mode) | DSH 酒馆模式：角色卡、预设、独立角色记忆与共享头像 | - | 1 | JavaScript | 2026-09-14 |  |
 | [644-L/share-tavern-card](https://github.com/644-L/share-tavern-card) | 《幻想乡浮生 · 夜樱长卷》｜DSH Tavern 东方 Project 中文生活冒险同人卡。20 个开场，附幻想乡万象录、旅图与长卷正文。 | 标准清单、浏览器界面 | 1 | CSS | 2026-12-24 | 检出 dsh 清单特征 |
@@ -258,7 +257,7 @@
 
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
-| [wuhehen176/ST-bridge](https://github.com/wuhehen176/ST-bridge) | DSH persistent Agent session bridge for Tavern plugins | - | 7 | JavaScript | 2026-12-22 |  |
+| [wuhehen176/ST-bridge](https://github.com/wuhehen176/ST-bridge) | DSH persistent Agent session bridge for Tavern plugins | - | 7 | JavaScript | 2026-12-25 |  |
 | [xyf6696416/dsh-tavern-bridge](https://github.com/xyf6696416/dsh-tavern-bridge) | DeepSeek Harness 插件：把酒馆（SillyTavern）的 OpenAI 兼容请求转给 dsh agent。随 dsh 启停，自建固定端口，内置角色扮演预设与 humanize-prose 技能。含成人向… | - | 2 | JavaScript | 2026-11-13 |  |
 | [cordis-tavern/ct-official-bundles](https://github.com/cordis-tavern/ct-official-bundles) | Cordis Tavern ／ Installation-owned lists of official dsh bundles (shipped profile templates, optional, on-dema… | - | 0 | TypeScript | 2026-12-21 |  |
 | [mimangxiaoye/dsh-tavern-helper](https://github.com/mimangxiaoye/dsh-tavern-helper) | （未填简介） | - | 0 | JavaScript | 2026-12-15 |  |
@@ -268,13 +267,13 @@
 | 项目 | 说明 | 能力特征 | ⭐ | 语言 | 最近推送 | 标记 |
 | ---- | ---- | ---- | --: | ---- | -------- | ---- |
 | [hewzhew/dsh-agent-rp](https://github.com/hewzhew/dsh-agent-rp) | SillyTavern migration and next-generation Agent RP for DSH | 世界书策略 | 217 | TypeScript | 2026-09-05 |  |
-| [yejiming/dsh-museai-tavern](https://github.com/yejiming/dsh-museai-tavern) | MuseAI的DeepSeek Harness插件，可以将你的MuseAI角色放进DSH使用啦！ | 浏览器界面 | 30 | JavaScript | 2026-09-30 |  |
+| [yejiming/dsh-museai-tavern](https://github.com/yejiming/dsh-museai-tavern) | MuseAI的DeepSeek Harness插件，可以将你的MuseAI角色放进DSH使用啦！ | - | 30 | JavaScript | 2026-09-30 |  |
 | [VO-Bogey/dsh-tavernweave](https://github.com/VO-Bogey/dsh-tavernweave) | TavernWeave 制卡系统的 DeepSeek Harness 原生前端插件 | - | 26 | JavaScript | 2026-09-03 |  |
 | [ActivityTime/dsh-free-search-fork-for-dsht](https://github.com/ActivityTime/dsh-free-search-fork-for-dsht) | DSHT（DeepSeek Harness Tavern）适配版 · dsh-free-search 独立 fork：免费多引擎联网搜索插件，不再追踪上游 | - | 4 | JavaScript | 2026-12-21 |  |
 | [aipaigyx/wan-tavern](https://github.com/aipaigyx/wan-tavern) | 玩 · 酒馆模式 — 为 deepseek-harness (DSH) 打造的角色扮演插件，让 AI 化身「老板娘」，在虚拟酒馆中与你互动、记住你、陪你聊天。 | - | 2 | JavaScript | 2026-08-20 |  |
-| [hilariouhiss/dsh-hiss-plugins](https://github.com/hilariouhiss/dsh-hiss-plugins) | （未填简介） | 结算接管 | 2 | JavaScript | 2026-12-24 | 检出插件接口 |
+| [hilariouhiss/dsh-hiss-work](https://github.com/hilariouhiss/dsh-hiss-work) | （未填简介） | 结算接管 | 2 | JavaScript | 2026-12-24 | 检出插件接口 |
 | [nanshan69/dsh-tavern-harmony](https://github.com/nanshan69/dsh-tavern-harmony) | DSH Tavern 的鸿蒙（DSHM）移植：贴链接安装、默认关闭、可随时开关 | - | 1 | JavaScript | 2026-10-26 |  |
-| [niaonhu001/dsh-live-tavern-lite](https://github.com/niaonhu001/dsh-live-tavern-lite) | （未填简介） | 浏览器界面 | 1 | JavaScript | 2026-11-05 |  |
+| [niaonhu001/dsh-live-tavern-lite](https://github.com/niaonhu001/dsh-live-tavern-lite) | （未填简介） | - | 1 | JavaScript | 2026-11-05 |  |
 | [1362278443/dsh-airp](https://github.com/1362278443/dsh-airp) | （未填简介） | 世界书策略 | 0 | TypeScript | 2026-12-20 | 检出插件接口 |
 | [BaiLuNuanKong/dsh-tavern-mcp](https://github.com/BaiLuNuanKong/dsh-tavern-mcp) | DSH Tavern 的 MCP stdio 服务器：带本地守卫的宿主 RPC 工具，用于资料库、卡片生命周期、预设、迁移、诊断与观察。 | - | 0 | JavaScript | 2026-12-18 |  |
 | [SuperAlways/dsh-changsheng-tavern](https://github.com/SuperAlways/dsh-changsheng-tavern) | （未填简介） | - | 0 | - | 2026-12-18 |  |
@@ -282,7 +281,7 @@
 | [Z200209/dsh-tavern-kit](https://github.com/Z200209/dsh-tavern-kit) | （未填简介） | - | 0 | JavaScript | 2026-11-24 |  |
 | [edz017/dsh-tavern-mvu-test-browser](https://github.com/edz017/dsh-tavern-mvu-test-browser) | DSH 酒馆 MVU 卡自动测试（浏览器版）：走真实游玩链路，变量读服务端回执 | - | 0 | JavaScript | 2026-12-15 |  |
 | [melanicarus-droid/dsh-tavern-plugin-wbmonitor](https://github.com/melanicarus-droid/dsh-tavern-plugin-wbmonitor) | （未填简介） | - | 0 | JavaScript | 2026-12-21 |  |
-| [molia1911/dsh-tavern-creation-reference](https://github.com/molia1911/dsh-tavern-creation-reference) | DSH Tavern、AIStudio 与内容 Agent 三方开发参考：当前源码事实、协作交接、卡包与 GameMode 说明和核验工具 | - | 0 | Python | 2026-12-23 |  |
+| [molia1911/dsh-tavern-creation-reference](https://github.com/molia1911/dsh-tavern-creation-reference) | DSH Tavern、AIStudio 与内容 Agent 三方开发参考：当前源码事实、协作交接、卡包与 GameMode 说明和核验工具 | - | 0 | Python | 2026-12-25 |  |
 | [nanshan69/dsh-tavern-gate](https://github.com/nanshan69/dsh-tavern-gate) | （未填简介） | - | 0 | JavaScript | 2026-10-26 |  |
 | [sjennxienkdi/dsh-tavern-bundle](https://github.com/sjennxienkdi/dsh-tavern-bundle) | （未填简介） | - | 0 | TypeScript | 2026-09-01 |  |
 | [tridkx/dsh-skill-tavern-ops](https://github.com/tridkx/dsh-skill-tavern-ops) | （未填简介） | - | 0 | - | 2026-08-30 |  |
