@@ -9,7 +9,7 @@
 - 数据来源：GitHub 公开接口实时快照 + 官方 Wiki《插件》枢纽页及其子页（《DSH Tavern 专属插件清单》《插件开发指南》《运行模型与数据生命周期》《常见用法》《接口与示例索引》《发布、更新与兼容》《安装酒馆插件》）
 - 检索口径：**双通道** —— ①仓库检索（名称/简介/主题同时命中 DSH 系与酒馆系关键词）；②代码特征检索（`dsh-tavern-plugin`、`ctx.tavern`、`ctx.tavern.capabilities`、`tavernUi`、`__ModuleLoader__`、`registerTextMarker`、`tavernUi.callHost`、`onTurnSettled`、`reply-committed`、`mvuSettlementProvider`、`settlementTool`、`turnSection`、`worldbookSource`、`worldbookStrategy`、`registerGameModeView`、`readTurnData`、`saveTurnData`、`savePluginData`、`versionSignal`、`dshcard` 等 26 个插件接口特征串）
 - 收录范围：仅公开仓库；同名镜像、fork 与二次分发项目可能重复出现
-- 生成时间：2026-12-27 01:49（北京时间）
+- 生成时间：2026-12-27 01:51（北京时间）
 
 | 分类 | 数量 |
 | ---- | ---- |
