@@ -5,25 +5,25 @@
 
 ## 概览
 
-- 收录项目：**145 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **21 个**，可标注能力维度的 **35 个**）
+- 收录项目：**143 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **19 个**，可标注能力维度的 **33 个**）
 - 数据来源：GitHub 公开接口实时快照 + 官方 Wiki《插件》枢纽页及其子页（《DSH Tavern 专属插件清单》《插件开发指南》《运行模型与数据生命周期》《常见用法》《接口与示例索引》《发布、更新与兼容》《安装酒馆插件》）
 - 检索口径：**双通道** —— ①仓库检索（名称/简介/主题同时命中 DSH 系与酒馆系关键词）；②代码特征检索（`dsh-tavern-plugin`、`ctx.tavern`、`ctx.tavern.capabilities`、`tavernUi`、`__ModuleLoader__`、`registerTextMarker`、`tavernUi.callHost`、`onTurnSettled`、`reply-committed`、`mvuSettlementProvider`、`settlementTool`、`turnSection`、`worldbookSource`、`worldbookStrategy`、`registerGameModeView`、`readTurnData`、`saveTurnData`、`savePluginData`、`versionSignal`、`dshcard` 等 26 个插件接口特征串）
 - 收录范围：仅公开仓库；同名镜像、fork 与二次分发项目可能重复出现
-- 生成时间：2026-12-27 01:51（北京时间）
+- 生成时间：2026-12-27 01:55（北京时间）
 
 | 分类 | 数量 |
 | ---- | ---- |
 | 合集·素材与索引导航 | 8 |
 | 完整酒馆实现与衍生分支 | 26 |
 | 人物卡·工作台与卡内插件 | 18 |
-| 生图·视觉·皮肤与桌宠 | 17 |
+| 生图·视觉·皮肤与桌宠 | 16 |
 | 界面·交互与对话管理 | 11 |
 | 语音与朗读 | 1 |
 | 游戏·玩法与剧情 | 13 |
 | 写作·文风与叙事 | 13 |
 | 角色卡·世界书·记忆与预设 | 13 |
 | 桥接·兼容与数据接驳 | 4 |
-| 工具与增强 | 20 |
+| 工具与增强 | 19 |
 
 ---
 
@@ -177,7 +177,6 @@
 | [PatrickSink/dsh-tavern-image-runninghub](https://github.com/PatrickSink/dsh-tavern-image-runninghub) | `dsh-tavern-image` 的社区分支，额外适配 RunningHub 等扩展能力 | - | 0 | JavaScript | 2026-10-31 | 官方清单 |
 | [SilverLark257/DSHT-Skin-Engine](https://github.com/SilverLark257/DSHT-Skin-Engine) | 皮肤引擎（`dsh-tavern-skin-engine`）：token 变量层、分区/组件/字体定制与完整主题包导入导出，与内置皮肤共存 | - | 0 | JavaScript | 2026-11-03 | 官方清单 |
 | [Tavern-Kit/dsh-tavern-kit](https://github.com/Tavern-Kit/dsh-tavern-kit) | Design for RP players using DeepSeek Harness | - | 0 | TypeScript | 2026-11-23 |  |
-| [Yuee98/dsh-arbiter](https://github.com/Yuee98/dsh-arbiter) | Permission rules and automated review for DSH; TypeScript project scaffold and design documentation. | 结算接管 | 0 | TypeScript | 2026-12-22 | 检出插件接口 |
 | [kataomoi0322/visualize_dsh_tavern_wiki](https://github.com/kataomoi0322/visualize_dsh_tavern_wiki) | （未填简介） | 结算接管、世界书策略、文档标注 | 0 | JavaScript | 2026-11-30 | 检出插件接口 |
 | [mengsk3/dsh-tavern-docker](https://github.com/mengsk3/dsh-tavern-docker) | dsh-tavern Docker image for NAS | - | 0 | JavaScript | 2026-12-23 |  |
 
@@ -275,13 +274,12 @@
 | [VO-Bogey/dsh-tavernweave](https://github.com/VO-Bogey/dsh-tavernweave) | TavernWeave 制卡系统的 DeepSeek Harness 原生前端插件 | - | 26 | JavaScript | 2026-09-03 |  |
 | [ActivityTime/dsh-free-search-fork-for-dsht](https://github.com/ActivityTime/dsh-free-search-fork-for-dsht) | DSHT（DeepSeek Harness Tavern）适配版 · dsh-free-search 独立 fork：免费多引擎联网搜索插件，不再追踪上游 | - | 4 | JavaScript | 2026-12-21 |  |
 | [aipaigyx/wan-tavern](https://github.com/aipaigyx/wan-tavern) | 玩 · 酒馆模式 — 为 deepseek-harness (DSH) 打造的角色扮演插件，让 AI 化身「老板娘」，在虚拟酒馆中与你互动、记住你、陪你聊天。 | - | 2 | JavaScript | 2026-08-20 |  |
-| [hilariouhiss/dsh-hiss-work](https://github.com/hilariouhiss/dsh-hiss-work) | （未填简介） | 结算接管 | 2 | JavaScript | 2026-12-24 | 检出插件接口 |
 | [nanshan69/dsh-tavern-harmony](https://github.com/nanshan69/dsh-tavern-harmony) | DSH Tavern 的鸿蒙（DSHM）移植：贴链接安装、默认关闭、可随时开关 | - | 1 | JavaScript | 2026-10-26 |  |
 | [niaonhu001/dsh-live-tavern-lite](https://github.com/niaonhu001/dsh-live-tavern-lite) | （未填简介） | 浏览器界面 | 1 | JavaScript | 2026-11-05 |  |
 | [1362278443/dsh-airp](https://github.com/1362278443/dsh-airp) | （未填简介） | 世界书策略 | 0 | TypeScript | 2026-12-20 | 检出插件接口 |
 | [BaiLuNuanKong/dsh-tavern-mcp](https://github.com/BaiLuNuanKong/dsh-tavern-mcp) | DSH Tavern 的 MCP stdio 服务器：带本地守卫的宿主 RPC 工具，用于资料库、卡片生命周期、预设、迁移、诊断与观察。 | - | 0 | JavaScript | 2026-12-18 |  |
 | [SuperAlways/dsh-changsheng-tavern](https://github.com/SuperAlways/dsh-changsheng-tavern) | （未填简介） | - | 0 | - | 2026-12-18 |  |
-| [YuiZhushi/dsh-tavern-prejudge](https://github.com/YuiZhushi/dsh-tavern-prejudge) | （未填简介） | 标准清单、宿主接口、浏览器界面、结算接管 | 0 | JavaScript | 2026-12-22 | 检出 dsh 清单特征 |
+| [YuiZhushi/dsh-tavern-prejudge](https://github.com/YuiZhushi/dsh-tavern-prejudge) | （未填简介） | 标准清单、宿主接口、浏览器界面、世界书策略 | 0 | JavaScript | 2026-12-22 | 检出 dsh 清单特征 |
 | [Z200209/dsh-tavern-kit](https://github.com/Z200209/dsh-tavern-kit) | （未填简介） | - | 0 | JavaScript | 2026-11-24 |  |
 | [hydraundkyra-collab/dsh-tavern-videodirector](https://github.com/hydraundkyra-collab/dsh-tavern-videodirector) | （未填简介） | - | 0 | JavaScript | 2026-12-26 |  |
 | [melanicarus-droid/dsh-tavern-plugin-wbmonitor](https://github.com/melanicarus-droid/dsh-tavern-plugin-wbmonitor) | （未填简介） | - | 0 | JavaScript | 2026-12-21 |  |
