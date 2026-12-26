@@ -1075,7 +1075,6 @@
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
       "host:ctx.tavern",
-      "host:readTurnData",
       "host:saveTurnData",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
@@ -1220,7 +1219,6 @@
       "client:registerTextMarker",
       "code:dshcard",
       "host:mvuSettlementProvider",
-      "host:readTurnData",
       "host:saveTurnData",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
@@ -1378,7 +1376,6 @@
       "client:__ModuleLoader__+tavernUi",
       "code:dshcard",
       "host:ctx.tavern",
-      "host:readTurnData",
       "host:registerGameModeView",
       "host:saveTurnData",
       "package.json:dsh.client.inject=dsh-tavern-plugin"
@@ -1637,7 +1634,6 @@
       "client:__ModuleLoader__+tavernUi",
       "code:dshcard",
       "host:ctx.tavern",
-      "host:readTurnData",
       "host:saveTurnData",
       "host:settlementTool",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
@@ -1685,7 +1681,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-26T17:48:40Z",
+    "pushed_at": "2026-12-26T17:53:55Z",
     "updated_at": "2026-12-25T14:48:30Z",
     "created_at": "2026-08-21T06:37:52Z",
     "homepage": "",
@@ -2125,44 +2121,6 @@
     "marks": []
   },
   {
-    "full_name": "hilariouhiss/dsh-hiss-work",
-    "name": "dsh-hiss-work",
-    "owner": "hilariouhiss",
-    "description": "",
-    "html_url": "https://github.com/hilariouhiss/dsh-hiss-work",
-    "stars": 2,
-    "forks": 1,
-    "language": "JavaScript",
-    "license": "",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-24T16:54:24Z",
-    "updated_at": "2026-12-25T01:25:50Z",
-    "created_at": "2026-08-25T13:31:50Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "code-search"
-    ],
-    "code_features": [
-      "host:settlementSection"
-    ],
-    "in_scope_reason": "代码特征",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "结算接管"
-    ],
-    "has_manifest": false,
-    "category": "工具与增强",
-    "marks": [
-      "检出插件接口"
-    ]
-  },
-  {
     "full_name": "swp-z/dsh-tavern-card-grid",
     "name": "dsh-tavern-card-grid",
     "owner": "swp-z",
@@ -2427,7 +2385,6 @@
       "host:ctx.tavern",
       "host:gameModeHandoff",
       "host:mvuSettlementProvider",
-      "host:readTurnData",
       "host:registerGameModeView",
       "host:reply-committed",
       "host:saveTurnData",
@@ -2928,7 +2885,6 @@
       "client:__ModuleLoader__",
       "client:__ModuleLoader__+tavernUi",
       "host:ctx.tavern",
-      "host:readTurnData",
       "host:runTask",
       "host:saveTurnData",
       "host:versionSignal",
@@ -4222,44 +4178,6 @@
     "marks": []
   },
   {
-    "full_name": "Yuee98/dsh-arbiter",
-    "name": "dsh-arbiter",
-    "owner": "Yuee98",
-    "description": "Permission rules and automated review for DSH; TypeScript project scaffold and design documentation.",
-    "html_url": "https://github.com/Yuee98/dsh-arbiter",
-    "stars": 0,
-    "forks": 0,
-    "language": "TypeScript",
-    "license": "",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-22T22:25:38Z",
-    "updated_at": "2026-11-10T08:37:33Z",
-    "created_at": "2026-10-20T15:06:04Z",
-    "homepage": "",
-    "open_issues": 40,
-    "sources": [
-      "code-search"
-    ],
-    "code_features": [
-      "host:settlementSection"
-    ],
-    "in_scope_reason": "代码特征",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "结算接管"
-    ],
-    "has_manifest": false,
-    "category": "生图·视觉·皮肤与桌宠",
-    "marks": [
-      "检出插件接口"
-    ]
-  },
-  {
     "full_name": "YuiZhushi/dsh-tavern-prejudge",
     "name": "dsh-tavern-prejudge",
     "owner": "YuiZhushi",
@@ -4285,9 +4203,7 @@
     "code_features": [
       "client:__ModuleLoader__",
       "host:ctx.tavern",
-      "host:readTurnData",
       "host:saveTurnData",
-      "host:settlementSection",
       "host:worldbookSource",
       "package.json:dsh.client.inject=dsh-tavern-plugin",
       "readme:dsh-tavern"
@@ -4301,7 +4217,6 @@
       "标准清单",
       "宿主接口",
       "浏览器界面",
-      "结算接管",
       "世界书策略",
       "数据持久化",
       "文档标注"
@@ -5400,7 +5315,6 @@
       "host:capabilities",
       "host:ctx.tavern",
       "host:mvuSettlementProvider",
-      "host:readTurnData",
       "host:registerGameModeView",
       "host:reply-committed",
       "host:runTask",
