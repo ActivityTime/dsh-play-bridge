@@ -6,7 +6,7 @@
     "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
     "html_url": "https://github.com/loopx-project/loopx",
     "stars": 6910,
-    "forks": 658,
+    "forks": 659,
     "language": "Python",
     "license": "Apache-2.0",
     "topics": [
@@ -28,11 +28,11 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-27T17:36:35Z",
+    "pushed_at": "2026-12-28T18:24:50Z",
     "updated_at": "2026-12-27T17:12:32Z",
     "created_at": "2026-05-31T14:58:56Z",
     "homepage": "https://loopx-project.github.io/loopx/",
-    "open_issues": 389,
+    "open_issues": 468,
     "sources": [
       "repo:dsh-plugin",
       "repo:topic:dsh-plugin"
@@ -62,7 +62,7 @@
     "owner": "daha1216",
     "description": "DeepSeek 自带破甲 18+ 互动叙事：活人感 NPC（自主决策/拒绝迎合）、211个世界与上万素材、开局随心定制、世界自行运转、零漂移存档。",
     "html_url": "https://github.com/daha1216/dsh-adult-tension",
-    "stars": 784,
+    "stars": 788,
     "forks": 76,
     "language": "Python",
     "license": "",
@@ -80,10 +80,10 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-27T00:07:44Z",
-    "updated_at": "2026-12-27T13:04:37Z",
+    "updated_at": "2026-12-28T15:26:27Z",
     "created_at": "2026-08-19T15:04:31Z",
     "homepage": "",
-    "open_issues": 4,
+    "open_issues": 5,
     "sources": [
       "repo:topic:dsh"
     ],
@@ -99,50 +99,12 @@
     "marks": []
   },
   {
-    "full_name": "chenkezhen480/dsh-world",
-    "name": "dsh-world",
-    "owner": "chenkezhen480",
-    "description": "给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测试实验数据已公开，只给她最好的世界",
-    "html_url": "https://github.com/chenkezhen480/dsh-world",
-    "stars": 700,
-    "forks": 38,
-    "language": "TypeScript",
-    "license": "MIT",
-    "topics": [
-      "cfc",
-      "dsh",
-      "dsh-plugin",
-      "lnn",
-      "personal"
-    ],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-27T08:04:20Z",
-    "updated_at": "2026-12-27T14:42:23Z",
-    "created_at": "2026-10-24T05:53:18Z",
-    "homepage": "",
-    "open_issues": 34,
-    "sources": [
-      "repo:topic:dsh"
-    ],
-    "code_features": [],
-    "in_scope_reason": "关键词",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [],
-    "has_manifest": false,
-    "category": "角色卡·世界书·记忆与预设",
-    "marks": []
-  },
-  {
     "full_name": "LiarMTTT/TavernWeave",
     "name": "TavernWeave",
     "owner": "LiarMTTT",
     "description": "Noncommercial Agent Skills for SillyTavern rolecard engineering.",
     "html_url": "https://github.com/LiarMTTT/TavernWeave",
-    "stars": 281,
+    "stars": 283,
     "forks": 26,
     "language": "JavaScript",
     "license": "NOASSERTION",
@@ -152,7 +114,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-27T07:12:19Z",
-    "updated_at": "2026-12-27T03:38:13Z",
+    "updated_at": "2026-12-28T18:10:33Z",
     "created_at": "2026-07-22T08:56:01Z",
     "homepage": "",
     "open_issues": 1,
@@ -180,7 +142,7 @@
     "owner": "a86582751",
     "description": "DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers.",
     "html_url": "https://github.com/a86582751/dsh-nexttavern",
-    "stars": 279,
+    "stars": 278,
     "forks": 23,
     "language": "JavaScript",
     "license": "GPL-3.0",
@@ -200,8 +162,8 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-27T13:43:39Z",
-    "updated_at": "2026-12-26T12:24:55Z",
+    "pushed_at": "2026-12-28T09:49:57Z",
+    "updated_at": "2026-12-27T21:28:20Z",
     "created_at": "2026-09-11T13:46:21Z",
     "homepage": "https://a86582751.github.io/dsh-nexttavern/",
     "open_issues": 3,
@@ -234,7 +196,7 @@
     "owner": "Amakurai",
     "description": "A DeepSeek Harness (dsh) plugin — turns dsh web into a SillyTavern-style roleplay frontend: character cards, prompt presets, lorebooks, personas, BM25 long-term memory, world-state deltas, and rollback-able floor operations, all on the dsh agent runtime.",
     "html_url": "https://github.com/Amakurai/dsh-liketavern",
-    "stars": 237,
+    "stars": 238,
     "forks": 11,
     "language": "TypeScript",
     "license": "MIT",
@@ -246,8 +208,8 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-23T06:11:11Z",
-    "updated_at": "2026-12-19T09:39:33Z",
+    "pushed_at": "2026-12-28T05:57:29Z",
+    "updated_at": "2026-12-27T21:37:57Z",
     "created_at": "2026-08-19T19:41:25Z",
     "homepage": "",
     "open_issues": 3,
@@ -315,6 +277,63 @@
     "has_manifest": false,
     "category": "工具与增强",
     "marks": []
+  },
+  {
+    "full_name": "WestFox-AwA/dsh-wish-specializer",
+    "name": "dsh-wish-specializer",
+    "owner": "WestFox-AwA",
+    "description": "许愿特化器 · Wish Specializer — DSH 插件：让模型更出色地，不误解你的意思地，完成你的“愿望”。在短提示词+自带的Wish预设（PTC也可以）+重度的情况下，可以起到巨大的表现增益",
+    "html_url": "https://github.com/WestFox-AwA/dsh-wish-specializer",
+    "stars": 153,
+    "forks": 15,
+    "language": "JavaScript",
+    "license": "BSD-3-Clause",
+    "topics": [
+      "agent",
+      "agent-workflow",
+      "ai-agent",
+      "cordis",
+      "cordis-plugin",
+      "deepseek",
+      "deepseek-harness",
+      "deepseek-harness-plugin",
+      "deepseek-harness-plugins",
+      "dsh",
+      "dsh-plugin",
+      "llm",
+      "prompt",
+      "prompt-engineering",
+      "prompt-injection",
+      "prompt-optimizer",
+      "web-plugin",
+      "wish-specializer"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-01T13:02:03Z",
+    "updated_at": "2026-12-16T07:17:43Z",
+    "created_at": "2026-09-11T10:42:22Z",
+    "homepage": "",
+    "open_issues": 5,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:historyPolicy"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "历史策略"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "jingyi0605/dsh-more-agents",
@@ -397,6 +416,57 @@
     "marks": []
   },
   {
+    "full_name": "KKL08/dsh-plastic-memory",
+    "name": "dsh-plastic-memory",
+    "owner": "KKL08",
+    "description": "沉淀、检索与治理一体的记忆插件，为你的 DeepSeek Harness 赋予可塑性记忆: Memory plugin with built-in curation and governance for DeepSeek Harness",
+    "html_url": "https://github.com/KKL08/dsh-plastic-memory",
+    "stars": 36,
+    "forks": 5,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "ai-agent",
+      "ai-memory",
+      "context-enginnering",
+      "deepseek",
+      "deepseek-harness",
+      "deepseek-harness-plugin",
+      "dsh",
+      "dsh-plugin",
+      "memory",
+      "memory-management"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-28T16:20:17Z",
+    "updated_at": "2026-12-07T17:19:07Z",
+    "created_at": "2026-09-04T15:19:54Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:onTurnSettled"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "轮次回调"
+    ],
+    "has_manifest": false,
+    "category": "写作·文风与叙事",
+    "marks": [
+      "检出插件接口"
+    ]
+  },
+  {
     "full_name": "Player-MINEPIG/dsh-tavern",
     "name": "dsh-tavern",
     "owner": "Player-MINEPIG",
@@ -411,7 +481,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-22T07:18:44Z",
+    "pushed_at": "2026-12-28T02:53:23Z",
     "updated_at": "2026-12-19T19:43:37Z",
     "created_at": "2026-08-14T11:00:01Z",
     "homepage": "",
@@ -426,20 +496,24 @@
     ],
     "code_features": [
       "client:__ModuleLoader__",
+      "host:historyPolicy",
       "readme:dsh-tavern"
     ],
-    "in_scope_reason": "关键词",
+    "in_scope_reason": "代码特征",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
     "capabilities": [
       "浏览器界面",
+      "历史策略",
       "文档标注"
     ],
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
-    "marks": []
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "yejiming/dsh-museai-tavern",
@@ -773,8 +847,8 @@
     "owner": "chen731215-dev",
     "description": "DeepSeek Harness Tavern 三合一插件 v3：角色卡 / 世界书 / 写作预设 / 人设 / MUV-ERA 变量表 / 记忆总结（整合原 dsh-muv-engine 与 dsh-muv-table）",
     "html_url": "https://github.com/chen731215-dev/dsh-tavern-v3",
-    "stars": 15,
-    "forks": 0,
+    "stars": 16,
+    "forks": 1,
     "language": "JavaScript",
     "license": "NOASSERTION",
     "topics": [
@@ -783,7 +857,7 @@
     "archived": false,
     "is_fork": false,
     "pushed_at": "2026-12-17T11:11:52Z",
-    "updated_at": "2026-12-25T10:11:46Z",
+    "updated_at": "2026-12-28T14:30:24Z",
     "created_at": "2026-12-02T14:07:01Z",
     "homepage": "https://github.com/chen731215-dev/dsh-tavern-v3",
     "open_issues": 2,
@@ -1175,6 +1249,49 @@
     "has_manifest": false,
     "category": "桥接·兼容与数据接驳",
     "marks": []
+  },
+  {
+    "full_name": "yoke233/dsh-prime-agent",
+    "name": "dsh-prime-agent",
+    "owner": "yoke233",
+    "description": "Prime Agent-inspired persistent RLM control plane for DeepSeek Harness Code Mode",
+    "html_url": "https://github.com/yoke233/dsh-prime-agent",
+    "stars": 7,
+    "forks": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "code-mode",
+      "deepseek-harness",
+      "dsh-plugin",
+      "rlm"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-09-28T13:20:23Z",
+    "updated_at": "2026-11-02T07:34:23Z",
+    "created_at": "2026-08-13T16:25:39Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:historyPolicy"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "历史策略"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "SUNNYYUBER/DSH-Tavern-for-Android",
@@ -1720,7 +1837,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-27T09:01:56Z",
+    "pushed_at": "2026-12-28T10:13:55Z",
     "updated_at": "2026-12-25T14:48:30Z",
     "created_at": "2026-08-21T06:37:52Z",
     "homepage": "",
@@ -1841,7 +1958,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-22T12:39:57Z",
+    "pushed_at": "2026-12-28T14:52:17Z",
     "updated_at": "2026-12-25T00:50:50Z",
     "created_at": "2026-08-20T19:11:25Z",
     "homepage": "",
@@ -2104,7 +2221,7 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-16T09:56:06Z",
+    "pushed_at": "2026-12-28T12:43:19Z",
     "updated_at": "2026-12-16T09:31:32Z",
     "created_at": "2026-11-21T12:31:34Z",
     "homepage": "",
@@ -2139,7 +2256,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-13T18:11:38Z",
+    "pushed_at": "2026-12-28T09:44:40Z",
     "updated_at": "2026-12-21T23:30:03Z",
     "created_at": "2026-12-12T09:41:04Z",
     "homepage": "https://github.com/gluztm/dsh-chief",
@@ -2230,6 +2347,41 @@
     "capabilities": [],
     "has_manifest": false,
     "category": "界面·交互与对话管理",
+    "marks": []
+  },
+  {
+    "full_name": "swp-z/dsh-tavern-mvupanel",
+    "name": "dsh-tavern-mvupanel",
+    "owner": "swp-z",
+    "description": "基于dsh-tavern的人物卡mvu转换插件，支持批量导入操作，转换0tok消耗，单卡转换毫秒级。注入固定用户面板，带瑟瑟字段",
+    "html_url": "https://github.com/swp-z/dsh-tavern-mvupanel",
+    "stars": 2,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-10-17T22:57:15Z",
+    "updated_at": "2026-12-28T10:22:22Z",
+    "created_at": "2026-10-14T15:45:20Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh tavern 插件",
+      "repo:dsh-tavern in:name,description",
+      "repo:dsh-tavern- in:name"
+    ],
+    "code_features": [],
+    "in_scope_reason": "官方清单",
+    "official_listed": true,
+    "official_category": "人物卡、工作台与存储工具",
+    "official_desc": "人物卡 MVU 极速转换插件：支持批量 0-Token 毫秒级转换人物卡并注入固定状态面板",
+    "builtin": false,
+    "capabilities": [],
+    "has_manifest": false,
+    "category": "人物卡·工作台与卡内插件",
     "marks": []
   },
   {
@@ -2443,11 +2595,11 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-26T17:55:41Z",
+    "pushed_at": "2026-12-27T17:51:12Z",
     "updated_at": "2026-12-16T08:13:04Z",
     "created_at": "2026-12-14T06:21:09Z",
     "homepage": "",
-    "open_issues": 9,
+    "open_issues": 10,
     "sources": [
       "repo:dsh-tavern",
       "repo:dsh-tavern in:name,description"
@@ -2993,6 +3145,46 @@
     ]
   },
   {
+    "full_name": "deepforce/dsh-plugin-reloader",
+    "name": "dsh-plugin-reloader",
+    "owner": "deepforce",
+    "description": "Hot-reload DeepSeek Harness plugins without restarting dsh web — auto-watch, /reload command, dependency-change restart",
+    "html_url": "https://github.com/deepforce/dsh-plugin-reloader",
+    "stars": 1,
+    "forks": 0,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+      "dsh-plugin"
+    ],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-10-08T09:50:24Z",
+    "updated_at": "2026-10-08T09:50:27Z",
+    "created_at": "2026-08-15T03:20:47Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:watchState"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "界面状态"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
+  },
+  {
     "full_name": "flizzywine/dshcard-newport-2038-engine",
     "name": "dshcard-newport-2038-engine",
     "owner": "flizzywine",
@@ -3359,41 +3551,6 @@
     "marks": []
   },
   {
-    "full_name": "swp-z/dsh-tavern-mvupanel",
-    "name": "dsh-tavern-mvupanel",
-    "owner": "swp-z",
-    "description": "基于dsh-tavern的人物卡mvu转换插件，支持批量导入操作，转换0tok消耗，单卡转换毫秒级。注入固定用户面板，带瑟瑟字段",
-    "html_url": "https://github.com/swp-z/dsh-tavern-mvupanel",
-    "stars": 1,
-    "forks": 0,
-    "language": "JavaScript",
-    "license": "MIT",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-10-17T22:57:15Z",
-    "updated_at": "2026-10-19T05:52:37Z",
-    "created_at": "2026-10-14T15:45:20Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh tavern 插件",
-      "repo:dsh-tavern in:name,description",
-      "repo:dsh-tavern- in:name"
-    ],
-    "code_features": [],
-    "in_scope_reason": "官方清单",
-    "official_listed": true,
-    "official_category": "人物卡、工作台与存储工具",
-    "official_desc": "人物卡 MVU 极速转换插件：支持批量 0-Token 毫秒级转换人物卡并注入固定状态面板",
-    "builtin": false,
-    "capabilities": [],
-    "has_manifest": false,
-    "category": "人物卡·工作台与卡内插件",
-    "marks": []
-  },
-  {
     "full_name": "weixinlll/dshcard-tianming",
     "name": "dshcard-tianming",
     "owner": "weixinlll",
@@ -3406,7 +3563,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-27T09:12:40Z",
+    "pushed_at": "2026-12-28T16:45:41Z",
     "updated_at": "2026-12-26T09:18:29Z",
     "created_at": "2026-12-25T03:36:44Z",
     "homepage": "",
@@ -3646,8 +3803,6 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [
@@ -4109,6 +4264,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -4775,7 +4932,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-20T11:03:38Z",
+    "pushed_at": "2026-12-28T06:21:17Z",
     "updated_at": "2026-11-12T10:48:38Z",
     "created_at": "2026-09-18T02:17:09Z",
     "homepage": "",
@@ -4918,7 +5075,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-23T07:09:52Z",
+    "pushed_at": "2026-12-28T02:37:50Z",
     "updated_at": "2026-12-22T05:02:31Z",
     "created_at": "2026-12-21T09:22:45Z",
     "homepage": "https://hub.docker.com/r/mengsk3/dsh-tavern",
@@ -4958,8 +5115,6 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
-      "repo:dsh-tavern",
-      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -4986,7 +5141,7 @@
     "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-26T06:44:57Z",
+    "pushed_at": "2026-12-28T03:28:55Z",
     "updated_at": "2026-12-26T06:44:52Z",
     "created_at": "2026-12-16T12:44:26Z",
     "homepage": "",
@@ -5145,6 +5300,8 @@
     "homepage": "",
     "open_issues": 0,
     "sources": [
+      "repo:dsh-tavern",
+      "repo:dsh-tavern in:name,description",
       "repo:dsh-tavern- in:name"
     ],
     "code_features": [],
@@ -5295,48 +5452,47 @@
     "marks": []
   },
   {
-    "full_name": "sssdex/dsh-tavern",
-    "name": "dsh-tavern",
-    "owner": "sssdex",
-    "description": "DeepSeek Harness & DSH Go Tavern plugin: character cards, roleplay presets, context assembly, message ops; native mobile panel, spell-writer in tavern-play, anti-withdraw.",
-    "html_url": "https://github.com/sssdex/dsh-tavern",
+    "full_name": "timelic/dsh-tavern-ui",
+    "name": "dsh-tavern-ui",
+    "owner": "timelic",
+    "description": "面向 DSH Tavern 与插件作者的 React 组件库和 dumi 交互手册",
+    "html_url": "https://github.com/timelic/dsh-tavern-ui",
     "stars": 0,
     "forks": 0,
-    "language": "JavaScript",
-    "license": "",
-    "topics": [
-      "anti-withdraw",
-      "deepseek-harness",
-      "dsh-go",
-      "dsh-plugin",
-      "roleplay",
-      "sillytavern",
-      "tavern"
-    ],
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "topics": [],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2026-12-25T08:04:14Z",
-    "updated_at": "2026-12-25T08:01:19Z",
-    "created_at": "2026-12-25T04:15:21Z",
-    "homepage": "https://github.com/sssdex/dsh-tavern#readme",
+    "pushed_at": "2026-12-28T17:57:18Z",
+    "updated_at": "2026-12-28T03:01:31Z",
+    "created_at": "2026-12-24T08:45:01Z",
+    "homepage": "https://dsh-tavern-ui-dumi.vercel.app",
     "open_issues": 0,
     "sources": [
       "repo:dsh-tavern",
-      "repo:dsh-tavern plugin",
+      "repo:dsh tavern 插件",
       "repo:dsh-tavern in:name,description",
-      "repo:tavern plugin in:description",
       "repo:dsh-tavern- in:name"
     ],
-    "code_features": [],
-    "in_scope_reason": "关键词",
+    "code_features": [
+      "client:registerTextMarker",
+      "readme:dsh-tavern"
+    ],
+    "in_scope_reason": "代码特征",
     "official_listed": false,
     "official_category": "",
     "official_desc": "",
     "builtin": false,
-    "capabilities": [],
+    "capabilities": [
+      "正文渲染",
+      "文档标注"
+    ],
     "has_manifest": false,
-    "category": "完整酒馆实现与衍生分支",
-    "marks": []
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "tridkx/dsh-skill-tavern-ops",
@@ -5542,6 +5698,44 @@
     "has_manifest": false,
     "category": "完整酒馆实现与衍生分支",
     "marks": []
+  },
+  {
+    "full_name": "xz-dev/dsh-notify",
+    "name": "dsh-notify",
+    "owner": "xz-dev",
+    "description": "pi-notify, ask-user semantic hooks, and Herdr agent state for DeepSeek Harness",
+    "html_url": "https://github.com/xz-dev/dsh-notify",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "license": "AGPL-3.0",
+    "topics": [],
+    "archived": false,
+    "is_fork": false,
+    "pushed_at": "2026-12-16T03:23:01Z",
+    "updated_at": "2026-09-28T06:44:39Z",
+    "created_at": "2026-09-27T18:20:03Z",
+    "homepage": "",
+    "open_issues": 0,
+    "sources": [
+      "code-search"
+    ],
+    "code_features": [
+      "host:publishState"
+    ],
+    "in_scope_reason": "代码特征",
+    "official_listed": false,
+    "official_category": "",
+    "official_desc": "",
+    "builtin": false,
+    "capabilities": [
+      "界面状态"
+    ],
+    "has_manifest": false,
+    "category": "工具与增强",
+    "marks": [
+      "检出插件接口"
+    ]
   },
   {
     "full_name": "yao00jun/dsh-tavern-narrative-anchor",
