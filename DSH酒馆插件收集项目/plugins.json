@@ -5733,44 +5733,6 @@
     "marks": []
   },
   {
-    "full_name": "xz-dev/dsh-notify",
-    "name": "dsh-notify",
-    "owner": "xz-dev",
-    "description": "pi-notify, ask-user semantic hooks, and Herdr agent state for DeepSeek Harness",
-    "html_url": "https://github.com/xz-dev/dsh-notify",
-    "stars": 0,
-    "forks": 0,
-    "language": "JavaScript",
-    "license": "AGPL-3.0",
-    "topics": [],
-    "archived": false,
-    "is_fork": false,
-    "pushed_at": "2026-12-16T03:23:01Z",
-    "updated_at": "2026-09-28T06:44:39Z",
-    "created_at": "2026-09-27T18:20:03Z",
-    "homepage": "",
-    "open_issues": 0,
-    "sources": [
-      "code-search"
-    ],
-    "code_features": [
-      "host:publishState"
-    ],
-    "in_scope_reason": "代码特征",
-    "official_listed": false,
-    "official_category": "",
-    "official_desc": "",
-    "builtin": false,
-    "capabilities": [
-      "界面状态"
-    ],
-    "has_manifest": false,
-    "category": "工具与增强",
-    "marks": [
-      "检出插件接口"
-    ]
-  },
-  {
     "full_name": "yao00jun/dsh-tavern-narrative-anchor",
     "name": "dsh-tavern-narrative-anchor",
     "owner": "yao00jun",
