@@ -5,11 +5,11 @@
 
 ## 概览
 
-- 收录项目：**151 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **26 个**，可标注能力维度的 **40 个**）
+- 收录项目：**152 个**（官方专属插件清单收录 **40 个**，检出插件接口特征的 **27 个**，可标注能力维度的 **41 个**）
 - 数据来源：GitHub 公开接口实时快照 + 官方 Wiki《插件》枢纽页及其子页（《DSH Tavern 专属插件清单》《插件开发指南》《运行模型与数据生命周期》《常见用法》《接口与示例索引》《发布、更新与兼容》《安装酒馆插件》）
 - 检索口径：**双通道** —— ①仓库检索（名称/简介/主题同时命中 DSH 系与酒馆系关键词）；②代码特征检索（`dsh-tavern-plugin`、`ctx.tavern`、`ctx.tavern.capabilities`、`tavernUi`、`__ModuleLoader__`、`registerTextMarker`、`tavernUi.callHost`、`onTurnSettled`、`reply-committed`、`mvuSettlementProvider`、`settlementTool`、`turnSection`、`worldbookSource`、`worldbookStrategy`、`registerGameModeView`、`readTurnData`、`saveTurnData`、`savePluginData`、`saveGameData`、`readGameData`、`getGameSettings`、`listTurnData`、`publishState`、`watchState`、`historyPolicy`、`versionSignal`、`compactionPolicy`、`dshcard` 等 34 个插件接口特征串）
 - 收录范围：仅公开仓库；同名镜像、fork 与二次分发项目可能重复出现
-- 生成时间：2026-12-30 02:47（北京时间）
+- 生成时间：2026-12-30 02:51（北京时间）
 
 | 分类 | 数量 |
 | ---- | ---- |
@@ -23,7 +23,7 @@
 | 写作·文风与叙事 | 13 |
 | 角色卡·世界书·记忆与预设 | 14 |
 | 桥接·兼容与数据接驳 | 4 |
-| 工具与增强 | 25 |
+| 工具与增强 | 26 |
 
 ---
 
@@ -296,6 +296,7 @@
 | [timelic/dsh-tavern-ui](https://github.com/timelic/dsh-tavern-ui) | 面向 DSH Tavern 与插件作者的 React 组件库和 dumi 交互手册 | 正文渲染、文档标注 | 0 | TypeScript | 2026-12-28 | 检出插件接口 |
 | [tridkx/dsh-skill-tavern-ops](https://github.com/tridkx/dsh-skill-tavern-ops) | （未填简介） | - | 0 | - | 2026-08-30 |  |
 | [tueyk/dsh-tavern-continuity](https://github.com/tueyk/dsh-tavern-continuity) | （未填简介） | - | 0 | JavaScript | 2026-12-22 |  |
+| [xz-dev/dsh-notify](https://github.com/xz-dev/dsh-notify) | pi-notify, ask-user semantic hooks, and Herdr agent state for DeepSeek Harness | 界面状态 | 0 | JavaScript | 2026-12-16 | 检出插件接口 |
 
 ---
 
