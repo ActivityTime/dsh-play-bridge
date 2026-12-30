@@ -121,5 +121,6 @@ if ($r.request) {
 
 - 只监听 `127.0.0.1`，不对外网开放；服务不校验 API Key。
 - 模型桥等待回复时，DSHT 那一轮生成处于等待状态；外部 Agent 要及时读、及时回。超时会返回占位文本而不是报错。
+- DSHT 的剧情预设常带 `tool_choice:"required"` 与 `submit_story` 等工具；模型桥不返回 `tool_calls`、只回普通 assistant 文本时，DSHT 仍能正常写入 `replyText` 并完成结算（2026-12-31 四轮剧情实测通过）。
 - `dataDir` 默认在 `plugin-data` 下（不在插件仓库内）；测试时可用 `DSH_PLAY_BRIDGE_LLM_DATA` 或 `-DataDir` 指向临时目录。
 - 改 `lib/llm-server.js` / `lib/index.js` 后需重启 DSHT 才会生效。

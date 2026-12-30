@@ -1,6 +1,6 @@
 ---
 name: dsht-play
-description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「分析剧情」「把这段字填进酒馆输入框/发送消息」「改写正文」「排或修改 Guide 队列」「操作世界书与角色卡」时使用；含端口与鉴权、读正文分析、发送消息、正文改写、导演 Guide 队列、世界书与卡片操作经验、控制桥与外部工作区初始化。
+description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「分析剧情」「把这段字填进酒馆输入框/发送消息」「改写正文」「排或修改 Guide 队列」「操作世界书与角色卡」时使用；也包含把 DSHT 接到外部 Agent 的 OpenAI 兼容模型桥；含端口与鉴权、读正文分析、发送消息、正文改写、导演 Guide 队列、世界书与卡片操作经验、控制桥与外部工作区初始化。
 ---
 
 # DSHT 陪玩（外部 AI 接入）
@@ -15,6 +15,7 @@ description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「
 - 用户让你读某一局的正文/选项/状态，用来分析剧情或续写。
 - 用户让你修改世界书、角色卡、封面或导出角色卡。
 - 用户要为新战役初始化一个外部工作区（目录、AGENTS.md、memory.md、日志）。
+- 用户要把 DSHT 的模型接到外部 Agent（使用 v0.4.0+ 内置的 OpenAI 兼容模型桥）。
 
 ## 日常陪玩主线（先读 07）
 
@@ -47,6 +48,17 @@ POST /api/dsh-tavern/callPluginHandler
 
 细节、原理、排错见 `references/01-连接与鉴权.md`。
 
+## 作为模型桥服务 DSHT（v0.4.0+）
+
+当 DSHT 选择「陪玩控制桥 · 外部 Agent」模型（`dsh-external-agent`）时，外部 Agent 就是它的回复方：
+
+1. **确认服务**：`GET http://127.0.0.1:17890/v1/bridge/status`；未运行时可重启 DSHT 加载插件，或在插件目录执行 `node lib/llm-server.js`。
+2. **接请求**：`GET /v1/bridge/wait?timeoutMs=60000` 取 `request.id`，读 `requests/latest.txt` 或 `GET /v1/bridge/requests/:id` 的 `requestText`。
+3. **回正文**：`POST /v1/bridge/requests/:id/reply` 传 `{"content":"..."}`，或把 UTF-8 正文写入 `replies/<id>.txt`。
+4. **DSHT 侧配置**：`cordis.patch.yml` 的 `llm-pi-ai.config.providers.dsh-play-bridge`（`api: openai-completions`、`baseURL: http://127.0.0.1:17890/v1`、模型 `dsh-external-agent`）；占位 Key 写 `.credentials.yaml` 的 `DSH_PLAY_BRIDGE_LLM_API_KEY`（不校验，有值即可）；改插件或配置后重启 DSHT。
+
+默认数据目录为 `<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`，默认等待超时 5 分钟。完整配置、环境变量、请求文件结构、HTTP 接口与 `llm-*` 宿主方法见 `references/08-外部Agent模型桥.md`。
+
 ## 能力速查
 
 | 想做的事 | 用什么 | 需要许可 |
@@ -61,6 +73,7 @@ POST /api/dsh-tavern/callPluginHandler
 | 排/改剧情队列（Guide） | `dsh-tavern-story-director/state` → `set-queue` | **必须用户先过目并获许可** |
 | 回退/删消息/改玩家设定 | `rollbackTurn` `deleteMessages` 等 | **必须用户明确点头** |
 | 改世界书 / 角色卡 | RPC / MCP，见 `06` | **必须用户明确点头** |
+| 作为外部 Agent 承接 DSHT 模型请求 | 模型桥 `/v1/bridge/wait` → 读 `requests/latest.txt` → `/v1/bridge/requests/:id/reply`（见 `08`） | 按当前会话已有授权 |
 | 给新战役建工作区 | `scripts/init-workspace.ps1` | 否 |
 
 ## 红线（每次都适用）

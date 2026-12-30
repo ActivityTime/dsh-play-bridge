@@ -46,14 +46,72 @@ DSHT 的输入框草稿存在渲染层 `localStorage`（键 `dsh.conversation.<s
 
 ## 内置 LLM 模型桥（v0.4.0+）
 
-插件内置一个 OpenAI 兼容 HTTP 服务 `lib/llm-server.js`，让 DSHT 可以把「外部 Agent」配置成一个可用模型：
+插件内置一个 OpenAI 兼容 HTTP 服务 `lib/llm-server.js`，让 DSHT 可以把「外部 Agent」配置成一个可用模型：DSHT 发请求 → 模型桥落盘为可读文本 → 外部 Agent 读取并交回正文 → 模型桥按 OpenAI 协议返回（SSE 流式 / 非流式 JSON 都支持）。
 
-- **随插件自动启动**（`DSH_PLAY_BRIDGE_LLM_AUTOSTART=0` 可关闭）：默认监听 `http://127.0.0.1:17890/v1`，模型 `dsh-external-agent`，等待超时 5 分钟；也可在插件目录 `npm run llm-server` 独立运行。
-- 收到 `/v1/chat/completions` 后把完整请求写成可读文本（默认 `…/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge/requests/latest.txt` 与 `requests/<id>.txt`），等外部 Agent 通过 HTTP 回复接口或写 `replies/<id>.txt` 交回正文，再按 OpenAI 协议返回（SSE 流式 / 非流式 JSON 都支持）。
-- 外部 Agent 桥接口：`GET /v1/bridge/wait`（长轮询）、`GET /v1/bridge/requests`、`GET /v1/bridge/requests/:id`、`POST /v1/bridge/requests/:id/reply`、`GET /v1/bridge/status`。
-- 宿主新增 6 个 `llm-*` 方法：`llm-status`、`llm-start`、`llm-stop`、`llm-requests`、`llm-read`、`llm-reply`。
-- DSHT 配置：`cordis.patch.yml` 的 `llm-pi-ai.config.providers.dsh-play-bridge`（`api: openai-completions`、`baseURL: http://127.0.0.1:17890/v1`、模型 `dsh-external-agent`）；改配置与插件后重启 DSHT 生效。
-- 完整文档见 `skill/dsht-play/references/08-外部Agent模型桥.md`。
+### 启用与配置
+
+1. **启动插件**：模型桥随 `dsh-play-bridge` 自动启动（`DSH_PLAY_BRIDGE_LLM_AUTOSTART=0` 可关闭）；改动插件或 DSHT 配置后需**重启 DSHT**。
+2. **在 DSHT 增加模型提供商**：编辑 `<DSH_HOME>/profiles/tavern/cordis.patch.yml`（本机 `E:\MyWorkSpace\.dsh\profiles\tavern\cordis.patch.yml`），在 `llm-pi-ai.config.providers` 下加入：
+
+```yaml
+dsh-play-bridge:
+  displayName: 陪玩控制桥 · 外部 Agent
+  apiKeyEnv: DSH_PLAY_BRIDGE_LLM_API_KEY
+  api: openai-completions
+  baseURL: http://127.0.0.1:17890/v1
+  models:
+    - id: dsh-external-agent
+      name: 外部 Agent（模型桥）
+```
+
+3. **填写占位 API Key**：在 `<DSH_HOME>/.credentials.yaml` 的 `refs` 写入 `DSH_PLAY_BRIDGE_LLM_API_KEY: sk-dsh-play-bridge-local`（模型桥不校验 Key，有值即可）。
+4. **在 DSHT 里选择**：提供商「陪玩控制桥 · 外部 Agent」，模型「外部 Agent（模型桥）」。
+
+也可以不进 DSHT，在插件目录执行 `npm run llm-server`（或 `node lib/llm-server.js`）独立运行模型桥。
+
+默认地址与参数：
+
+- Base URL：`http://127.0.0.1:17890/v1`
+- 模型：`dsh-external-agent`
+- 等待回复超时：`300000` ms（5 分钟）
+- 数据目录：`<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`（可用 `DSH_PLAY_BRIDGE_LLM_DATA` 或 `-DataDir` 覆盖）
+- 环境变量覆盖：`DSH_PLAY_BRIDGE_LLM_HOST`、`DSH_PLAY_BRIDGE_LLM_PORT`、`DSH_PLAY_BRIDGE_LLM_MODEL`、`DSH_PLAY_BRIDGE_LLM_TIMEOUT_MS`、`DSH_PLAY_BRIDGE_LLM_DATA`、`DSH_PLAY_BRIDGE_LLM_AUTOSTART`
+
+### 外部 Agent 怎么接
+
+1. 长轮询等 DSHT 的请求：`GET http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000`
+2. 读请求文本：返回的 `request.id` 对应 `requests/<id>.txt`；也可直接读 `requests/latest.txt`，或 `GET /v1/bridge/requests/:id` 取 `requestText`
+3. 把回复正文交回（二选一）：
+   - HTTP：`POST /v1/bridge/requests/<id>/reply`，JSON `{"content":"回复正文"}`（或 `Content-Type: text/plain` 直接传正文）
+   - 文件：把 UTF-8 正文写入 `replies/<id>.txt`（服务每 350ms 轮询，消费后移入 `replies/used/`）
+
+PowerShell 最小示例：
+
+```powershell
+$r = Invoke-RestMethod 'http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000'
+if ($r.request) {
+  $id = $r.request.id
+  (Invoke-RestMethod "http://127.0.0.1:17890/v1/bridge/requests/$id").requestText
+  Invoke-RestMethod "http://127.0.0.1:17890/v1/bridge/requests/$id/reply" -Method Post `
+    -ContentType 'application/json; charset=utf-8' `
+    -Body (@{ content = '你的回复正文' } | ConvertTo-Json)
+}
+```
+
+数据文件：
+
+- `requests/latest.txt`、`requests/<id>.txt`、`requests/pending.txt`
+- `replies/<id>.txt`、`replies/used/`
+- `responses/<id>.txt`、`responses/<id>.json`；超时后才到的回复存 `<id>.late.txt`
+
+常用接口与宿主方法：
+
+- 外部 Agent 接口：`GET /v1/bridge/status`、`GET /v1/bridge/requests?status=&limit=`、`GET /v1/bridge/requests/:id`、`POST /v1/bridge/requests/:id/reply`、`POST /v1/bridge/reply`、`GET /v1/bridge/wait?timeoutMs=`
+- 宿主方法（`callPluginHandler`）：`llm-status`、`llm-start`、`llm-stop`、`llm-requests`、`llm-read`、`llm-reply`
+- 未实现的 tools 只在请求文本中记录摘要，不执行；直接返回普通 assistant 文本即可被 DSHT 正常写入回复
+- 只监听 `127.0.0.1`，不校验 API Key；默认数据不在仓库内
+
+完整接口、错误处理、超时与迟到回复规则见 `skill/dsht-play/references/08-外部Agent模型桥.md`。
 
 ## 边界
 
