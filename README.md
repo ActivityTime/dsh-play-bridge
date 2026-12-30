@@ -92,7 +92,7 @@ dsh-play-bridge:
 ### 外部 Agent 怎么接（Agent Loop）
 
 1. 长轮询等 DSHT 的请求：`GET http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000`（续跟同一工具循环时加 `loopId=<循环ID>`，跨请求翻页时加 `afterSeq=<上一条 seq>`）。
-2. 读**完整请求**：返回的 `request.id` 对应 `requests/<id>.txt`；也可直接读 `requests/latest.txt`，或 `GET /v1/bridge/requests/:id` 取 `requestText`。不要只看 `preview` 片段。
+2. 读**完整请求**：返回的 `request.id` 对应 `requests/<id>.txt`；也可直接读 `requests/latest.txt`，或 `GET /v1/bridge/requests/:id` 取 `requestText`。不要只看 `preview` 片段。首次接入或上下文丢失时完整读一次；同一会话连续续写时，已在上下文里的历史轮次与常驻段落可复用，只补读新增或变化的部分（详见 Skill 的 `references/08-外部Agent模型桥.md`「上下文视野与阅读策略」）。
 3. 把回复交回（二选一）：
    - HTTP：`POST /v1/bridge/requests/<id>/reply`，JSON 支持纯文本 `{"content":"回复正文"}` 或工具调用 `{"tool_calls":[...],"finish_reason":"tool_calls"}`；也支持 `Content-Type: text/plain` 直接传正文。
    - 文件：把纯文本写入 `replies/<id>.txt`，或把结构化回复 JSON 写入 `replies/<id>.json`（JSON 优先，消费后移入 `replies/used/`）。

@@ -64,6 +64,19 @@ POST /api/dsh-tavern/callPluginHandler
 
 默认数据目录为 `<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`，默认等待超时 5 分钟。完整配置、环境变量、请求文件结构、HTTP 接口与 7 个 `llm-*` 宿主方法见 `references/08-外部Agent模型桥.md`。
 
+### 请求上下文视野：像真正的 LLM 一样看，但别重复吞全文
+
+外部 Agent 不是只看 `preview` 或最新一句，而是要在自己的上下文里尽量还原 DSHT 发给真正 LLM 的完整视野（system 预设、常驻世界书、用户偏好、全部对话历史、当前状态、工具定义）。同时，连续续写时不要把已经进入上下文的内容每轮重新读一遍：
+
+- **首次接入 / 上下文丢失 / 被压缩 / 重启后**：完整读一次 `requests/<id>.txt` 或 `requestText`，把全部段落纳入上下文后再动笔；不要凭旧记忆硬续。
+- **同一会话连续续写**：已在上下文里的历史轮次、system 预设、常驻世界书不必重复读取；但每轮都要检查**新增或变化**的部分——新的 user 消息、`role:"tool"` 回执、新的 assistant/tool_calls、更新后的当前状态/地点/在场人物/物品/选项/轮次指导，以及工具定义、`tool_choice`、预设是否变化。不确定某段是否已在上下文时，宁可补读那一段。
+- **每轮必看**：最新 user 消息、当前状态区、轮次指导、`tool_choice`、本轮新增的工具回执；请求头里的 `loopId` / `toolRound` / `parentRequestId` 用来区分“同一轮工具续接”还是“玩家新回合”。
+- **写前查证**：地点、时间、在场/退场人物、已发生事实、角色知识边界先对齐本会话；预设允许时用 `query_lorebook`、`tavern_recall_history`、`narrative_anchor_read` 等工具补查设定，再续写。
+- **防串戏**：只沿用本会话已确认的世界、角色卡、场景与关系；不要把其他会话/其他卡的剧情、旧测试内容、现实用户信息带进来；常驻世界书不等于当前已发生事件；未确认设定不写成既定事实；场景切换后旧场景角色与线索不能无提示地当成在场。
+- **上下文台账**：建议在外部 Agent 侧记下当前会话的 `lastRequestId` / `messageCount` / `loopId` / 已读轮次 / 当前场景 / 在场人物；上下文被压缩后按台账重读完整请求文本恢复视野。
+
+更细的分段阅读策略与续写检查清单见 `references/08-外部Agent模型桥.md`。
+
 ## 能力速查
 
 | 想做的事 | 用什么 | 需要许可 |
@@ -96,7 +109,7 @@ POST /api/dsh-tavern/callPluginHandler
 | --- | --- |
 | `references/01-连接与鉴权.md` | 端口为什么变、token 为什么拿不到、cookie 怎么自签、常见报错 |
 | `references/02-控制桥接口.md` | `dsh-play-bridge` 控制桥方法、`readBack` 自证、三个坑；v0.4.0+ 内置模型桥 |
-| `references/08-外部Agent模型桥.md` | OpenAI 兼容模型桥：DSHT 配置为模型、请求落盘文本、tool_calls / 流式 / JSON 回复、wait 与 waitNext、Agent Loop、7 个 `llm-*` 宿主方法 |
+| `references/08-外部Agent模型桥.md` | OpenAI 兼容模型桥：DSHT 配置为模型、请求落盘文本、上下文视野与分段阅读、tool_calls / 流式 / JSON 回复、wait 与 waitNext、Agent Loop、7 个 `llm-*` 宿主方法 |
 | `references/03-读写接口.md` | 只读 / 写入 RPC 清单，写类接口的权限纪律 |
 | `references/04-导演插件.md` | `dsh-tavern-story-director` 方法、Guide 队列字段与写法 |
 | `references/05-工作区初始化.md` | 外部工作区目录结构、AGENTS.md / memory.md 职责、总结节奏 |
