@@ -1,17 +1,19 @@
 {
   "name": "dsh-play-bridge",
   "displayName": "陪玩控制桥",
-  "version": "0.3.1",
-  "description": "把外部 AI 的输入框指令桥接进 DSHT：只填不发，可选排队发送。",
+  "version": "0.4.0",
+  "description": "把外部 AI 的输入框指令桥接进 DSHT（只填不发/排队发送），并内置 OpenAI 兼容的外部 Agent 模型桥。",
   "type": "module",
   "license": "MIT",
   "exports": {
     ".": "./lib/index.js",
-    "./client": "./client.js"
+    "./client": "./client.js",
+    "./llm-server": "./lib/llm-server.js"
   },
   "scripts": {
-    "test": "node test/bridge.test.mjs",
-    "check": "node --check lib/index.js && node --check client.js"
+    "test": "node test/bridge.test.mjs && node test/llm-server.test.mjs",
+    "check": "node --check lib/index.js && node --check lib/llm-server.js && node --check client.js",
+    "llm-server": "node lib/llm-server.js"
   },
   "keywords": [
     "dsht",

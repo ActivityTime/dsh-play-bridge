@@ -44,17 +44,29 @@ DSHT 的输入框草稿存在渲染层 `localStorage`（键 `dsh.conversation.<s
 - DSHT 启动时扫描 `data/plugins` 下每个含 `package.json` 的文件夹，自动生成 `.tavern-entry.mjs` 并写进 `cordis.patch.yml`。**新增/删除插件只需要增删文件夹，重启 DSHT 生效。**
 - 停用：在文件夹里放一个 `.tavern-disabled` 文件。
 
+## 内置 LLM 模型桥（v0.4.0+）
+
+插件内置一个 OpenAI 兼容 HTTP 服务 `lib/llm-server.js`，让 DSHT 可以把「外部 Agent」配置成一个可用模型：
+
+- **随插件自动启动**（`DSH_PLAY_BRIDGE_LLM_AUTOSTART=0` 可关闭）：默认监听 `http://127.0.0.1:17890/v1`，模型 `dsh-external-agent`，等待超时 5 分钟；也可在插件目录 `npm run llm-server` 独立运行。
+- 收到 `/v1/chat/completions` 后把完整请求写成可读文本（默认 `…/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge/requests/latest.txt` 与 `requests/<id>.txt`），等外部 Agent 通过 HTTP 回复接口或写 `replies/<id>.txt` 交回正文，再按 OpenAI 协议返回（SSE 流式 / 非流式 JSON 都支持）。
+- 外部 Agent 桥接口：`GET /v1/bridge/wait`（长轮询）、`GET /v1/bridge/requests`、`GET /v1/bridge/requests/:id`、`POST /v1/bridge/requests/:id/reply`、`GET /v1/bridge/status`。
+- 宿主新增 6 个 `llm-*` 方法：`llm-status`、`llm-start`、`llm-stop`、`llm-requests`、`llm-read`、`llm-reply`。
+- DSHT 配置：`cordis.patch.yml` 的 `llm-pi-ai.config.providers.dsh-play-bridge`（`api: openai-completions`、`baseURL: http://127.0.0.1:17890/v1`、模型 `dsh-external-agent`）；改配置与插件后重启 DSHT 生效。
+- 完整文档见 `skill/dsht-play/references/08-外部Agent模型桥.md`。
+
 ## 边界
 
 - 不读写存档、不解析 `chat.sqlite`、不改 `tavern-plugin` 任何文件。
 - `submit` 也只是把消息排进发送队列，是否真发仍受玩家与 DSHT 自身规则控制。
 - 队列在宿主内存里，DSHT 重启即清空。
+- 模型桥只监听本机回环地址，不校验 API Key；默认数据在 `plugin-data/dsh-play-bridge/llm-bridge`（不在仓库内）。
 
 ## 自测
 
 ```powershell
-npm test              # = node test/bridge.test.mjs，25 项断言，离线跑，不连 DSHT
-npm run check         # node --check lib/index.js + client.js
+npm test              # = node test/bridge.test.mjs（25 项）+ node test/llm-server.test.mjs（42 项），离线跑，不连 DSHT
+npm run check         # node --check lib/index.js + lib/llm-server.js + client.js
 ```
 
 CI：`.github/workflows/ci.yml` 在 push / PR 时跑同一套检查（Node 18 / 20 / 22 三档）。

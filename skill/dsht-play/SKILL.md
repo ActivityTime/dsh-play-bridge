@@ -77,7 +77,8 @@ POST /api/dsh-tavern/callPluginHandler
 | 文件 | 内容 |
 | --- | --- |
 | `references/01-连接与鉴权.md` | 端口为什么变、token 为什么拿不到、cookie 怎么自签、常见报错 |
-| `references/02-控制桥接口.md` | `dsh-play-bridge` 6 个方法、`readBack` 自证、三个坑 |
+| `references/02-控制桥接口.md` | `dsh-play-bridge` 控制桥方法、`readBack` 自证、三个坑；v0.4.0 起内置模型桥 |
+| `references/08-外部Agent模型桥.md` | OpenAI 兼容模型桥：DSHT 配置为模型、请求落盘文本、HTTP/文件回复、长轮询、6 个 `llm-*` 宿主方法 |
 | `references/03-读写接口.md` | 只读 / 写入 RPC 清单，写类接口的权限纪律 |
 | `references/04-导演插件.md` | `dsh-tavern-story-director` 方法、Guide 队列字段与写法 |
 | `references/05-工作区初始化.md` | 外部工作区目录结构、AGENTS.md / memory.md 职责、总结节奏 |

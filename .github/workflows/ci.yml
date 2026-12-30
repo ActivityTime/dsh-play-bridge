@@ -21,13 +21,16 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
 
-      - name: 语法检查（宿主与前端两个入口）
+      - name: 语法检查（宿主、LLM 模型桥与前端入口）
         run: |
           node --check lib/index.js
+          node --check lib/llm-server.js
           node --check client.js
 
       - name: 离线单测（假 ctx，不连 DSHT）
-        run: node test/bridge.test.mjs
+        run: |
+          node test/bridge.test.mjs
+          node test/llm-server.test.mjs
 
       - name: 检查 package.json 能被解析
         run: node -e "const p=require('./package.json');console.log(p.name+'@'+p.version)"

@@ -6,3 +6,6 @@
 # 临时与依赖
 node_modules/
 *.log
+
+# 模型桥运行数据（如需放插件目录内时忽略；默认在 plugin-data 下）
+llm-bridge-data/
