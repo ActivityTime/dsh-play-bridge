@@ -44,9 +44,21 @@ DSHT 的输入框草稿存在渲染层 `localStorage`（键 `dsh.conversation.<s
 - DSHT 启动时扫描 `data/plugins` 下每个含 `package.json` 的文件夹，自动生成 `.tavern-entry.mjs` 并写进 `cordis.patch.yml`。**新增/删除插件只需要增删文件夹，重启 DSHT 生效。**
 - 停用：在文件夹里放一个 `.tavern-disabled` 文件。
 
-## 内置 LLM 模型桥（v0.4.0+）
+## 内置 LLM 模型桥（v0.5.0+，模型桥协议 1.1.0）
 
-插件内置一个 OpenAI 兼容 HTTP 服务 `lib/llm-server.js`，让 DSHT 可以把「外部 Agent」配置成一个可用模型：DSHT 发请求 → 模型桥落盘为可读文本 → 外部 Agent 读取并交回正文 → 模型桥按 OpenAI 协议返回（SSE 流式 / 非流式 JSON 都支持）。
+插件内置一个 OpenAI 兼容 HTTP 服务 `lib/llm-server.js`，让 DSHT 可以把「外部 Agent」配置成一个可用模型：DSHT 发请求 → 模型桥落盘完整可读文本 → 外部 Agent 读取并交回正文或工具调用 → 模型桥按 OpenAI Chat Completions 协议返回（SSE 流式 / 非流式 JSON 都支持）。
+
+v0.5.0 起完整支持 `tool_calls`、流式工具调用、`reasoning_content`、`finish_reason`、`usage`、结构化 JSON 回复，以及长轮询 `wait` / 回复后直接等待下一轮的 `waitNext`，外部 Agent 可以据此跑完整 Agent Loop。
+
+### 核心能力
+
+- **完整请求落盘**：`requests/<id>.txt` 包含请求头、全部消息、完整工具定义（描述 + 参数 JSON）、`tool_choice`、循环/工具轮次、`parentRequestId` 与回复指引；`requests/<id>.json` 为同内容的机器可读版本。
+- **回复内容**：纯文本或 `tool_calls`；字段支持 `content` / `text`、`reasoning` / `reasoning_content`、`tool_calls` / `toolCalls`、`finish_reason` / `finishReason`。工具调用可写标准 `function` 包装或 `{name, arguments}` 简写，自动补 `call_` 前缀 id，arguments 为对象时自动 JSON 化，空 arguments 规范为 `{}`，非法 JSON 返回 400。
+- **OpenAI 响应**：
+  - 非流式：`choices[0].message` 按实际返回 `content`、`reasoning_content`、`tool_calls`；`finish_reason` 为 `stop` 或 `tool_calls`；按 `stream_options.include_usage` 返回 `usage`。
+  - 流式 SSE：支持 `delta.reasoning_content`、`delta.content`、标准 `delta.tool_calls` 增量分片（`index` / `id` / `type` / `function.name` / `function.arguments`），最后发 `finish_reason`、可选 usage 块与 `[DONE]`。
+- **Agent Loop 追踪**：每次请求带 `loopId`、`toolRound`、`parentRequestId`；模型桥登记已交付的 `tool_call id`，DSHT 把工具回执作为 `role:"tool"` 发回时自动归到同一 `loopId` 的下一轮（`toolRound + 1`），否则开启新循环。
+- **等待接口**：`GET /v1/bridge/wait` 支持 `timeoutMs`、`afterSeq`、`loopId` 过滤；回复接口支持 `waitNext=1` 与 `waitTimeoutMs`，交付后直接等待下一轮请求并在响应里返回 `next`。
 
 ### 启用与配置
 
@@ -77,22 +89,45 @@ dsh-play-bridge:
 - 数据目录：`<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`（可用 `DSH_PLAY_BRIDGE_LLM_DATA` 或 `-DataDir` 覆盖）
 - 环境变量覆盖：`DSH_PLAY_BRIDGE_LLM_HOST`、`DSH_PLAY_BRIDGE_LLM_PORT`、`DSH_PLAY_BRIDGE_LLM_MODEL`、`DSH_PLAY_BRIDGE_LLM_TIMEOUT_MS`、`DSH_PLAY_BRIDGE_LLM_DATA`、`DSH_PLAY_BRIDGE_LLM_AUTOSTART`
 
-### 外部 Agent 怎么接
+### 外部 Agent 怎么接（Agent Loop）
 
-1. 长轮询等 DSHT 的请求：`GET http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000`
-2. 读请求文本：返回的 `request.id` 对应 `requests/<id>.txt`；也可直接读 `requests/latest.txt`，或 `GET /v1/bridge/requests/:id` 取 `requestText`
-3. 把回复正文交回（二选一）：
-   - HTTP：`POST /v1/bridge/requests/<id>/reply`，JSON `{"content":"回复正文"}`（或 `Content-Type: text/plain` 直接传正文）
-   - 文件：把 UTF-8 正文写入 `replies/<id>.txt`（服务每 350ms 轮询，消费后移入 `replies/used/`）
+1. 长轮询等 DSHT 的请求：`GET http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000`（续跟同一工具循环时加 `loopId=<循环ID>`，跨请求翻页时加 `afterSeq=<上一条 seq>`）。
+2. 读**完整请求**：返回的 `request.id` 对应 `requests/<id>.txt`；也可直接读 `requests/latest.txt`，或 `GET /v1/bridge/requests/:id` 取 `requestText`。不要只看 `preview` 片段。
+3. 把回复交回（二选一）：
+   - HTTP：`POST /v1/bridge/requests/<id>/reply`，JSON 支持纯文本 `{"content":"回复正文"}` 或工具调用 `{"tool_calls":[...],"finish_reason":"tool_calls"}`；也支持 `Content-Type: text/plain` 直接传正文。
+   - 文件：把纯文本写入 `replies/<id>.txt`，或把结构化回复 JSON 写入 `replies/<id>.json`（JSON 优先，消费后移入 `replies/used/`）。
+4. **续接下一轮**：
+   - 回复时在 query 或 body 加 `waitNext=1`（可配 `waitTimeoutMs`，默认 60000，服务端上限 120000），响应会多出 `next`（下一轮请求详情，无则 `null`）与 `nextPendingCount`。
+   - 或回复完成后再次调用 `GET /v1/bridge/wait?afterSeq=<刚回复的 seq>`。
+   - 工具调用被 DSHT 执行后，DSHT 会带着 `role:"tool"` 回执发起下一轮请求；同一 `loopId`、`toolRound + 1`、`parentRequestId` 指向上一轮。
+   - 剧情预设以 `submit_story` 提交时，DSHT 执行成功后会结束本轮，通常不会立刻出现下一轮请求；等玩家下一次输入时继续 `wait` 即可。
 
-PowerShell 最小示例：
+工具调用回复示例（`submit_story`）：
+
+```json
+{
+  "finish_reason": "tool_calls",
+  "tool_calls": [
+    {
+      "id": "call_submit_001",
+      "type": "function",
+      "function": {
+        "name": "submit_story",
+        "arguments": "{\"think\":\"...\",\"content\":\"...\"}"
+      }
+    }
+  ]
+}
+```
+
+PowerShell 最小示例（纯文本回复）：
 
 ```powershell
 $r = Invoke-RestMethod 'http://127.0.0.1:17890/v1/bridge/wait?timeoutMs=60000'
 if ($r.request) {
   $id = $r.request.id
   (Invoke-RestMethod "http://127.0.0.1:17890/v1/bridge/requests/$id").requestText
-  Invoke-RestMethod "http://127.0.0.1:17890/v1/bridge/requests/$id/reply" -Method Post `
+  Invoke-RestMethod "http://127.0.0.1:17890/v1/bridge/requests/$id/reply?waitNext=1&waitTimeoutMs=60000" -Method Post `
     -ContentType 'application/json; charset=utf-8' `
     -Body (@{ content = '你的回复正文' } | ConvertTo-Json)
 }
@@ -101,17 +136,17 @@ if ($r.request) {
 数据文件：
 
 - `requests/latest.txt`、`requests/<id>.txt`、`requests/pending.txt`
-- `replies/<id>.txt`、`replies/used/`
-- `responses/<id>.txt`、`responses/<id>.json`；超时后才到的回复存 `<id>.late.txt`
+- `replies/<id>.txt`、`replies/<id>.json`、`replies/used/`
+- `responses/<id>.txt`、`responses/<id>.json`；超时后才到的回复存 `<id>.late.txt` 与 `<id>.late.json`
 
 常用接口与宿主方法：
 
-- 外部 Agent 接口：`GET /v1/bridge/status`、`GET /v1/bridge/requests?status=&limit=`、`GET /v1/bridge/requests/:id`、`POST /v1/bridge/requests/:id/reply`、`POST /v1/bridge/reply`、`GET /v1/bridge/wait?timeoutMs=`
-- 宿主方法（`callPluginHandler`）：`llm-status`、`llm-start`、`llm-stop`、`llm-requests`、`llm-read`、`llm-reply`
-- 未实现的 tools 只在请求文本中记录摘要，不执行；直接返回普通 assistant 文本即可被 DSHT 正常写入回复
+- 外部 Agent 接口：`GET /v1/bridge/status`、`GET /v1/bridge/requests?status=&limit=&loopId=`、`GET /v1/bridge/requests/:id`、`POST /v1/bridge/requests/:id/reply`、`POST /v1/bridge/reply`、`GET /v1/bridge/wait?timeoutMs=&afterSeq=&loopId=`
+- 宿主方法（`callPluginHandler`）：`llm-status`、`llm-start`、`llm-stop`、`llm-requests`、`llm-read`、`llm-wait`、`llm-reply`
+- 完整协议支持，不再只返回普通文本；工具调用交给 DSHT 执行，DSHT 的 `submit_story` 等工具可正常消费
 - 只监听 `127.0.0.1`，不校验 API Key；默认数据不在仓库内
 
-完整接口、错误处理、超时与迟到回复规则见 `skill/dsht-play/references/08-外部Agent模型桥.md`。
+完整接口、字段、错误处理、超时与迟到回复规则见 `skill/dsht-play/references/08-外部Agent模型桥.md`。
 
 ## 边界
 
@@ -123,13 +158,15 @@ if ($r.request) {
 ## 自测
 
 ```powershell
-npm test              # = node test/bridge.test.mjs（25 项）+ node test/llm-server.test.mjs（42 项），离线跑，不连 DSHT
+npm test              # = node test/bridge.test.mjs（25 项）+ node test/llm-server.test.mjs（75 项），离线跑，不连 DSHT
 npm run check         # node --check lib/index.js + lib/llm-server.js + client.js
 ```
 
 CI：`.github/workflows/ci.yml` 在 push / PR 时跑同一套检查（Node 18 / 20 / 22 三档）。
 
 实测记录（2026-12-14）：页面刷新后前端轮询器生效，向 `session-253546d0-…` 连投三条 `set` 指令全部 `ok:true`，输入框可见文字。
+
+实测记录（2026-12-31）：重启 DSHT 加载 v0.5.0 后，测试会话发起 25 条消息 / 10 个工具的流式模型请求；外部 Agent 完整读取请求并用 `submit_story` 的 `tool_calls` 回复，DSHT 实际执行 `submit_story`（`tool/call` → `execute.complete`，`isError:false`）并把正文写入会话（`messageCount` 11→13、`lastRole:assistant`，预览正文与新剧情一致）；模型桥无残留待回复请求。
 
 ## 已知坑
 

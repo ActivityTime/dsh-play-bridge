@@ -1,6 +1,6 @@
 ---
 name: dsht-play
-description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「分析剧情」「把这段字填进酒馆输入框/发送消息」「改写正文」「排或修改 Guide 队列」「操作世界书与角色卡」时使用；也包含把 DSHT 接到外部 Agent 的 OpenAI 兼容模型桥；含端口与鉴权、读正文分析、发送消息、正文改写、导演 Guide 队列、世界书与卡片操作经验、控制桥与外部工作区初始化。
+description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「陪我玩酒馆/DSHT/tavern 跑团」「帮我看看那一局在演什么」「分析剧情」「把这段字填进酒馆输入框/发送消息」「改写正文」「排或修改 Guide 队列」「操作世界书与角色卡」时使用；也包含把 DSHT 接到外部 Agent 的 OpenAI 兼容模型桥（v0.5.0+ 支持 tool_calls、流式工具调用、waitNext 与 Agent Loop）；含端口与鉴权、读正文分析、发送消息、正文改写、导演 Guide 队列、世界书与卡片操作经验、控制桥与外部工作区初始化。
 ---
 
 # DSHT 陪玩（外部 AI 接入）
@@ -15,7 +15,7 @@ description: 外部 AI 陪玩 DSH Tavern 的操作知识包。当用户要求「
 - 用户让你读某一局的正文/选项/状态，用来分析剧情或续写。
 - 用户让你修改世界书、角色卡、封面或导出角色卡。
 - 用户要为新战役初始化一个外部工作区（目录、AGENTS.md、memory.md、日志）。
-- 用户要把 DSHT 的模型接到外部 Agent（使用 v0.4.0+ 内置的 OpenAI 兼容模型桥）。
+- 用户要把 DSHT 的模型接到外部 Agent（使用 v0.5.0+ 内置的 OpenAI 兼容模型桥，支持 `tool_calls` 与等待接口）。
 
 ## 日常陪玩主线（先读 07）
 
@@ -48,16 +48,21 @@ POST /api/dsh-tavern/callPluginHandler
 
 细节、原理、排错见 `references/01-连接与鉴权.md`。
 
-## 作为模型桥服务 DSHT（v0.4.0+）
+## 作为模型桥服务 DSHT（v0.5.0+）
 
-当 DSHT 选择「陪玩控制桥 · 外部 Agent」模型（`dsh-external-agent`）时，外部 Agent 就是它的回复方：
+当 DSHT 选择「陪玩控制桥 · 外部 Agent」模型（`dsh-external-agent`）时，外部 Agent 就是它的回复方，可以承接纯文本、`tool_calls` 与多轮工具调用（Agent Loop）：
 
-1. **确认服务**：`GET http://127.0.0.1:17890/v1/bridge/status`；未运行时可重启 DSHT 加载插件，或在插件目录执行 `node lib/llm-server.js`。
-2. **接请求**：`GET /v1/bridge/wait?timeoutMs=60000` 取 `request.id`，读 `requests/latest.txt` 或 `GET /v1/bridge/requests/:id` 的 `requestText`。
-3. **回正文**：`POST /v1/bridge/requests/:id/reply` 传 `{"content":"..."}`，或把 UTF-8 正文写入 `replies/<id>.txt`。
-4. **DSHT 侧配置**：`cordis.patch.yml` 的 `llm-pi-ai.config.providers.dsh-play-bridge`（`api: openai-completions`、`baseURL: http://127.0.0.1:17890/v1`、模型 `dsh-external-agent`）；占位 Key 写 `.credentials.yaml` 的 `DSH_PLAY_BRIDGE_LLM_API_KEY`（不校验，有值即可）；改插件或配置后重启 DSHT。
+1. **确认服务**：`GET http://127.0.0.1:17890/v1/bridge/status`；未运行时可重启 DSHT 加载插件，或在插件目录执行 `node lib/llm-server.js`。`protocol` 字段会声明 `toolCalls` / `streamingToolCalls` / `waitNextAfterReply` 等能力。
+2. **等请求**：`GET /v1/bridge/wait?timeoutMs=60000` 取 `request.id`；续跟同一工具循环时加 `loopId=<循环ID>`，续跟新请求时加 `afterSeq=<上一条 seq>`。
+3. **读完整请求**：读 `requests/<id>.txt` 或 `GET /v1/bridge/requests/:id` 的 `requestText`。文本包含全部消息、完整工具定义与参数 JSON、`tool_choice`、`loopId` / `toolRound` / `parentRequestId`；不要只看 `preview`。
+4. **回正文或工具调用**：
+   - 纯文本：`POST /v1/bridge/requests/:id/reply` 传 `{"content":"..."}`，或写 `replies/<id>.txt`。
+   - 工具调用：传 `{"tool_calls":[{"id":"call_xxx","type":"function","function":{"name":"submit_story","arguments":"{\"think\":\"...\",\"content\":\"...\"}"}}],"finish_reason":"tool_calls"}`；或写 `replies/<id>.json`（结构化，优先级高于 `.txt`）。
+   - 回复时加 `?waitNext=1&waitTimeoutMs=60000`（或 body 里传同名字段），交付后直接等待下一轮请求，响应带 `next`（无则 `null`）。
+5. **续接**：DSHT 执行工具后会把 `role:"tool"` 回执发成下一轮请求，模型桥自动沿用同一 `loopId` 并把 `toolRound + 1`、`parentRequestId` 指向上轮；以 `submit_story` 提交时 DSHT 结束本轮，通常不会立刻再发请求。
+6. **DSHT 侧配置**：`cordis.patch.yml` 的 `llm-pi-ai.config.providers.dsh-play-bridge`（`api: openai-completions`、`baseURL: http://127.0.0.1:17890/v1`、模型 `dsh-external-agent`）；占位 Key 写 `.credentials.yaml` 的 `DSH_PLAY_BRIDGE_LLM_API_KEY`（不校验，有值即可）；改插件或配置后重启 DSHT。
 
-默认数据目录为 `<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`，默认等待超时 5 分钟。完整配置、环境变量、请求文件结构、HTTP 接口与 `llm-*` 宿主方法见 `references/08-外部Agent模型桥.md`。
+默认数据目录为 `<DSH_HOME>/profile-data/tavern/data/plugin-data/dsh-play-bridge/llm-bridge`，默认等待超时 5 分钟。完整配置、环境变量、请求文件结构、HTTP 接口与 7 个 `llm-*` 宿主方法见 `references/08-外部Agent模型桥.md`。
 
 ## 能力速查
 
@@ -73,7 +78,7 @@ POST /api/dsh-tavern/callPluginHandler
 | 排/改剧情队列（Guide） | `dsh-tavern-story-director/state` → `set-queue` | **必须用户先过目并获许可** |
 | 回退/删消息/改玩家设定 | `rollbackTurn` `deleteMessages` 等 | **必须用户明确点头** |
 | 改世界书 / 角色卡 | RPC / MCP，见 `06` | **必须用户明确点头** |
-| 作为外部 Agent 承接 DSHT 模型请求 | 模型桥 `/v1/bridge/wait` → 读 `requests/latest.txt` → `/v1/bridge/requests/:id/reply`（见 `08`） | 按当前会话已有授权 |
+| 作为外部 Agent 承接 DSHT 模型请求 | 模型桥 `/v1/bridge/wait` → 读完整 `requestText` → `/v1/bridge/requests/:id/reply`（纯文本或 `tool_calls`，可加 `waitNext=1`；见 `08`） | 按当前会话已有授权 |
 | 给新战役建工作区 | `scripts/init-workspace.ps1` | 否 |
 
 ## 红线（每次都适用）
@@ -90,8 +95,8 @@ POST /api/dsh-tavern/callPluginHandler
 | 文件 | 内容 |
 | --- | --- |
 | `references/01-连接与鉴权.md` | 端口为什么变、token 为什么拿不到、cookie 怎么自签、常见报错 |
-| `references/02-控制桥接口.md` | `dsh-play-bridge` 控制桥方法、`readBack` 自证、三个坑；v0.4.0 起内置模型桥 |
-| `references/08-外部Agent模型桥.md` | OpenAI 兼容模型桥：DSHT 配置为模型、请求落盘文本、HTTP/文件回复、长轮询、6 个 `llm-*` 宿主方法 |
+| `references/02-控制桥接口.md` | `dsh-play-bridge` 控制桥方法、`readBack` 自证、三个坑；v0.4.0+ 内置模型桥 |
+| `references/08-外部Agent模型桥.md` | OpenAI 兼容模型桥：DSHT 配置为模型、请求落盘文本、tool_calls / 流式 / JSON 回复、wait 与 waitNext、Agent Loop、7 个 `llm-*` 宿主方法 |
 | `references/03-读写接口.md` | 只读 / 写入 RPC 清单，写类接口的权限纪律 |
 | `references/04-导演插件.md` | `dsh-tavern-story-director` 方法、Guide 队列字段与写法 |
 | `references/05-工作区初始化.md` | 外部工作区目录结构、AGENTS.md / memory.md 职责、总结节奏 |

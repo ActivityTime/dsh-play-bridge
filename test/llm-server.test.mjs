@@ -181,6 +181,257 @@ try {
   check('status 汇总正确', st.ok === true && st.running === true && st.pendingCount === 0 && st.endpoints.chatCompletions.endsWith('/v1/chat/completions'), JSON.stringify(st).slice(0, 300))
   await server.stop()
 
+  console.log('\n[7] 工具调用（非流式）+ 完整工具定义')
+  const toolServer = await startServer({ timeoutMs: 5000 })
+  const tbase = toolServer.base
+  const toolDefs = [{
+    type: 'function',
+    function: {
+      name: 'submit_story',
+      description: '提交本轮写给玩家的全部最终输出（content 之外的文字会被丢弃）。',
+      parameters: {
+        type: 'object',
+        properties: {
+          think: { type: 'string', description: '构思草稿' },
+          content: { type: 'string', description: '最终正文' }
+        },
+        required: ['think', 'content']
+      }
+    }
+  }]
+  const toolChat = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: false,
+      tool_choice: 'required',
+      tools: toolDefs,
+      messages: [
+        { role: 'system', content: '工具调用系统提示' },
+        { role: 'user', content: '工具调用测试' }
+      ]
+    })
+  }).then(response => response.json())
+  const toolPending = await waitForPending(tbase, list => list.some(item => item.preview.includes('工具调用测试')))
+  const toolReq = toolPending.find(item => item.preview.includes('工具调用测试'))
+  const toolId = toolReq.id
+  check('请求摘要含工具数与循环信息', toolReq.toolCount === 1 && typeof toolReq.loopId === 'string' && toolReq.toolRound === 0, JSON.stringify(toolReq).slice(0, 400))
+  const toolText = fs.readFileSync(path.join(toolServer.dir, 'requests', `${toolId}.txt`), 'utf8')
+  check('请求文本含完整工具定义（描述与参数 schema）', toolText.includes('submit_story') && toolText.includes('构思草稿') && toolText.includes('"required":["think","content"]'), toolText.slice(-1400))
+  check('请求文本含 tool_calls 回复指引', toolText.includes('tool_calls') && toolText.includes('finish_reason'), toolText.slice(-800))
+  check('请求文本标注工具选择与轮次', toolText.includes('工具选择: required') && toolText.includes('循环 ID') && toolText.includes('第 0 轮工具续接'), toolText.slice(0, 500))
+  const toolReply = await (await fetch(`${tbase}/v1/bridge/requests/${toolId}/reply`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      reasoning: '先构思再提交喵',
+      tool_calls: [{
+        id: 'call_story_1',
+        type: 'function',
+        function: {
+          name: 'submit_story',
+          arguments: JSON.stringify({ think: '草稿思考', content: '正式剧情正文' })
+        }
+      }]
+    })
+  })).json()
+  check('工具调用回复被交付', toolReply.ok === true && toolReply.delivered === true && toolReply.toolCallCount === 1 && toolReply.finishReason === 'tool_calls', JSON.stringify(toolReply))
+  const toolData = await toolChat
+  const toolMessage = toolData.choices?.[0]?.message
+  check('非流式返回 tool_calls 与 finish_reason=tool_calls', toolData.choices?.[0]?.finish_reason === 'tool_calls' && toolMessage?.content === null && toolMessage?.tool_calls?.[0]?.id === 'call_story_1' && toolMessage?.tool_calls?.[0]?.function?.name === 'submit_story', JSON.stringify(toolData).slice(0, 500))
+  check('tool_calls arguments 是合法 JSON 字符串', JSON.parse(toolMessage.tool_calls[0].function.arguments).content === '正式剧情正文')
+  check('reasoning_content 随消息返回', toolMessage?.reasoning_content === '先构思再提交喵', JSON.stringify(toolMessage))
+  check('usage 计入工具调用 token', toolData.usage?.completion_tokens > 0 && toolData.usage.total_tokens > toolData.usage.completion_tokens)
+  const toolDetail = await (await fetch(`${tbase}/v1/bridge/requests/${toolId}`)).json()
+  check('请求详情记录 toolCalls/finishReason', toolDetail.status === 'answered' && toolDetail.finishReason === 'tool_calls' && toolDetail.toolCalls?.length === 1 && toolDetail.toolCallCount === 1, JSON.stringify(toolDetail).slice(0, 400))
+  const toolRespJson = JSON.parse(fs.readFileSync(path.join(toolServer.dir, 'responses', `${toolId}.json`), 'utf8'))
+  const toolRespTxt = fs.readFileSync(path.join(toolServer.dir, 'responses', `${toolId}.txt`), 'utf8')
+  check('响应 JSON 落盘含 toolCalls/finishReason', toolRespJson.finishReason === 'tool_calls' && toolRespJson.toolCalls?.length === 1, JSON.stringify(toolRespJson).slice(0, 300))
+  check('响应 TXT 落盘含工具调用摘要', toolRespTxt.includes('[tool_call 1] submit_story') && toolRespTxt.includes('正式剧情正文'), toolRespTxt)
+
+  console.log('\n[8] 工具调用（流式 SSE）')
+  const streamToolPromise = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: true,
+      stream_options: { include_usage: true },
+      tool_choice: 'required',
+      tools: toolDefs,
+      messages: [{ role: 'user', content: '流式工具调用测试' }]
+    })
+  })
+  const streamToolPending = await waitForPending(tbase, list => list.some(item => item.preview.includes('流式工具调用测试')))
+  const streamToolId = streamToolPending.find(item => item.preview.includes('流式工具调用测试')).id
+  const streamArgs = JSON.stringify({ think: '流式草稿', content: '流式工具正文喵～' })
+  const streamToolReply = await (await fetch(`${tbase}/v1/bridge/requests/${streamToolId}/reply`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      tool_calls: [{ id: 'call_stream_1', type: 'function', function: { name: 'submit_story', arguments: streamArgs } }]
+    })
+  })).json()
+  check('流式工具调用回复被交付', streamToolReply.delivered === true && streamToolReply.finishReason === 'tool_calls', JSON.stringify(streamToolReply))
+  const streamToolResponse = await streamToolPromise
+  const sseToolText = await streamToolResponse.text()
+  let streamRole = false
+  let streamFinish = null
+  let streamUsage = null
+  let streamDone = false
+  const streamCalls = new Map()
+  for (const block of sseToolText.split(/\n\n+/).map(part => part.trim()).filter(Boolean)) {
+    if (!block.startsWith('data:')) continue
+    const data = block.slice(5).trim()
+    if (data === '[DONE]') { streamDone = true; continue }
+    const parsed = JSON.parse(data)
+    const choice = parsed.choices?.[0]
+    if (choice?.delta?.role === 'assistant') streamRole = true
+    if (Array.isArray(choice?.delta?.tool_calls)) {
+      for (const deltaCall of choice.delta.tool_calls) {
+        const index = deltaCall.index ?? 0
+        if (!streamCalls.has(index)) streamCalls.set(index, { id: '', type: '', name: '', arguments: '' })
+        const target = streamCalls.get(index)
+        if (deltaCall.id) target.id += deltaCall.id
+        if (deltaCall.type) target.type += deltaCall.type
+        if (deltaCall.function?.name) target.name += deltaCall.function.name
+        if (deltaCall.function?.arguments) target.arguments += deltaCall.function.arguments
+      }
+    }
+    if (choice?.finish_reason) streamFinish = choice.finish_reason
+    if (parsed.usage) streamUsage = parsed.usage
+  }
+  const assembled = streamCalls.get(0)
+  check('流式首块带 assistant role', streamRole, sseToolText.slice(0, 200))
+  check('流式 tool_calls 分片能拼回完整调用', assembled && assembled.id === 'call_stream_1' && assembled.type === 'function' && assembled.name === 'submit_story' && assembled.arguments === streamArgs, JSON.stringify(assembled))
+  check('流式工具调用 finish_reason=tool_calls 且有 usage/[DONE]', streamFinish === 'tool_calls' && streamDone && streamUsage?.completion_tokens > 0, JSON.stringify({ streamFinish, streamDone, streamUsage }))
+
+  console.log('\n[9] waitNext + 工具结果续接 + JSON 文件回复')
+  const loopChat1 = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: false,
+      tool_choice: 'required',
+      tools: [{ type: 'function', function: { name: 'query_lorebook', description: '查询世界书', parameters: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] } } }],
+      messages: [{ role: 'user', content: '循环第一轮' }]
+    })
+  }).then(response => response.json())
+  const loopPending1 = await waitForPending(tbase, list => list.some(item => item.preview.includes('循环第一轮')))
+  const loopReq1 = loopPending1.find(item => item.preview.includes('循环第一轮'))
+  const loopReqId1 = loopReq1.id
+  const loopId = loopReq1.loopId
+  const waitNextPromise = fetch(`${tbase}/v1/bridge/requests/${loopReqId1}/reply?waitNext=1&waitTimeoutMs=4000`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      tool_calls: [{ name: 'query_lorebook', arguments: { query: '银梦界设定' } }]
+    })
+  }).then(response => response.json())
+  const loopData1 = await loopChat1
+  const realToolCallId = loopData1.choices?.[0]?.message?.tool_calls?.[0]?.id
+  check('省略 id 的工具调用自动生成 call_ 前缀', typeof realToolCallId === 'string' && realToolCallId.startsWith('call_') && loopData1.choices?.[0]?.message?.tool_calls?.[0]?.function?.arguments === '{"query":"银梦界设定"}', JSON.stringify(loopData1.choices?.[0]?.message))
+  const loopDetail1 = await (await fetch(`${tbase}/v1/bridge/requests/${loopReqId1}`)).json()
+  check('对象 arguments 被规范化为 JSON 字符串并落盘', loopDetail1.toolCalls?.[0]?.function?.arguments === '{"query":"银梦界设定"}' && loopDetail1.toolCalls?.[0]?.id === realToolCallId, JSON.stringify(loopDetail1.toolCalls))
+  const loopChat2 = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: false,
+      messages: [
+        { role: 'user', content: '循环第一轮' },
+        { role: 'assistant', content: null, tool_calls: [{ id: realToolCallId, type: 'function', function: { name: 'query_lorebook', arguments: '{"query":"银梦界设定"}' } }] },
+        { role: 'tool', tool_call_id: realToolCallId, content: '世界书结果：银梦界是学园都市' }
+      ]
+    })
+  }).then(response => response.json())
+  const loopReply1 = await waitNextPromise
+  check('waitNext 回复后直接带回工具续接的下一轮请求', loopReply1.delivered === true && loopReply1.next && loopReply1.next.parentRequestId === loopReqId1 && loopReply1.next.loopId === loopId && loopReply1.next.toolRound === 1, JSON.stringify(loopReply1).slice(0, 600))
+  const loopReq2 = loopReply1.next
+  const loopReq2Id = loopReq2.id
+  check('续接请求文本标注第 1 轮与父请求、含工具结果', loopReq2.requestText.includes('第 1 轮工具续接') && loopReq2.requestText.includes(loopReqId1) && loopReq2.requestText.includes('世界书结果：银梦界是学园都市'), loopReq2.requestText.slice(0, 800))
+  fs.writeFileSync(path.join(toolServer.dir, 'replies', `${loopReq2Id}.json`), JSON.stringify({
+    content: '工具结果后的最终正文喵～',
+    reasoning: '整理工具结果'
+  }), 'utf8')
+  const loopData2 = await loopChat2
+  check('replies/<id>.json 结构化回复被消费并返回最终正文', loopData2.choices?.[0]?.message?.content === '工具结果后的最终正文喵～' && loopData2.choices?.[0]?.finish_reason === 'stop' && loopData2.choices?.[0]?.message?.reasoning_content === '整理工具结果', JSON.stringify(loopData2).slice(0, 400))
+  check('JSON 回复文件消费后移入 used/', !fs.existsSync(path.join(toolServer.dir, 'replies', `${loopReq2Id}.json`)) && fs.readdirSync(path.join(toolServer.dir, 'replies', 'used')).some(name => name.endsWith('.json')))
+  const loopDetail2 = await (await fetch(`${tbase}/v1/bridge/requests/${loopReq2Id}`)).json()
+  check('JSON 文件回复后详情状态为 answered/stop', loopDetail2.status === 'answered' && loopDetail2.finishReason === 'stop' && loopDetail2.toolCallCount === 0, JSON.stringify(loopDetail2).slice(0, 300))
+
+  console.log('\n[9b] /wait 按 afterSeq+loopId 过滤等待')
+  const filterChatA = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: false,
+      tool_choice: 'required',
+      tools: [{ type: 'function', function: { name: 'query_lorebook', description: '查询世界书', parameters: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] } } }],
+      messages: [{ role: 'user', content: '等待过滤测试' }]
+    })
+  }).then(response => response.json())
+  const filterPendingA = await waitForPending(tbase, list => list.some(item => item.preview.includes('等待过滤测试')))
+  const filterReqA = filterPendingA.find(item => item.preview.includes('等待过滤测试'))
+  await fetch(`${tbase}/v1/bridge/requests/${filterReqA.id}/reply`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool_calls: [{ id: 'call_wait_1', type: 'function', function: { name: 'query_lorebook', arguments: '{"query":"世界书"}' } }] })
+  })
+  const filterDataA = await filterChatA
+  check('第一条工具调用回复完成', filterDataA.choices?.[0]?.message?.tool_calls?.[0]?.id === 'call_wait_1')
+  const waitFilteredPromise = fetch(`${tbase}/v1/bridge/wait?timeoutMs=4000&afterSeq=${filterReqA.seq}&loopId=${encodeURIComponent(filterReqA.loopId)}`).then(response => response.json())
+  await sleep(80)
+  const filterChatB = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model: 'dsh-external-agent',
+      stream: false,
+      messages: [
+        { role: 'user', content: '等待过滤测试' },
+        { role: 'assistant', content: null, tool_calls: [{ id: 'call_wait_1', type: 'function', function: { name: 'query_lorebook', arguments: '{"query":"世界书"}' } }] },
+        { role: 'tool', tool_call_id: 'call_wait_1', content: '工具结果：古代龙族遗迹' }
+      ]
+    })
+  }).then(response => response.json())
+  const waitedFiltered = await waitFilteredPromise
+  const filterReqB = waitedFiltered.request
+  check('/wait 按 afterSeq+loopId 等到工具续接请求', waitedFiltered.ok === true && filterReqB && filterReqB.parentRequestId === filterReqA.id && filterReqB.loopId === filterReqA.loopId && filterReqB.toolRound === 1, JSON.stringify(waitedFiltered).slice(0, 500))
+  const filterList = await (await fetch(`${tbase}/v1/bridge/requests?loopId=${encodeURIComponent(filterReqA.loopId)}`)).json()
+  check('requests?loopId= 只列出同一循环的请求', filterList.ok === true && filterList.requests.length === 2 && filterList.requests.every(item => item.loopId === filterReqA.loopId), JSON.stringify(filterList).slice(0, 400))
+  await fetch(`${tbase}/v1/bridge/requests/${filterReqB.id}/reply`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content: '过滤等待后的最终正文' })
+  })
+  const filterDataB = await filterChatB
+  check('过滤等待的续接请求回复后正常返回', filterDataB.choices?.[0]?.message?.content === '过滤等待后的最终正文', JSON.stringify(filterDataB).slice(0, 300))
+
+  console.log('\n[10] 工具调用错误处理')
+  const errChat = fetch(tbase + '/v1/chat/completions', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ model: 'dsh-external-agent', stream: false, messages: [{ role: 'user', content: '错误处理测试' }] })
+  }).then(response => response.json())
+  const errPending = await waitForPending(tbase, list => list.some(item => item.preview.includes('错误处理测试')))
+  const errId = errPending.find(item => item.preview.includes('错误处理测试')).id
+  const badToolReply = await fetch(`${tbase}/v1/bridge/requests/${errId}/reply`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ tool_calls: [{ function: { name: 'bad_tool', arguments: '{not-json' } }] })
+  })
+  check('非法 tool_calls arguments 返回 400', badToolReply.status === 400 && typeof (await badToolReply.json()).error === 'string')
+  const emptyReply = await fetch(`${tbase}/v1/bridge/requests/${errId}/reply`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({})
+  })
+  check('content 与 tool_calls 同时为空返回 400', emptyReply.status === 400)
+  await fetch(`${tbase}/v1/bridge/requests/${errId}/reply`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ content: '错误处理后的正常回复' })
+  })
+  const errData = await errChat
+  check('错误回复不破坏 pending，后续正常回复仍可交付', errData.choices?.[0]?.message?.content === '错误处理后的正常回复', JSON.stringify(errData).slice(0, 300))
+  await toolServer.server.stop()
+
   console.log('\n[6] 超时占位 + 迟到回复')
   const timeoutServer = await startServer({ timeoutMs: 300, timeoutText: record => `超时占位:${record.id}` })
   const timeoutStart = Date.now()
@@ -218,7 +469,7 @@ try {
       tavern: { handle: (key, fn) => hostHandlers.set(key, fn) },
       effect: callback => { hostDispose = callback() }
     })
-    check('注册 6 个 llm-* 宿主方法', ['llm-status', 'llm-start', 'llm-stop', 'llm-requests', 'llm-read', 'llm-reply'].every(key => hostHandlers.has('dsh-play-bridge/' + key)), [...hostHandlers.keys()].join(','))
+    check('注册 7 个 llm-* 宿主方法', ['llm-status', 'llm-start', 'llm-stop', 'llm-requests', 'llm-read', 'llm-wait', 'llm-reply'].every(key => hostHandlers.has('dsh-play-bridge/' + key)), [...hostHandlers.keys()].join(','))
     check('注册了宿主清理函数', typeof hostDispose === 'function')
     let hostStatus = null
     const statusUntil = Date.now() + 2500
@@ -231,12 +482,16 @@ try {
     const hostBase = hostStatus.baseURL
     const hostOrigin = hostBase.replace(/\/v1\/?$/, '')
     check('默认模型 ID 为 dsh-external-agent', hostStatus.model === 'dsh-external-agent', String(hostStatus.model))
+    const hostWaitPromise = hostHandlers.get('dsh-play-bridge/llm-wait')({ timeoutMs: 2500 })
+    await sleep(30)
     const hostChat = fetch(hostBase + '/chat/completions', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ model: 'dsh-external-agent', stream: false, messages: [{ role: 'user', content: '宿主集成测试' }] })
     }).then(response => response.json())
     const hostPending = await waitForPending(hostOrigin)
     const hostReqId = hostPending[0].id
+    const waitedHost = await hostWaitPromise
+    check('llm-wait 能等到新请求并返回详情', waitedHost.ok === true && waitedHost.request?.id === hostReqId && waitedHost.request?.requestText?.includes('宿主集成测试'), JSON.stringify(waitedHost).slice(0, 300))
     const listed = hostHandlers.get('dsh-play-bridge/llm-requests')({ status: 'waiting' })
     check('llm-requests 能列出等待中的请求', listed.ok === true && listed.requests.length === 1 && listed.requests[0].id === hostReqId, JSON.stringify(listed).slice(0, 300))
     const readBack = hostHandlers.get('dsh-play-bridge/llm-read')({ id: hostReqId })
@@ -245,6 +500,27 @@ try {
     check('llm-reply 交付成功', replied.ok === true && replied.delivered === true, JSON.stringify(replied))
     const hostData = await hostChat
     check('DSHT 侧能收到外部 Agent 回复', hostData.choices?.[0]?.message?.content === '宿主方法回复', JSON.stringify(hostData).slice(0, 300))
+    const hostToolChat = fetch(hostBase + '/chat/completions', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'dsh-external-agent',
+        stream: false,
+        tool_choice: 'required',
+        tools: [{ type: 'function', function: { name: 'submit_story', description: '提交本轮正文', parameters: { type: 'object', properties: { think: { type: 'string' }, content: { type: 'string' } }, required: ['think', 'content'] } } }],
+        messages: [{ role: 'user', content: '宿主工具调用测试' }]
+      })
+    }).then(response => response.json())
+    const hostToolPending = await waitForPending(hostOrigin, list => list.some(item => item.preview.includes('宿主工具调用测试')))
+    const hostToolReq = hostToolPending.find(item => item.preview.includes('宿主工具调用测试'))
+    const hostToolReplied = hostHandlers.get('dsh-play-bridge/llm-reply')({
+      id: hostToolReq.id,
+      toolCalls: [{ name: 'submit_story', arguments: { think: '宿主思考', content: '宿主提交正文' } }],
+      finishReason: 'tool_calls'
+    })
+    check('llm-reply 支持 toolCalls 透传', hostToolReplied.ok === true && hostToolReplied.delivered === true && hostToolReplied.toolCallCount === 1 && hostToolReplied.finishReason === 'tool_calls', JSON.stringify(hostToolReplied))
+    const hostToolData = await hostToolChat
+    const hostToolMsg = hostToolData.choices?.[0]?.message
+    check('宿主模型桥返回 tool_calls 响应', hostToolData.choices?.[0]?.finish_reason === 'tool_calls' && hostToolMsg?.tool_calls?.[0]?.function?.name === 'submit_story' && JSON.parse(hostToolMsg.tool_calls[0].function.arguments).content === '宿主提交正文', JSON.stringify(hostToolData).slice(0, 400))
     const stopped = await hostHandlers.get('dsh-play-bridge/llm-stop')({})
     check('llm-stop 停止模型桥', stopped.ok === true && stopped.running === false && hostHandlers.get('dsh-play-bridge/llm-status')({}).running === false)
   } finally {
