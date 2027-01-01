@@ -28,11 +28,11 @@
     ],
     "archived": false,
     "is_fork": false,
-    "pushed_at": "2027-01-01T18:28:31Z",
+    "pushed_at": "2027-01-01T18:31:26Z",
     "updated_at": "2027-01-01T03:19:13Z",
     "created_at": "2026-05-31T14:58:56Z",
     "homepage": "https://loopx-project.github.io/loopx/",
-    "open_issues": 562,
+    "open_issues": 561,
     "sources": [
       "repo:dsh-plugin",
       "repo:topic:dsh-plugin"
